@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-28T13:12:48.144357+00:00",
+  "updatedAt": "2026-11-28T19:04:01.270799+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "هل تخلت السعودية عن رؤية بن سلمان؟",
-      "source": "الحرة",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBveHU0T2E2ZjI3RHBfQUJpMkFGRWRvT0dZQy1ucTZMb21hbEdmdzRjMmc3N1ZtemM5cnJCRUd3?oc=5",
-      "published": "Fri, 27 Nov 2026 07:48:18 GMT",
+      "title": "ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXN4TFAtS0h1U1ZMWlpVc24xM2JNQ09VU04xakk4RGZCVE14VEJ3OVkweU9PdGZoQ0lSQlladWxTRHZBYmhJWnE2TC1HTlVmSi1UZzQ2aTdVWUJ5Y0RqN2xxLW9ucTFxdlVrS1I1ZldEVzhaR1pzUWJuVVBYam9yQzllelZnUGRGQjM4eEpLN3F3cU84cEotV1JPWW9OaUFZNkRUWHN1TlNxdw?oc=5",
+      "published": "Fri, 27 Nov 2026 05:59:01 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل تخلت السعودية عن رؤية بن سلمان؟"
+      "suggestedTitleAr": "خلف الخبر: ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "مهارة: نعمل على آثار تطبيق نظام ضريبة الحد الأدنى المحلية وتحديد الأثر المالي المحتمل - ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي",
-      "source": "ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUdmpUVWlocWRyUlZickRIbVMtLTUyVnRBOUwxZ0FmNVAxMlE3LXhLeTl4V0g4QXNCVy1nVVhMWFdJZkRUVlRVY1lQdHdXQkFzOTNCcVBiNHBsbUFPLW1HWjVtUnFGbU1PQUE?oc=5",
-      "published": "Thu, 26 Nov 2026 13:48:58 GMT",
+      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
+      "published": "Sat, 28 Nov 2026 13:07:48 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مهارة: نعمل على آثار تطبيق نظام ضريبة الحد الأدنى المحلية وتحديد الأثر المالي المحتمل - ارقام : اخبار ومعلومات سوق الأسهم السعودي - تاسي"
+      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
     },
     {
       "category": "science",
@@ -59,24 +59,24 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOSFh6NGhnT0V0S1hzbk5ocGcxMFd4TURCWmJfWUZUTEtGVEhVYlNwM2VfNkFuY2NxLVpCNURTVnpzT0lZTlVsZE9EX2ZWNC05UjZOV1EyWkJXTjFycE1iUzJNbEhidHdiWGVBOWpvaDJzc2JrZTZXNWExckcwTklRTHNUQXFqS0plRldXX1R1UVlSeDM3NkRuaWc4NUsxaHU1QXZpdVRiR3QwUFRiMDluNjVBYml0NE9waUdQTnkzZ1g4OXhSMHd3aWJrVzFWcHJILUszTVpLY2RLeTNXeW8wbE1ubTI5MEFqSTc3ME9hSzRFZTNET2hmdHJlVTVQRy1wMk1paUltcDRQV0hiWG1LNi1XM2FCVXQwakxLblZ0YzV6NlhBaGJvSVZQTjhxeGRnR3oxVmhTYm1jWWNlalI4WkJKaWtTNU03bFdWR1h0dzQwNFJzU3FDN2xHWQ?oc=5",
-      "published": "Fri, 27 Nov 2026 19:34:30 GMT",
+      "title": "مع إقرار ميزانية 2027.. ماذا قال محمد بن سلمان عن اقتصاد السعودية وتطورات المنطقة؟",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUdCWl82UXBWakg1N2hENUhCTzRYQlZ1cnU4czhhdnptVDZQaWZ3YWVwcndDOXBDdXFRNVF1YXVhcEJWNzUxT1FpdDIzcDdSSC14S0t6ZXZKa20wemF6dy1iaGlHMVhqVEgxemREa0VfV2Nldm9FMnlpakgwRHVoOVRXS0hHaDBOWHVRcGlYcWpOSXRhQXhYcGV6WF9uQ3lrNFIzWkhqME5CQQ?oc=5",
+      "published": "Tue, 24 Nov 2026 13:39:27 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة"
+      "suggestedTitleAr": "خلف الخبر: مع إقرار ميزانية 2027.. ماذا قال محمد بن سلمان عن اقتصاد السعودية وتطورات المنطقة؟"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة",
-      "source": "UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZURVMjRJWmFVZTRubF84SDlGdTBVb2xQQnVBS1k2dzlMMTBpbEQtdzVfelhyU0tmYl9yc3U5NUZvZ0VTYTVUcFVURnlsZGJJZl9PY0RhTkNGbzJFLW85bGVtaGNKN2pEWXBOQWlHcDNRZU8xOVJRYVEzbnJjTEMxajBVU2FUTUlMbUtfVUtuWnlNOEFpNlBfNTlFME5XRDBMMEQ5VDc4QmdoM25sdlFPYQ?oc=5",
-      "published": "Thu, 26 Nov 2026 19:29:30 GMT",
+      "title": "بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52TmkwemVtWG9henlVdEVUcUkwR3FHX2phcGpDMnpieU4zYmFFU3lIcHhIRGl5ZUFvdktfVm52LTZaNjZrcXc?oc=5",
+      "published": "Tue, 24 Nov 2026 00:05:54 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة"
+      "suggestedTitleAr": "خلف الخبر: بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي"
     },
     {
       "category": "society",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "وزارة الثقافة تطلق خدمة الاستشارات التأمينية الثقافية",
-      "source": "جريدة المدينة",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ta19ReUpGcXdSVFZzNlJ5Zm5FLTZ1Rk1LYVlheEEzODRvMDV2SldVclJseDEybVJQcUxsYVNhYjBKU3I0cE9RdEZOZ0dWMF9FNG5UaG1MONIBV0FVX3lxTE5ta19ReUpGcXdSVFZzNlJ5Zm5FLTZ1Rk1LYVlheEEzODRvMDV2SldVclJseDEybVJQcUxsYVNhYjBKU3I0cE9RdEZOZ0dWMF9FNG5UaG1MOA?oc=5",
-      "published": "Tue, 24 Nov 2026 11:53:00 GMT",
+      "title": "ثقافي / مكتبة الملك عبدالعزيز العامة توثق ذاكرة المجتمع ومرويات الثقافة",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5vZkpQZjlDSXVxMDRLNU9IVE1QRXZfT2JKeVFGS2xwUk5GdkZoblZ2MnBMd0hNa0hMU2R6bFJWdVZudDhYdVE?oc=5",
+      "published": "Wed, 25 Nov 2026 17:46:56 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزارة الثقافة تطلق خدمة الاستشارات التأمينية الثقافية"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / مكتبة الملك عبدالعزيز العامة توثق ذاكرة المجتمع ومرويات الثقافة"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Zelenskyy questions Trump’s ‘strange’ reference to Putin as a friend",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRW5wU0Y2dGxTVjZGcGpMdjJnbTN1YlpiWndOUUxNdmUxQS01RTZ5S3JIclhmbWZUV2hTUXpPWG5TQXJlZ20weTlLXzUyZEZBMHcwX1F1aU9Yd2R3SkZKcDByTHpaOEtaRW9lRVR5Y0VBeGpFVi1HLU4tVmtUWTZ1S3M5MXBtck5oQnhfY2huUDNQLTZIcmxkemR5NXVYd0hRUTNqb2FNdDRGQQ?oc=5",
-      "published": "Sat, 28 Nov 2026 09:16:01 GMT",
-      "suggestedTitleEn": "Behind the story: Zelenskyy questions Trump’s ‘strange’ reference to Putin as a friend",
+      "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDZrYTlOdTVmYnJEelBReDNXdF9CRXAyZHUyVlhQNjczRTk0Q0RNM0FYdWlHY3RQc3RZTVZPQ0MwOWZLSExFczk2cGlhMXMyNk81dVVVNGZfUHozUDhCV2xaaEZlNGh1ZmtkeFlsTE94dGhzVEp1UGJKOEg4Si1WdnhqVUNKcFlnTm4wd2NBZDc5TzZDeGh0c1F0OUhEcUxLUjJQSjBVVHp0MFpIay1jZXVUZmNSNXAxb3RJNTU1SkJad3VEWVRwRUhyWUNNRmtXdEJQbmtLWjNMN0NTbWhWdXZhbkUtUzQ?oc=5",
+      "published": "Sat, 28 Nov 2026 07:59:00 GMT",
+      "suggestedTitleEn": "Behind the story: Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5",
-      "published": "Fri, 27 Nov 2026 12:30:08 GMT",
-      "suggestedTitleEn": "Behind the story: China’s Tencent makes AI drug discovery breakthrough with Nature paper",
+      "title": "Scientists may have discovered the hidden root cause of allergies",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CVUFQSHdSZFp2NFVxaXNmd2hXcGY5QXU3b0l3b3VtMVd5TWVHbW44dEZkZHdldWZIaF9YVnJibWVycVBuZDZ4SzhpbS14WW5WbUdCUkgxNDN1YXRXckVkME5YeEYyZFI5QmtBemo3Yw?oc=5",
+      "published": "Sat, 28 Nov 2026 13:58:55 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists may have discovered the hidden root cause of allergies",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "published": "Sat, 28 Nov 2026 05:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts warn",
+      "published": "Sat, 28 Nov 2026 14:37:00 GMT",
+      "suggestedTitleEn": "Behind the story: AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Subtropical island vegetation in southern Central Europe during Middle Miocene global cooling",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSUhBMlRseGRZRm9fNWdPMVdGeW02WmVLUm1rbHlHWVpGZTRUa3FtN05WdTRieDdGbF9FQXpydGpBNURRajZ6b2hQb25qTWIyUWtDcmY1R0lIZjVaRGl3?oc=5",
-      "published": "Sat, 28 Nov 2026 11:16:09 GMT",
-      "suggestedTitleEn": "Behind the story: Subtropical island vegetation in southern Central Europe during Middle Miocene global cooling",
+      "title": "Help me move this fight forward : Petition in support of national parks - no to the elimination of officer positions!",
+      "source": "MyPetition.org",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEc4X09ZWnhsMUh5NGNYekxVdXZDV1o5TlZZb19YQUFKb29kbjF1eEc4VUtQNkhTdm92eWgydzZnM21XTFhGMmxIbW56UXRFYjJXTU90b1JCQTZiT1VNd29XVFNlT3UwcFAxVzNCVkZqRHF2SFVvWFAxSElHbTlqV3Q0N1NTX1RCWnBlUXJZNHg0NkQyVzlJbXNBaHR3QjlNdFpROFMycHFMRE1QclFYclo5cw?oc=5",
+      "published": "Sat, 28 Nov 2026 13:01:21 GMT",
+      "suggestedTitleEn": "Behind the story: Help me move this fight forward : Petition in support of national parks - no to the elimination of officer positions!",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Journal of Consumer Psychology: Scope & Metrics",
-      "source": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93R1AwMHpmUTJ3Z001NC1yQWpUb3ZaYWxYQmg0N1J0YmEwZFktdDh2aXN1Skw4WTV5MHYwcmhXYWlZcEZpdVdsdEg2QUxaQkNZTnBQRWpTVmJycHdzY043WUZVZGFGMTA?oc=5",
-      "published": "Fri, 27 Nov 2026 11:30:00 GMT",
-      "suggestedTitleEn": "Behind the story: Journal of Consumer Psychology: Scope & Metrics",
+      "title": "Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWm0ydU1hTzAzNzlwbWxuYzNXZllzMXVnVXdUM1oyS1IzUm5MQW9kYzMwUGUteFZZUzJjN0NxMllWaDh6RC1vNU1HMHJ1VXpiRm9NMHZ6WnV4Q1B6dkpPb3hjX1h6U2lFa3BtUXlGSkZUUlN3V1M3bDQyWnhqOHdVZUlaNl9oSWxYeE5QdTlGVk40a1RDdXNKYUhjdVVXcml4MGZXQkFrNGJCOEhrYUZEUlRGODZ0N1BVTEc0b1JBazVuZm5xbW9qZDZCMXNINmo0bnM2WHlJbEk?oc=5",
+      "published": "Sat, 28 Nov 2026 15:18:00 GMT",
+      "suggestedTitleEn": "Behind the story: Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Schools and hospitals to display government art",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lSWFxeldyOGFEeGpaaWl3WG1rTWVHSFJNei1KLXl3cWxyYXhlTmNVY1llekNHRVlIYmRYRE9NZ3lEU0JRVGlyZW5RaHNUUHQyWFY4d295SkpNV28?oc=5",
-      "published": "Sat, 28 Nov 2026 07:28:21 GMT",
-      "suggestedTitleEn": "Behind the story: Schools and hospitals to display government art",
+      "title": "Sam Bankman-Fried: Why are we so fascinated by the fallen crypto billionaire?",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanZabGJNLTRqZnlEOGZKRXdldUxnc3k0U08yLUZKUk00aVNLRk9wRWhJVC1XQXBNZUZvRGhhVzB5cHVHQUo4Rkk1TExseGoza2R4dUFYTnE0OGwyUlF0cEZZWFJfYjdNVG9nb3dKSVNqcHNyTkxyR2FNQUFiWEhkSE9xVkpsRHNLWElwNmtVTHdrY1ZYRk1JbGpGbWI0TVhHSDhsV3R6ZWZvclAxOHQwVXBLZXlic3M?oc=5",
+      "published": "Fri, 27 Nov 2026 17:46:56 GMT",
+      "suggestedTitleEn": "Behind the story: Sam Bankman-Fried: Why are we so fascinated by the fallen crypto billionaire?",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
-      "source": "Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnFiN2t5SEY5SFlJRVNJZFNzS242T3JLb00teHVCOGFKNWRjZ3lPV0JHSllOeTZBenpjTGQ0c0VZOU5YTkNwNF9MelV1aWdPb1pCT1BWT2tCbXBHNXUtRVFUalBfZUlNd0NzMGY1NXRLSlN1LU16NXNpVndYR2sxekhHS1N6OWNiSW1Z?oc=5",
-      "published": "Sat, 28 Nov 2026 03:40:02 GMT",
-      "suggestedTitleEn": "Behind the story: The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
+      "title": "Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
+      "source": "Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcldJVFFmV3otdzF6d1pOMEtES18wcE1FY0NSblRfOHMtV2NiZnRYMHZDcjJURnM1ZEpQRGdrVWJ3dGNUUHZzOFNtUWh3ckloS3NtMnkyMHVCRHphN0IxTGI5cFlRYUpBUnI4T21qRkxhYjRWUGc?oc=5",
+      "published": "Sat, 28 Nov 2026 16:16:11 GMT",
+      "suggestedTitleEn": "Behind the story: Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
       "suggestedTitleAr": ""
     },
     {
