@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-28T19:04:01.270799+00:00",
+  "updatedAt": "2026-11-29T01:25:55.936513+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXN4TFAtS0h1U1ZMWlpVc24xM2JNQ09VU04xakk4RGZCVE14VEJ3OVkweU9PdGZoQ0lSQlladWxTRHZBYmhJWnE2TC1HTlVmSi1UZzQ2aTdVWUJ5Y0RqN2xxLW9ucTFxdlVrS1I1ZldEVzhaR1pzUWJuVVBYam9yQzllelZnUGRGQjM4eEpLN3F3cU84cEotV1JPWW9OaUFZNkRUWHN1TlNxdw?oc=5",
-      "published": "Fri, 27 Nov 2026 05:59:01 GMT",
+      "title": "هل تخلت السعودية عن رؤية بن سلمان؟",
+      "source": "الحرة",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBveHU0T2E2ZjI3RHBfQUJpMkFGRWRvT0dZQy1ucTZMb21hbEdmdzRjMmc3N1ZtemM5cnJCRUd3?oc=5",
+      "published": "Fri, 27 Nov 2026 07:48:18 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر"
+      "suggestedTitleAr": "خلف الخبر: هل تخلت السعودية عن رؤية بن سلمان؟"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
+      "title": "بلاغ مواطن يقود إلى كشف أثري بارز في مصر",
       "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
-      "published": "Sat, 28 Nov 2026 13:07:48 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcnlVamhDenh5ZkNHbW56TWZ2aVJreHVvaDVKOHhEZXcwS3RmMU5EcGRlOENwS1diR1FFUUNkVmdtam9tNm5ld3RncTVyOWxHU1djSFZqRXhZOWcxZnpWVlhZMG0wd29HMlJESXNreXlnM0wzTnVtSEYyWFFPcGZlRUh0dlRUWjBObTJOWG9pcE5JUUtyaWF0bm1RMFpJbFVrMzIxRkJRRXJfZUp4NDR0dFhjQ09qam80YXpFVjB1SzRwcDBybkYtci1falVxNGFVeVByaWxpdjV4cE9jUlhzejByV2p1d25ObzJEMW80WFF3SEVxQ0NPbTRJbUFuX09PZWt3dTh1NXlyMkx2MDV4ZS0wQ29QUkstRHNVZEFqRGdyckZNbndvY0pHU3QwaWxaV3NsOGs5Z1ZlcGhFa2ludWUwSFA4bTNFTlozRHpvM3BIaXRjMUJTQnB1MWF2OXlPVlVGOHhndGJocnZGeEZ4WXVsb0JMT0RwTFdaZFBRMWxqemtoUXRYa0xmbGgyZ2hqWWRCQXFsVGo4NmdBaDhib2VlRE1ldw?oc=5",
+      "published": "Sat, 28 Nov 2026 18:49:40 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
+      "suggestedTitleAr": "خلف الخبر: بلاغ مواطن يقود إلى كشف أثري بارز في مصر"
     },
     {
       "category": "science",
@@ -71,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52TmkwemVtWG9henlVdEVUcUkwR3FHX2phcGpDMnpieU4zYmFFU3lIcHhIRGl5ZUFvdktfVm52LTZaNjZrcXc?oc=5",
-      "published": "Tue, 24 Nov 2026 00:05:54 GMT",
+      "title": "اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة",
+      "source": "UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZURVMjRJWmFVZTRubF84SDlGdTBVb2xQQnVBS1k2dzlMMTBpbEQtdzVfelhyU0tmYl9yc3U5NUZvZ0VTYTVUcFVURnlsZGJJZl9PY0RhTkNGbzJFLW85bGVtaGNKN2pEWXBOQWlHcDNRZU8xOVJRYVEzbnJjTEMxajBVU2FUTUlMbUtfVUtuWnlNOEFpNlBfNTlFME5XRDBMMEQ5VDc4QmdoM25sdlFPYQ?oc=5",
+      "published": "Thu, 26 Nov 2026 19:29:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي"
+      "suggestedTitleAr": "خلف الخبر: اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة"
     },
     {
       "category": "society",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز عام 1980 يطارد إلهان عمر.. من هو والدها الراحل؟ ولماذا تعود التحقيقات الفدرالية؟",
+      "title": "4 أسئلة تفكك لغز تعثر \"أنثروبيك\" ومستقبل الذكاء الاصطناعي",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPSUZmZ2ZGcDd2ZFoyWXlVVE42ZF81UlpGWldQMmIteXlsNURhRXJDNTNZX0RqS2lVdWxGU2FKZmtoYzBQU1JjX1ZTSWJrbklvNWpUbXJ4eVBrZ3JSNjk4Q2pZSVFLdXU1UFJKTGZfZ2x0X3RJSGcwUnZ2UDhjdlFlRXZSVnVYVGt1NUZvSWFFYjhYNnl4VGFfVmZDNm9naVFHclJ5dTVlVHF5eTRmLU9GRmxRRGVNVTJVUXItTjBlZ0dkY1JiU01LaXdUNmN4WEI4TTlKSzQ3ZEMxTUlDdzdadG1nWUdCcGF5ZFBWU2lXQTNXUWtGQ1g5R01HSmZ6clpyZWJKRGpwVm5XbmtZa2s0WGgzY1VGZjNsYUFEekFCc3JPZ2tZRnJ1Ry00dzY3SE9HLVVjcEh4djZUTXFGNkhid2FUT0ZpTGRNVk4yaTU4SmNlUQ?oc=5",
-      "published": "Thu, 26 Nov 2026 18:16:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMlYxSU5vMzNJV1lMdS0xRGJiakNTYklpSXFzQXlKeVN0NlNHRXRJSWZFRG1RTlE1SXhRRjl6bG9LMVRzMWgzU3p2VHRoYXBiWGpoUi1HenhkVXdlOFZXd2lTYXlJb2lDZGZQbXdCa05fUGpuYVUzWWJCZnhvZUVQOXRHaHZRU0QwOVU4SFdubm1MWkdNM3BVdWxwcUEyYmpHTzI4ZFRRSk9HbDdmMTFNWk5QSU10X1c0XzBBOS1xYm1ZbGNRZzNtS09QaEFNOVRJbV83MzBVcFJfS0hSQUtHZG9NWlBvbUNtQ2hDckNyZXQwdWFSVk9Vc1QycnlCRXFFUHJLd3o2dWNEQllLWUY0THlBTnBTUXp0dk5DOWFpMFdJRTlxaWh0Mjd0UnRweE1NUUU3dGt2Tm5BcWxpNlJndTE1TUtHS0piNGZvRFNaVTBDcHc?oc=5",
+      "published": "Sun, 22 Nov 2026 18:48:50 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز عام 1980 يطارد إلهان عمر.. من هو والدها الراحل؟ ولماذا تعود التحقيقات الفدرالية؟"
+      "suggestedTitleAr": "خلف الخبر: 4 أسئلة تفكك لغز تعثر \"أنثروبيك\" ومستقبل الذكاء الاصطناعي"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcDZrYTlOdTVmYnJEelBReDNXdF9CRXAyZHUyVlhQNjczRTk0Q0RNM0FYdWlHY3RQc3RZTVZPQ0MwOWZLSExFczk2cGlhMXMyNk81dVVVNGZfUHozUDhCV2xaaEZlNGh1ZmtkeFlsTE94dGhzVEp1UGJKOEg4Si1WdnhqVUNKcFlnTm4wd2NBZDc5TzZDeGh0c1F0OUhEcUxLUjJQSjBVVHp0MFpIay1jZXVUZmNSNXAxb3RJNTU1SkJad3VEWVRwRUhyWUNNRmtXdEJQbmtLWjNMN0NTbWhWdXZhbkUtUzQ?oc=5",
-      "published": "Sat, 28 Nov 2026 07:59:00 GMT",
-      "suggestedTitleEn": "Behind the story: Ukraine war briefing: Zelenskyy criticises Trump for calling Putin his ‘friend’; Kyiv deploys new laser weapon",
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+      "published": "Sat, 28 Nov 2026 20:20:41 GMT",
+      "suggestedTitleEn": "Behind the story: Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdk5mQnJsSjlGQ1JxaHhFRWI2a0xYVTZQUEVQdWxpNWxFNUVRN1FFYXlhSkwxM2JDNzdQSXdwSTc1TlQzNE9IeV8zd1YzcVVhNXJVSUNTakFTRVNKdmI3M28yUFZmU3hTWXlZcG1SQU81dkdrWjNaRVA3ZEJPazVJQ19ZSlFsdzh2Q3J2LXNuZHNYZHFHWEQ4UFBnWlRzVTBnb2Zr?oc=5",
-      "published": "Sat, 28 Nov 2026 14:37:00 GMT",
-      "suggestedTitleEn": "Behind the story: AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+      "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government",
+      "source": "Maui Now",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
+      "published": "Sat, 28 Nov 2026 22:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Help me move this fight forward : Petition in support of national parks - no to the elimination of officer positions!",
-      "source": "MyPetition.org",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEc4X09ZWnhsMUh5NGNYekxVdXZDV1o5TlZZb19YQUFKb29kbjF1eEc4VUtQNkhTdm92eWgydzZnM21XTFhGMmxIbW56UXRFYjJXTU90b1JCQTZiT1VNd29XVFNlT3UwcFAxVzNCVkZqRHF2SFVvWFAxSElHbTlqV3Q0N1NTX1RCWnBlUXJZNHg0NkQyVzlJbXNBaHR3QjlNdFpROFMycHFMRE1QclFYclo5cw?oc=5",
-      "published": "Sat, 28 Nov 2026 13:01:21 GMT",
-      "suggestedTitleEn": "Behind the story: Help me move this fight forward : Petition in support of national parks - no to the elimination of officer positions!",
+      "title": "The US climate scientists who left",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9heHR3T2JmRllLekNzSmQtWEVfNlJtMi1tRXU5LXFtQXVSdTVmSUlqdzJWNUR0Sm9hcTVFRmwtRkhEWjlvRWMtUTliN2s0ek51aXdLajh0dDRDM3FnOFg3LXhqRGpWYzd3N1l6Mk11ZlVmbVYzODhmalhqUQ?oc=5",
+      "published": "Sat, 28 Nov 2026 09:31:50 GMT",
+      "suggestedTitleEn": "Behind the story: The US climate scientists who left",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
+      "title": "Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
       "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWm0ydU1hTzAzNzlwbWxuYzNXZllzMXVnVXdUM1oyS1IzUm5MQW9kYzMwUGUteFZZUzJjN0NxMllWaDh6RC1vNU1HMHJ1VXpiRm9NMHZ6WnV4Q1B6dkpPb3hjX1h6U2lFa3BtUXlGSkZUUlN3V1M3bDQyWnhqOHdVZUlaNl9oSWxYeE5QdTlGVk40a1RDdXNKYUhjdVVXcml4MGZXQkFrNGJCOEhrYUZEUlRGODZ0N1BVTEc0b1JBazVuZm5xbW9qZDZCMXNINmo0bnM2WHlJbEk?oc=5",
-      "published": "Sat, 28 Nov 2026 15:18:00 GMT",
-      "suggestedTitleEn": "Behind the story: Pain is most closely tied to how healthy people feel, while anxiety and depression are most closely tied to happiness",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFlwWlFHQWwwVXFuUkdtY21sZkt0RTg4VkZXOWhWNzI5ZVlaVWpzZTNTeXh5aWpMS3I5MnpIUzRtRE1QM1VibERvRnZnb3huR3ZDbmVuUjZoUXJPbXJnbURfQnBMb2YtRjd3M0RTNk5MOHE4ZjR6TWhSQ0pITmIxelBtc3RNVzJJSWJGc1dtZFg4QnVqMmlaZXlKREFGTGVha0JsNk04OEE4dlIzWWhHNDM2Zkw3SGdFa3NyZGtrUVRGeE5SYVBuZnRCdnZnRXZDbmRCNmxmZ0lKU09LZHc?oc=5",
+      "published": "Sun, 29 Nov 2026 00:33:45 GMT",
+      "suggestedTitleEn": "Behind the story: Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Sam Bankman-Fried: Why are we so fascinated by the fallen crypto billionaire?",
-      "source": "The National",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanZabGJNLTRqZnlEOGZKRXdldUxnc3k0U08yLUZKUk00aVNLRk9wRWhJVC1XQXBNZUZvRGhhVzB5cHVHQUo4Rkk1TExseGoza2R4dUFYTnE0OGwyUlF0cEZZWFJfYjdNVG9nb3dKSVNqcHNyTkxyR2FNQUFiWEhkSE9xVkpsRHNLWElwNmtVTHdrY1ZYRk1JbGpGbWI0TVhHSDhsV3R6ZWZvclAxOHQwVXBLZXlic3M?oc=5",
-      "published": "Fri, 27 Nov 2026 17:46:56 GMT",
-      "suggestedTitleEn": "Behind the story: Sam Bankman-Fried: Why are we so fascinated by the fallen crypto billionaire?",
+      "title": "Schools and hospitals to display government art",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lSWFxeldyOGFEeGpaaWl3WG1rTWVHSFJNei1KLXl3cWxyYXhlTmNVY1llekNHRVlIYmRYRE9NZ3lEU0JRVGlyZW5RaHNUUHQyWFY4d295SkpNV28?oc=5",
+      "published": "Sat, 28 Nov 2026 07:28:21 GMT",
+      "suggestedTitleEn": "Behind the story: Schools and hospitals to display government art",
       "suggestedTitleAr": ""
     },
     {
@@ -230,7 +230,7 @@
       "title": "Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
       "source": "Comic Book Resources",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcldJVFFmV3otdzF6d1pOMEtES18wcE1FY0NSblRfOHMtV2NiZnRYMHZDcjJURnM1ZEpQRGdrVWJ3dGNUUHZzOFNtUWh3ckloS3NtMnkyMHVCRHphN0IxTGI5cFlRYUpBUnI4T21qRkxhYjRWUGc?oc=5",
-      "published": "Sat, 28 Nov 2026 16:16:11 GMT",
+      "published": "Sat, 28 Nov 2026 21:00:12 GMT",
       "suggestedTitleEn": "Behind the story: Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
       "suggestedTitleAr": ""
     },
