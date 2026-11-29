@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-29T13:13:15.274649+00:00",
+  "updatedAt": "2026-11-29T19:05:39.736733+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي؟",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGdqenUzQmh3UXFsc0F5ZEUyX1BtSlJHeUtFYXV6WE8xZ3hPYm0ybktNTVZBaVVWc3hUdW1RMFd3bWFWUFgyeTF4UGRpS0h6cWltRnFBOVliWUQ1bEJndGFnRjA0OHhVSTRZRVIybTJhbEFNNHBaTHFDaEVMbDB1Wkt5YlNSbzhycFN0alFOODJ2Wjk1b0pOMnkwYnRFaXlZeVpUNjVjaXMxVk9RUXJWVmEwZXAtM2Zhckd1RUdkcUlmbWV1X2VLQXJlNzRmZWxRVTVYdVY0UkFjTVdCSUJzZU9zWnBEZmJvVF9UTTl5dWNYVWVjUnY3LXlRWUpVNk9uS0pxUmxMRTQ0M3A5RnN6MDhfejJxQzkzWGxPTGFsSnZreFpNQjBFZzFtZWVqNVVPTEt2NlNZWlY4WWpsM2FpRlhZck9icnYxUzJpcXBoQzk?oc=5",
-      "published": "Sat, 28 Nov 2026 08:35:29 GMT",
+      "title": "3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVo3eE1RblgwZWkxNEV5cE00NmM3WDlacFZjaDUyT0dydFlONk10STlnTFl0by1Scm9yZnY2Wlg3ZXR5cjdyYldqRGFaWms5akVLaEJTR2JuOTRLT2l2dEF1b0ZvcnAta1UyRy1rLXNITkdpbXY1LVQtcWJVVjNOOVY0ZkFIQi1pV0ZxdWx1TTNfa3JEMDNHSk1aNA?oc=5",
+      "published": "Wed, 25 Nov 2026 09:37:07 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ما مصير التعليم في عصر الذكاء الاصطناعي؟"
+      "suggestedTitleAr": "خلف الخبر: 3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل"
     },
     {
       "category": "economy",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "«ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTXVYVjM0QTRYNF91MHVhVGJvVXJOZnJEcGdmbUhYRXZIZ3VmZTJGcUlnczUyX295NTlXRmxlWkZFTDNuMGN5bWtKWlBDSHJ4bnhCT2ZKT05OMVR2VEhMUjZ2Z0xMOXBOcDYwakE2Q0tCN0hGSFpZLTVkSG1nNjdsSjN4LUNwM2F4RUFHUWQ0MXpBVHlZaTR5NjQ0WGpWVXRuSmwyOE5jNXB2QWxrQWh4VHVsc0Z5dVFHTEp5VzBiMV9aS1U4a09BX053emxOR0RMMTFfcXJieTFQRklma2pNeW9JNktlbTNGM1pEYWlLMXRmZjktRDJmTnNidVpfV0xBYUxLalZoeUpOLXNYSkY4RHpxX3ZhYjQ2Mk1UeWFzdnFUX0tEY2FVdlFLNzJ6a2w2ZDdsWjJKQktCWTRIRnVpczBfdi1FRk16ODJnMzBSbWJVclhvUzc1ZlJ1bm9pU0dhMjdtTjY4WFFKYXVyYVY0ck01ZmxYQUtGVW1SZDl1M3NXZmpyMUU4dlRKVzIwcEpmMnlhM1ZhRGhDMFFlclJLQ3dXcTZBLWJmZnFiWVl3U1FmM1N0bGk3Yi1jZEl5MktGaGtrNFNKSXZCZm8?oc=5",
-      "published": "Sat, 28 Nov 2026 22:27:25 GMT",
+      "title": "وزارة الثقافة تفوز بجائزة أفضل فريق قانوني حكومي داخلي",
+      "source": "جريدة المدينة",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83UHpNb3NfM2JqZkowdS1YZTNraG9zSnhqMmJaUUI2RFJUQ1Rnb1ZTQzgtOFRHbEhYZ0xMZW9TTm9ielZXTmNMVzdNZGs3UVV2U01DOTBaZ9IBV0FVX3lxTE83UHpNb3NfM2JqZkowdS1YZTNraG9zSnhqMmJaUUI2RFJUQ1Rnb1ZTQzgtOFRHbEhYZ0xMZW9TTm9ielZXTmNMVzdNZGs3UVV2U01DOTBaZw?oc=5",
+      "published": "Sun, 29 Nov 2026 13:24:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: «ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً"
+      "suggestedTitleAr": "خلف الخبر: وزارة الثقافة تفوز بجائزة أفضل فريق قانوني حكومي داخلي"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-      "published": "Sat, 28 Nov 2026 20:20:42 GMT",
-      "suggestedTitleEn": "Behind the story: Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyUGRYdWV5UXJEMkpVMFNwY0FqUlZXYkxnVUlQNzJLSDRLZVBTaEJVRnpnWHJVdzljLVM1b2lJQkllcV9NNGlweUcyVGtIRTFnQkdfNXNGejRBaHhZdnkyM29sQnVIdDRrZHJRZGpVUklXMVpjNlZ1Y05n0gF_QVVfeXFMTTZZTHdtM2p5cXBqZWZCVklwNFcxNVZMNXA3LU1IN3BIOGFvU1lLYkhRNEFrUVg1dVdpemthRHNSQUdqN2JVQWhlcXRlM1RjTTdneTRhemRBU0hfOFBxRC11MlN2WWJhSHI0X0xWbDZMNy1MNTY4eG55WHEzbXBXZw?oc=5",
+      "published": "Sun, 29 Nov 2026 06:00:02 GMT",
+      "suggestedTitleEn": "Behind the story: K-beauty’s global boom draws investors — but can the growth last?",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption",
-      "source": "Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5",
-      "published": "Sun, 29 Nov 2026 10:40:36 GMT",
-      "suggestedTitleEn": "Behind the story: Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption",
+      "title": "503B FDA Inspection Surge Driven by Artificial Intelligence",
+      "source": "Pharmacy Practice News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
+      "published": "Sun, 29 Nov 2026 16:57:21 GMT",
+      "suggestedTitleEn": "Behind the story: 503B FDA Inspection Surge Driven by Artificial Intelligence",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "American companies got rich off Chinese households. They're shutting the doors.",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
-      "published": "Sun, 29 Nov 2026 10:33:00 GMT",
-      "suggestedTitleEn": "Behind the story: American companies got rich off Chinese households. They're shutting the doors.",
+      "title": "German Business Sentiment Rises Again as Firms Say Conditions, Expectations Brighten",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjAtZVJpLXdBRHhBRTMtSGtBR2dkRHBnLW8tMnpUYzBVOEl3SU9KV041Vi1rMFNFNEJJYlpjU2NmQllGLTdWdFRORjBQTFp4Y2hlY1NNYUVlZmRDUURwTWNGbWFncjl1aG5XUlItMDdNalNEZk1raFAzSGlWNE9aNzJidHVLWDhVUU8zMzFuZmZPVzBUYkZndHVsZG13Z3VocnR5WTZLaDBtYjg5MTNHd2J4MXpDQmt2TzgtQlVRSTFOMnFFR3ZkREJIbklreWFkeEE?oc=5",
+      "published": "Sun, 29 Nov 2026 12:47:31 GMT",
+      "suggestedTitleEn": "Behind the story: German Business Sentiment Rises Again as Firms Say Conditions, Expectations Brighten",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Climate Detection Signals Guide Adaptation Policy",
+      "title": "Nature Climate Change Framework Connects Climate Detection Signals to Regional Adaptation Policy",
       "source": "CASRAI",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV285NVQ5QlZSbFdBb29tUjNrRHlWUS1rbTRnczhfRng4akRMNmFvcmx5MjlNbmxqVlZBTHJOVDJrdTJqUVBkN2tUZl81cU1XbTVnTWVPckhfQ2ZhN0NKRnhhZVRTS05NNVpwODBzeXlEZWxwNHp5R2lkU0hBUUxXaldaVnhUaGl2b000R2lrS0xiR1ZLUzlSYmdST29yNzQ?oc=5",
       "published": "Sun, 29 Nov 2026 06:22:42 GMT",
-      "suggestedTitleEn": "Behind the story: Climate Detection Signals Guide Adaptation Policy",
+      "suggestedTitleEn": "Behind the story: Nature Climate Change Framework Connects Climate Detection Signals to Regional Adaptation Policy",
       "suggestedTitleAr": ""
     },
     {
@@ -206,7 +206,7 @@
       "title": "BDSM practitioners report higher well-being and more secure attachments than the general public",
       "source": "PsyPost",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlp6S0ZBSGhZbmpWLXh1TlR4czBKRFVJS3JScnloSmRicl9aZkVHdG1HMGM3QUt6NGdKeW1FWnBxNFNNZXF6aGZwMEtvQnIzUkZfNDZ3bFprc1JUNkcwYjhUT3Y3NFJ6My1WRWdLMXpLU01oTG0tY2tvXzBjY2ZEbFJiWUh5SC14eXZNem5SamtMZFdDSm1SYmRLclZMNXFNc2dYRWhtWmk?oc=5",
-      "published": "Sun, 29 Nov 2026 13:08:22 GMT",
+      "published": "Sun, 29 Nov 2026 13:27:20 GMT",
       "suggestedTitleEn": "Behind the story: BDSM practitioners report higher well-being and more secure attachments than the general public",
       "suggestedTitleAr": ""
     },
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "‘Hexed’ Review: A Disney Movie in Need of Magic",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjFIeTRFb1hmMFJ4UUdMNUxxd2MxRzdkZW03d1hVTGpfcWVTT3BaRkRMSXVHUmlvenR1WVBaUEpzNDlQRXpxTEpUb2pLZkhnVl9aTnZtT2k2LVQ3Wm0weEV5RTUtbTlaOVlaaVplWER3SGdTOV9YdGF5ZHNLc2hyUzZKTHpmb0lKQkNmLXVoMW9zT3owcEE?oc=5",
-      "published": "Sun, 29 Nov 2026 03:45:16 GMT",
-      "suggestedTitleEn": "Behind the story: ‘Hexed’ Review: A Disney Movie in Need of Magic",
+      "title": "Culture also rebuilds after emergencies: UNESCO documentary launches national tour in Mexico",
+      "source": "UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWFCbVRhdXZGWTkwbm5MV3NvcWhNNU9SUHQ1U3ZZaEN1RDJZSks2TW04RzYtV3FqM0xFTkw3bUd6eXFXMWdTMVVhRDdWS2FIQlRKbF84T1M5ZE9ITnBweGlSN3huRXNESFFXYndhWXd1aGFMU1FqWjNEamVVUXI3Wko3Z1pDQUY4YWFSR0ZCdW9lZjJrQzJDNWsxNF9ZUGM2MmZwVlVlOTF5Vk5jUzZuRjNtWlFxS2FwazlENll4SHc?oc=5",
+      "published": "Sun, 29 Nov 2026 13:14:49 GMT",
+      "suggestedTitleEn": "Behind the story: Culture also rebuilds after emergencies: UNESCO documentary launches national tour in Mexico",
       "suggestedTitleAr": ""
     },
     {
@@ -247,9 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/science: HTTP Error 429: Too Many Requests",
-    "ar/economy: HTTP Error 429: Too Many Requests",
-    "ar/society: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
