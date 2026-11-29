@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-29T01:25:55.936513+00:00",
+  "updatedAt": "2026-11-29T07:27:13.043749+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVo3eE1RblgwZWkxNEV5cE00NmM3WDlacFZjaDUyT0dydFlONk10STlnTFl0by1Scm9yZnY2Wlg3ZXR5cjdyYldqRGFaWms5akVLaEJTR2JuOTRLT2l2dEF1b0ZvcnAta1UyRy1rLXNITkdpbXY1LVQtcWJVVjNOOVY0ZkFIQi1pV0ZxdWx1TTNfa3JEMDNHSk1aNA?oc=5",
-      "published": "Wed, 25 Nov 2026 09:37:07 GMT",
+      "title": "ابدأوا بأنفسكم... قبل أن تبدأوا استخدام الذكاء الاصطناعي",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQaVJkSzJzRWt3cy1wdWNucVhSTElpVnBrUnVPTTRYZVdxTlhPOVA5bVZEajA0WXRYZy1XOUFiSW4zMDVfSGY0dVNNYUhWNVhFLXFYUEdmX1FtQ2xFb3lNSGNXc2UyVS1GZW96UmhacVp2SHFwc1dtS0RjdmtlZlE2SDI4RGYzZGtWejAxN1E3YlZjMXZfVm1wMlhoUDQ5bEh6TVFnTGtSMVRwdjByVkJ5LTdWTnpEd3B5QUkyQVVJVjNEZ3Eyc0NXWWdIcVNvZDBGNDFYSk9BQVFoWlFGMllXQWh6X3lKMHNZdUNacGRDcWZTOEJoOVZEUzZRRno1WTdvcnhnYWFtMnJ0R1U5OW5VdjJCTzlKekU4QTNYeWNuR0o2OVAwbXlVMkJTajc5dFBHcm1RMFFzQS1CbFRiMy03UmRQd2hGNVd5NTF2VWRkcmN3SldkS3MydkRQNFdoZkE2ckhTRkZIb09FUGZZQV9MdWdCWFhaZmFieHhiZmlCSWRoRWZKMjc3ZGZlSEE3Y0pOaVIyY2FVUnMtb01URnc0VlVHWl81djZwWjBTU2ljYVhmRVg2YjRQY1V3SHFCMndwaVZndF9hUEc4SVNkVTBWYzdmVHl5ai1hanR3?oc=5",
+      "published": "Sat, 28 Nov 2026 12:49:21 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل"
+      "suggestedTitleAr": "خلف الخبر: ابدأوا بأنفسكم... قبل أن تبدأوا استخدام الذكاء الاصطناعي"
     },
     {
       "category": "economy",
@@ -71,29 +71,17 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة",
-      "source": "UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZURVMjRJWmFVZTRubF84SDlGdTBVb2xQQnVBS1k2dzlMMTBpbEQtdzVfelhyU0tmYl9yc3U5NUZvZ0VTYTVUcFVURnlsZGJJZl9PY0RhTkNGbzJFLW85bGVtaGNKN2pEWXBOQWlHcDNRZU8xOVJRYVEzbnJjTEMxajBVU2FUTUlMbUtfVUtuWnlNOEFpNlBfNTlFME5XRDBMMEQ5VDc4QmdoM25sdlFPYQ?oc=5",
-      "published": "Thu, 26 Nov 2026 19:29:30 GMT",
+      "title": "بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52TmkwemVtWG9henlVdEVUcUkwR3FHX2phcGpDMnpieU4zYmFFU3lIcHhIRGl5ZUFvdktfVm52LTZaNjZrcXc?oc=5",
+      "published": "Tue, 24 Nov 2026 00:05:54 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة"
+      "suggestedTitleAr": "خلف الخبر: بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي"
     },
     {
       "category": "society",
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
-      "region": "arab",
-      "title": "مكتبة الملك عبدالعزيز توثق ذاكرة المجتمع السعودي وتحولاته الثقافية",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPcE84aTg2Y2lodGVmVURBdklGNGZPMmtNYUFVRTJkZ2dOYjFTN3JnX0xtNmVfSlN4bC13a2RDcTR4ajZPUFo3YkFQd2xNRWlUcmVuTlB2R081UTVYUTJKWXFtQVJmSWUwZGt2VUI1a0tPRzRta1RwU29mSV9hczk3TUQyaHdLc05Tb05rajVpdWE5azlKQ3BxOVBCb0hSZktrRXRHM3ZMazI5Q2tKQUhZWEQ5RTFkZHdEY3plYkM1TmkzemMzajhURzc4b3dRdld0MFB0Mm9VUkNYN0l5all1dTl4WEZIaEZjMGtVOXV4QVVlY0R2Tlp5T2oyWUdoSy01WmRUeDhLUUtaUkx4LTJ1RHNKQkJoSl84aDhOeEVULThWcXJfel9oSnJsbXZkdzBKQjdrMW5udEFFLU8tZFB4cWhpeHVvampvLUgxRloyVWJPazVPOHFWRVRwSDg1Uk55Q3lBNXBmOEhia1B0eWY2R0pkMTRSQXAyUE8xZTVySVFZYVhJNENRY0VucElQZTJlQlhOZXU4MDJ0RGM3R3B2eUEtTkFCUGJRdVhMOExaN1JsWGE3YW1FNmZmOTgyM2JMdUZPVmhoeEdTRTVpTUdpUjZTcTJpZlNQY2l6emRoYkdtczBTTmRpak9feEYtWXliMmZUTS1LLXY0enJZWThOcUVvMHFNN0VZcGZvd2pyQkFEeVBURjAwTGpQTG9CUkpxOW1uZzd5UHB3dUJHdFVRa3BjTHVfeC1qX2fSAb8EQVVfeXFMT2o1WnBsNzFhd0NYRG9XeFUxU2laMUY1bjlUVzAzdTA4dHl0ZE83U0EwT18ybUlKMDZfTzdod0RoMlVTbGJDeFhPX1Q0d25vazRlbFRWRWV6TkdmQzYyV3liUEdEM2E4ZHdWQzJHcWYxN19uLUYtT0tkcFRFMzFzODVqaHBOOVBHVzE1ODVvbG5xVkRJaW03VXhYZ0VTVVA2WUZDQ0tEaFI3QWI1Nm5tdVpNWElZdHA4Y01IVmx1VnJCSmpWaFN1aHZ6elFJY2MzX01EQTcxRU5lOHhtQTVqNmJ1UU5qNUV4dGlrWGlQa2hxZFUzUThEZG10U3BLTTl6WUtaTEQtUWJWZXpsLVBtTlU0dzNvMGlUNG0wRjlMM09Gdkt3a2wyV0hiby15dmxuWnhnR250TmhkekZJTUI1VVBsTGZ0a1lPVWhJeU9UTC1XVzZxNlFMQzlOX1hrZTVKT0dNWTd1c25tUWZiS3JURTktY1pQVXlDOVAySHVFZ3pxSlF6RnBPSjFpaEpDQXlhTzd5a0VwQ294TGdQVjdwSE1aOGVVdzBvSE1TRWJSeGxpMFF3NTRlb1BUQlQ0c2kyblBjZkRYMnBTQW9NZVRCMzBoMEVhVU1TenR1dXk2ODFpcDVOUVNkblJwcTBGYXdIdnZQQURGdHdTeVhZeGJaN3BwSnF6dC1aSTJwSWh3V3RuQVYyNFZObEsyTnhLcGxNemNTdV9nYWktYUdDQU9MSk9OZDdtRGF4VHMwNWFuVFE?oc=5",
-      "published": "Wed, 25 Nov 2026 11:48:00 GMT",
-      "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مكتبة الملك عبدالعزيز توثق ذاكرة المجتمع السعودي وتحولاته الثقافية"
-    },
-    {
-      "category": "culture",
-      "categoryAr": "الثقافة والفنون",
-      "categoryEn": "Culture & arts",
       "region": "arab",
       "title": "ثقافي / مكتبة الملك عبدالعزيز العامة توثق ذاكرة المجتمع ومرويات الثقافة",
       "source": "وكالة الأنباء السعودية",
@@ -103,16 +91,28 @@
       "suggestedTitleAr": "خلف الخبر: ثقافي / مكتبة الملك عبدالعزيز العامة توثق ذاكرة المجتمع ومرويات الثقافة"
     },
     {
+      "category": "culture",
+      "categoryAr": "الثقافة والفنون",
+      "categoryEn": "Culture & arts",
+      "region": "arab",
+      "title": "الأحساء تستعرض تجربتها في توظيف الثقافة والإبداع بمؤتمر اليونسكو في المغرب",
+      "source": "جريدة المدينة",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4teXU0bGZtVEZxYS0yZkUwU1Z6TERnY0NOSDRwUWM5alhDcTFRLURueF9aSWw0czNhNzV0N0ZwMFFWU1JoYktITVg0Q3llNS0xVFl1M2x5MNIBV0FVX3lxTE4teXU0bGZtVEZxYS0yZkUwU1Z6TERnY0NOSDRwUWM5alhDcTFRLURueF9aSWw0czNhNzV0N0ZwMFFWU1JoYktITVg0Q3llNS0xVFl1M2x5MA?oc=5",
+      "published": "Sat, 28 Nov 2026 18:00:00 GMT",
+      "suggestedTitleEn": "",
+      "suggestedTitleAr": "خلف الخبر: الأحساء تستعرض تجربتها في توظيف الثقافة والإبداع بمؤتمر اليونسكو في المغرب"
+    },
+    {
       "category": "mystery",
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "4 أسئلة تفكك لغز تعثر \"أنثروبيك\" ومستقبل الذكاء الاصطناعي",
+      "title": "لغز عام 1980 يطارد إلهان عمر.. من هو والدها الراحل؟ ولماذا تعود التحقيقات الفدرالية؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPMlYxSU5vMzNJV1lMdS0xRGJiakNTYklpSXFzQXlKeVN0NlNHRXRJSWZFRG1RTlE1SXhRRjl6bG9LMVRzMWgzU3p2VHRoYXBiWGpoUi1HenhkVXdlOFZXd2lTYXlJb2lDZGZQbXdCa05fUGpuYVUzWWJCZnhvZUVQOXRHaHZRU0QwOVU4SFdubm1MWkdNM3BVdWxwcUEyYmpHTzI4ZFRRSk9HbDdmMTFNWk5QSU10X1c0XzBBOS1xYm1ZbGNRZzNtS09QaEFNOVRJbV83MzBVcFJfS0hSQUtHZG9NWlBvbUNtQ2hDckNyZXQwdWFSVk9Vc1QycnlCRXFFUHJLd3o2dWNEQllLWUY0THlBTnBTUXp0dk5DOWFpMFdJRTlxaWh0Mjd0UnRweE1NUUU3dGt2Tm5BcWxpNlJndTE1TUtHS0piNGZvRFNaVTBDcHc?oc=5",
-      "published": "Sun, 22 Nov 2026 18:48:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPSUZmZ2ZGcDd2ZFoyWXlVVE42ZF81UlpGWldQMmIteXlsNURhRXJDNTNZX0RqS2lVdWxGU2FKZmtoYzBQU1JjX1ZTSWJrbklvNWpUbXJ4eVBrZ3JSNjk4Q2pZSVFLdXU1UFJKTGZfZ2x0X3RJSGcwUnZ2UDhjdlFlRXZSVnVYVGt1NUZvSWFFYjhYNnl4VGFfVmZDNm9naVFHclJ5dTVlVHF5eTRmLU9GRmxRRGVNVTJVUXItTjBlZ0dkY1JiU01LaXdUNmN4WEI4TTlKSzQ3ZEMxTUlDdzdadG1nWUdCcGF5ZFBWU2lXQTNXUWtGQ1g5R01HSmZ6clpyZWJKRGpwVm5XbmtZa2s0WGgzY1VGZjNsYUFEekFCc3JPZ2tZRnJ1Ry00dzY3SE9HLVVjcEh4djZUTXFGNkhid2FUT0ZpTGRNVk4yaTU4SmNlUQ?oc=5",
+      "published": "Thu, 26 Nov 2026 18:16:47 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 4 أسئلة تفكك لغز تعثر \"أنثروبيك\" ومستقبل الذكاء الاصطناعي"
+      "suggestedTitleAr": "خلف الخبر: لغز عام 1980 يطارد إلهان عمر.. من هو والدها الراحل؟ ولماذا تعود التحقيقات الفدرالية؟"
     },
     {
       "category": "space",
@@ -134,7 +134,7 @@
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-      "published": "Sat, 28 Nov 2026 20:20:41 GMT",
+      "published": "Sat, 28 Nov 2026 20:20:42 GMT",
       "suggestedTitleEn": "Behind the story: Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "suggestedTitleAr": ""
     },
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government",
-      "source": "Maui Now",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
-      "published": "Sat, 28 Nov 2026 22:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government",
+      "title": "The Human Limitation of Artificial Intelligence",
+      "source": "CPA Practice Advisor",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:49:25 GMT",
+      "suggestedTitleEn": "Behind the story: The Human Limitation of Artificial Intelligence",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Small business Saturday trend has big benefits for Michigan economy, group says",
-      "source": "Michigan Public",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYVBYblVHUXFxQnByYTI0MUliQ3VzcjJxd3l2M202WEExNlZwSWtUdTJMX3FmMHhUZ0tRLUNpakJ0UlZQSDd5X2hYbFkwQmNaaVFwc01pcDJzV2hnM2hEcHdmaVctamV3a0N0ZkFmWVI2T0k0bExHc1ZLOW5QaW1oVGNWME1qYXFOSEFQeVFOUGlyN2tNT0FPQVpUaEd3TWh4ZTJwbm12ZnI1aWRqMVFHVVpkRU9Nd3Qxc0pSR2g2OFVTVHBvZnFj?oc=5",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Small business Saturday trend has big benefits for Michigan economy, group says",
+      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "source": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzBZNFEwSTdwdmZOU3pXM1A3b0pFWjRjQmZxMjY5M09DOTdjTng5U0o4TDYyRGFvd1JZWXRxSHNINlZTNUNxMnR1NnVzMngtZWhzTnFWTmc0WXJCbmY0czBsMGxwdkZYMEExbndZbzl4LVBtaFotaTlDOTAwWVYweG9kOVA?oc=5",
+      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+      "suggestedTitleEn": "Behind the story: Businesses are embracing AI — the UK hopes its economy will feel the benefit",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "The US climate scientists who left",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9heHR3T2JmRllLekNzSmQtWEVfNlJtMi1tRXU5LXFtQXVSdTVmSUlqdzJWNUR0Sm9hcTVFRmwtRkhEWjlvRWMtUTliN2s0ek51aXdLajh0dDRDM3FnOFg3LXhqRGpWYzd3N1l6Mk11ZlVmbVYzODhmalhqUQ?oc=5",
-      "published": "Sat, 28 Nov 2026 09:31:50 GMT",
-      "suggestedTitleEn": "Behind the story: The US climate scientists who left",
+      "title": "Climate Detection Signals Guide Adaptation Policy",
+      "source": "CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV285NVQ5QlZSbFdBb29tUjNrRHlWUS1rbTRnczhfRng4akRMNmFvcmx5MjlNbmxqVlZBTHJOVDJrdTJqUVBkN2tUZl81cU1XbTVnTWVPckhfQ2ZhN0NKRnhhZVRTS05NNVpwODBzeXlEZWxwNHp5R2lkU0hBUUxXaldaVnhUaGl2b000R2lrS0xiR1ZLUzlSYmdST29yNzQ?oc=5",
+      "published": "Sun, 29 Nov 2026 06:22:42 GMT",
+      "suggestedTitleEn": "Behind the story: Climate Detection Signals Guide Adaptation Policy",
       "suggestedTitleAr": ""
     },
     {
@@ -206,7 +206,7 @@
       "title": "Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
       "source": "PsyPost",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFlwWlFHQWwwVXFuUkdtY21sZkt0RTg4VkZXOWhWNzI5ZVlaVWpzZTNTeXh5aWpMS3I5MnpIUzRtRE1QM1VibERvRnZnb3huR3ZDbmVuUjZoUXJPbXJnbURfQnBMb2YtRjd3M0RTNk5MOHE4ZjR6TWhSQ0pITmIxelBtc3RNVzJJSWJGc1dtZFg4QnVqMmlaZXlKREFGTGVha0JsNk04OEE4dlIzWWhHNDM2Zkw3SGdFa3NyZGtrUVRGeE5SYVBuZnRCdnZnRXZDbmRCNmxmZ0lKU09LZHc?oc=5",
-      "published": "Sun, 29 Nov 2026 00:33:45 GMT",
+      "published": "Sun, 29 Nov 2026 00:37:28 GMT",
       "suggestedTitleEn": "Behind the story: Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
       "suggestedTitleAr": ""
     },
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Schools and hospitals to display government art",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lSWFxeldyOGFEeGpaaWl3WG1rTWVHSFJNei1KLXl3cWxyYXhlTmNVY1llekNHRVlIYmRYRE9NZ3lEU0JRVGlyZW5RaHNUUHQyWFY4d295SkpNV28?oc=5",
-      "published": "Sat, 28 Nov 2026 07:28:21 GMT",
-      "suggestedTitleEn": "Behind the story: Schools and hospitals to display government art",
+      "title": "‘Hexed’ Review: A Disney Movie in Need of Magic",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjFIeTRFb1hmMFJ4UUdMNUxxd2MxRzdkZW03d1hVTGpfcWVTT3BaRkRMSXVHUmlvenR1WVBaUEpzNDlQRXpxTEpUb2pLZkhnVl9aTnZtT2k2LVQ3Wm0weEV5RTUtbTlaOVlaaVplWER3SGdTOV9YdGF5ZHNLc2hyUzZKTHpmb0lKQkNmLXVoMW9zT3owcEE?oc=5",
+      "published": "Sun, 29 Nov 2026 03:45:16 GMT",
+      "suggestedTitleEn": "Behind the story: ‘Hexed’ Review: A Disney Movie in Need of Magic",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
-      "source": "Comic Book Resources",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcldJVFFmV3otdzF6d1pOMEtES18wcE1FY0NSblRfOHMtV2NiZnRYMHZDcjJURnM1ZEpQRGdrVWJ3dGNUUHZzOFNtUWh3ckloS3NtMnkyMHVCRHphN0IxTGI5cFlRYUpBUnI4T21qRkxhYjRWUGc?oc=5",
-      "published": "Sat, 28 Nov 2026 21:00:12 GMT",
-      "suggestedTitleEn": "Behind the story: Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
+      "title": "The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
+      "source": "Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnFiN2t5SEY5SFlJRVNJZFNzS242T3JLb00teHVCOGFKNWRjZ3lPV0JHSllOeTZBenpjTGQ0c0VZOU5YTkNwNF9MelV1aWdPb1pCT1BWT2tCbXBHNXUtRVFUalBfZUlNd0NzMGY1NXRLSlN1LU16NXNpVndYR2sxekhHS1N6OWNiSW1Z?oc=5",
+      "published": "Sat, 28 Nov 2026 03:40:02 GMT",
+      "suggestedTitleEn": "Behind the story: The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
       "suggestedTitleAr": ""
     },
     {
