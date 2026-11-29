@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-29T07:27:13.043749+00:00",
+  "updatedAt": "2026-11-29T13:13:15.274649+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,48 +11,48 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "هل تخلت السعودية عن رؤية بن سلمان؟",
-      "source": "الحرة",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBveHU0T2E2ZjI3RHBfQUJpMkFGRWRvT0dZQy1ucTZMb21hbEdmdzRjMmc3N1ZtemM5cnJCRUd3?oc=5",
-      "published": "Fri, 27 Nov 2026 07:48:18 GMT",
+      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:22:43 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل تخلت السعودية عن رؤية بن سلمان؟"
+      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "بلاغ مواطن يقود إلى كشف أثري بارز في مصر",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcnlVamhDenh5ZkNHbW56TWZ2aVJreHVvaDVKOHhEZXcwS3RmMU5EcGRlOENwS1diR1FFUUNkVmdtam9tNm5ld3RncTVyOWxHU1djSFZqRXhZOWcxZnpWVlhZMG0wd29HMlJESXNreXlnM0wzTnVtSEYyWFFPcGZlRUh0dlRUWjBObTJOWG9pcE5JUUtyaWF0bm1RMFpJbFVrMzIxRkJRRXJfZUp4NDR0dFhjQ09qam80YXpFVjB1SzRwcDBybkYtci1falVxNGFVeVByaWxpdjV4cE9jUlhzejByV2p1d25ObzJEMW80WFF3SEVxQ0NPbTRJbUFuX09PZWt3dTh1NXlyMkx2MDV4ZS0wQ29QUkstRHNVZEFqRGdyckZNbndvY0pHU3QwaWxaV3NsOGs5Z1ZlcGhFa2ludWUwSFA4bTNFTlozRHpvM3BIaXRjMUJTQnB1MWF2OXlPVlVGOHhndGJocnZGeEZ4WXVsb0JMT0RwTFdaZFBRMWxqemtoUXRYa0xmbGgyZ2hqWWRCQXFsVGo4NmdBaDhib2VlRE1ldw?oc=5",
-      "published": "Sat, 28 Nov 2026 18:49:40 GMT",
+      "title": "نائب الرئيس الإيراني يقلل من آثار الحصار البحري الأميركي",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNeGxQMEJxTVItOHZ1NmVsT1ZSd2xRcGg5NFdvS1pxSnd6SXZsNzBjTmNQc2xnQlFHbkxWdE45dkNKdm44eE5vSS02LTBwbkxTVzJSNlJyRGVnVE9YT2N6cm83S05JdW9LNmotRDJXSXFMYk10WU1QdGdaWG5xWUQ4WUEtME9hQW9LUW5iWTc1TUdpWkM0MnpiZWR2UURXUkQwZS0xOG44aW9qUVQ3d1RJNi1ZakJfUkNkeUJpcWt6Q280RmtxMnR0d1ZnbEVvOWFzZ05ZOUQycHZPNmVMYVZQS2pEQ1FLeENqOTRLZ0p6QVhta1ZhMHdYc3JSSHFQc3JmZDliQ0tQbmJrOEhUSEctS0dmaC0yMnFGRzBMa0ZicWxYU2tLYlZGbjV4cC1iMWZqOEpWNE1NLWc3TjNMM05qS0tkYl9QYmdGOEthT2lpbXlkY2FKcUVvVGMwSXFHV0ViQ0JseEl1d1ZXNS1ucWFXZ3lndDVPTGlNSjhZNm0zN2tXaHA5ci1pbEpIeXhuOTdqUVBaNkVjZGdMU2ttX2tneXo5QzZoeExzUGxDZTQtOHR3eE4xRGdrXzRISEJGRl9vUXZJT0phX3Y0RFFqZWFqQ1FyemU2Ukd4NGhud25Yd9IB5ANBVV95cUxPY3drR1R1N043QTJDTWVON1IyTUFNZm9SRjdoU3JmZk5Nd1hoOTgtc2VxbWw2Q2wtQ2k1N1VWekVMY0RHbW15a2UyemtqWmRidE5QQlJ5blgyTFVnaEl2T2JvUGEyS0tLa2R2bVg5SU9uMkgwbmJEdW1vSWFWc21VUHVqNzJlNUV2UGhRdnZqSzVXOFlTN1FyODBMbGJqVkFXM3Rra1BObU0zcEJieHFEMHhxVXhRdnJuUzg1eXh5elo4RXBKWUY1THYwNlV4UXdOSWZhQW9BYWJ2ZU9zVFpCNEE2dDVzRzVPY2lUUHBoQ2pNcmdfcDduSmxOWXVMMHZYMV90TGJOT012WlhicmFIRGM4aXhOUUNGUEF1VktTUm04WlBCcUtXVnN3WHJuMUkxU0tRV041ZWg4OGMtN1RONURYbkxmZ1kyVjJzSEdqYnVjYmRKLWFtakJxLXJvWDBiS0RJcVZoLXp6YVJLdWh4aE1OelFDWGVNSUtNamZQNzB2YlJmTGZmdlFYYm1DeVZibEs2d0ZvMTdhYUlYeXh0YkVlMDZfcldOejJscmtVc0pSU3VubmtSVGdIX3NDaW1MRl85ZWJJb1ZIRjlJZlBsbW43c2ZROEFLQTRMN3d5XzBXM3dm?oc=5",
+      "published": "Wed, 25 Nov 2026 07:00:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بلاغ مواطن يقود إلى كشف أثري بارز في مصر"
+      "suggestedTitleAr": "خلف الخبر: نائب الرئيس الإيراني يقلل من آثار الحصار البحري الأميركي"
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / جامعة الملك فيصل والأكاديمية الصينية للعلوم الزراعية تبحثان توسيع التعاون العلمي والبحثي",
+      "title": "علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE14NUN4UWROeHZJSW45UHNRWHI0aGxsMjN5OFhBYmRCUVZDQm9vUXhmMGdMc1NrZkg0OWNPWEs4QUFGVHN0?oc=5",
-      "published": "Thu, 26 Nov 2026 11:07:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ZMlVOUnQ1VHVxMHc1cTMwcmZiN2phczBOZ3lfUDc0V0pRLUpMRGVSQ3VHREVOLWFkNlRoNjFYNy1PdE9PdGc?oc=5",
+      "published": "Wed, 25 Nov 2026 07:53:09 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة الملك فيصل والأكاديمية الصينية للعلوم الزراعية تبحثان توسيع التعاون العلمي والبحثي"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة"
     },
     {
       "category": "technology",
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "ابدأوا بأنفسكم... قبل أن تبدأوا استخدام الذكاء الاصطناعي",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQaVJkSzJzRWt3cy1wdWNucVhSTElpVnBrUnVPTTRYZVdxTlhPOVA5bVZEajA0WXRYZy1XOUFiSW4zMDVfSGY0dVNNYUhWNVhFLXFYUEdmX1FtQ2xFb3lNSGNXc2UyVS1GZW96UmhacVp2SHFwc1dtS0RjdmtlZlE2SDI4RGYzZGtWejAxN1E3YlZjMXZfVm1wMlhoUDQ5bEh6TVFnTGtSMVRwdjByVkJ5LTdWTnpEd3B5QUkyQVVJVjNEZ3Eyc0NXWWdIcVNvZDBGNDFYSk9BQVFoWlFGMllXQWh6X3lKMHNZdUNacGRDcWZTOEJoOVZEUzZRRno1WTdvcnhnYWFtMnJ0R1U5OW5VdjJCTzlKekU4QTNYeWNuR0o2OVAwbXlVMkJTajc5dFBHcm1RMFFzQS1CbFRiMy03UmRQd2hGNVd5NTF2VWRkcmN3SldkS3MydkRQNFdoZkE2ckhTRkZIb09FUGZZQV9MdWdCWFhaZmFieHhiZmlCSWRoRWZKMjc3ZGZlSEE3Y0pOaVIyY2FVUnMtb01URnc0VlVHWl81djZwWjBTU2ljYVhmRVg2YjRQY1V3SHFCMndwaVZndF9hUEc4SVNkVTBWYzdmVHl5ai1hanR3?oc=5",
-      "published": "Sat, 28 Nov 2026 12:49:21 GMT",
+      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGdqenUzQmh3UXFsc0F5ZEUyX1BtSlJHeUtFYXV6WE8xZ3hPYm0ybktNTVZBaVVWc3hUdW1RMFd3bWFWUFgyeTF4UGRpS0h6cWltRnFBOVliWUQ1bEJndGFnRjA0OHhVSTRZRVIybTJhbEFNNHBaTHFDaEVMbDB1Wkt5YlNSbzhycFN0alFOODJ2Wjk1b0pOMnkwYnRFaXlZeVpUNjVjaXMxVk9RUXJWVmEwZXAtM2Zhckd1RUdkcUlmbWV1X2VLQXJlNzRmZWxRVTVYdVY0UkFjTVdCSUJzZU9zWnBEZmJvVF9UTTl5dWNYVWVjUnY3LXlRWUpVNk9uS0pxUmxMRTQ0M3A5RnN6MDhfejJxQzkzWGxPTGFsSnZreFpNQjBFZzFtZWVqNVVPTEt2NlNZWlY4WWpsM2FpRlhZck9icnYxUzJpcXBoQzk?oc=5",
+      "published": "Sat, 28 Nov 2026 08:35:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ابدأوا بأنفسكم... قبل أن تبدأوا استخدام الذكاء الاصطناعي"
+      "suggestedTitleAr": "خلف الخبر: ما مصير التعليم في عصر الذكاء الاصطناعي؟"
     },
     {
       "category": "economy",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "الأحساء تستعرض تجربتها في توظيف الثقافة والإبداع بمؤتمر اليونسكو في المغرب",
-      "source": "جريدة المدينة",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4teXU0bGZtVEZxYS0yZkUwU1Z6TERnY0NOSDRwUWM5alhDcTFRLURueF9aSWw0czNhNzV0N0ZwMFFWU1JoYktITVg0Q3llNS0xVFl1M2x5MNIBV0FVX3lxTE4teXU0bGZtVEZxYS0yZkUwU1Z6TERnY0NOSDRwUWM5alhDcTFRLURueF9aSWw0czNhNzV0N0ZwMFFWU1JoYktITVg0Q3llNS0xVFl1M2x5MA?oc=5",
-      "published": "Sat, 28 Nov 2026 18:00:00 GMT",
+      "title": "«ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTXVYVjM0QTRYNF91MHVhVGJvVXJOZnJEcGdmbUhYRXZIZ3VmZTJGcUlnczUyX295NTlXRmxlWkZFTDNuMGN5bWtKWlBDSHJ4bnhCT2ZKT05OMVR2VEhMUjZ2Z0xMOXBOcDYwakE2Q0tCN0hGSFpZLTVkSG1nNjdsSjN4LUNwM2F4RUFHUWQ0MXpBVHlZaTR5NjQ0WGpWVXRuSmwyOE5jNXB2QWxrQWh4VHVsc0Z5dVFHTEp5VzBiMV9aS1U4a09BX053emxOR0RMMTFfcXJieTFQRklma2pNeW9JNktlbTNGM1pEYWlLMXRmZjktRDJmTnNidVpfV0xBYUxLalZoeUpOLXNYSkY4RHpxX3ZhYjQ2Mk1UeWFzdnFUX0tEY2FVdlFLNzJ6a2w2ZDdsWjJKQktCWTRIRnVpczBfdi1FRk16ODJnMzBSbWJVclhvUzc1ZlJ1bm9pU0dhMjdtTjY4WFFKYXVyYVY0ck01ZmxYQUtGVW1SZDl1M3NXZmpyMUU4dlRKVzIwcEpmMnlhM1ZhRGhDMFFlclJLQ3dXcTZBLWJmZnFiWVl3U1FmM1N0bGk3Yi1jZEl5MktGaGtrNFNKSXZCZm8?oc=5",
+      "published": "Sat, 28 Nov 2026 22:27:25 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الأحساء تستعرض تجربتها في توظيف الثقافة والإبداع بمؤتمر اليونسكو في المغرب"
+      "suggestedTitleAr": "خلف الخبر: «ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً"
     },
     {
       "category": "mystery",
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Meet the local archeologist who helped unearth Kansas City’s Indigenous history",
-      "source": "Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QRHkyLXhLNUlZeFVCd0JIUFY2VE4ybDh6Yjc0c0lCbmFtZWNHN3IzZlNaSVN4OXp4UGFRLURzRW02bzlaeUZZSHpBNFhVWVdSRHFuZXVEa0JOcWVsaHBURFk0LVNGQTV1ZDFEdWxZNNIBb0FVX3lxTE9IUEZKekhZdEJxdUdEX1JHY1dwcXlTVE83WFc3emM1aEd3UkkzbDZ1OXhpc2l1c2NmNGZOc24xcng5LWxfdDhWT2ZBWUtEN2FSZzg4UngyaVNzWlJTZWtreHNjbTNOLWNuanVHbFY4bw?oc=5",
-      "published": "Sat, 28 Nov 2026 11:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Meet the local archeologist who helped unearth Kansas City’s Indigenous history",
+      "title": "Bombshell Discoveries At Wyoming Mammoth Site Could Change Human History — Again",
+      "source": "Cowboy State Daily",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPejZQcWMyQWR0YU1FcWllYjdyMnB2WUJXUVEzbGNrRWY1U3NHYVdjeEZCS2hZQ1pVN1puWmFja2JwUEZ0NkFKUDFUYjJ0YXRKQ2dSaWNMOXhLRGxEcU5aeVQ1dW1ZUzF6RWg1NEZWWTJTZXBBcENFc2JrMVRXdEV3aHJIQ1h2bVV6amEzYlVBU2d3M2R6bHNLV2oycmJGeDhmQjc5RDZQRk5LRHR0WC1lZ05WRlJBQmt5NlVZ?oc=5",
+      "published": "Fri, 27 Nov 2026 22:47:00 GMT",
+      "suggestedTitleEn": "Behind the story: Bombshell Discoveries At Wyoming Mammoth Site Could Change Human History — Again",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Scientists may have discovered the hidden root cause of allergies",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CVUFQSHdSZFp2NFVxaXNmd2hXcGY5QXU3b0l3b3VtMVd5TWVHbW44dEZkZHdldWZIaF9YVnJibWVycVBuZDZ4SzhpbS14WW5WbUdCUkgxNDN1YXRXckVkME5YeEYyZFI5QmtBemo3Yw?oc=5",
-      "published": "Sat, 28 Nov 2026 13:58:55 GMT",
-      "suggestedTitleEn": "Behind the story: Scientists may have discovered the hidden root cause of allergies",
+      "title": "Discovery of shikimic acid as a novel Nrf2 activator that alleviates MNNG-induced chronic atrophic gastritis",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13LUlLTlVXakhOa1pQRkNMRFlDNm1ZMEc2anE2dDZyYWxmMlJ1b0FkRDJhUUNDc1JYSkxMQUpvNl91U2p4Zllua2xXcUlOQ002X3hSeXE5Q25XSDAxcy1N?oc=5",
+      "published": "Sun, 29 Nov 2026 07:43:02 GMT",
+      "suggestedTitleEn": "Behind the story: Discovery of shikimic acid as a novel Nrf2 activator that alleviates MNNG-induced chronic atrophic gastritis",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "The Human Limitation of Artificial Intelligence",
-      "source": "CPA Practice Advisor",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUZHX1B3UXJDeWxaVXNjQnE3T1ZUbl9aOG9YWXVvdzg4M1J3aGw4bUxiTzkzRkhOUUwybGphM0NKRGE0czdBcWFxZ24wMURnaldkQWdRZTVwQnNsajVLN3hYZGc4TGdrN21WX3dURVFxVzNzTDBMcm52S1RKWkZMUVhnejh3em01bjVaYXdaTmktUlVzZU05V1VUZGNmRHl5N3Mw?oc=5",
-      "published": "Sat, 28 Nov 2026 20:49:25 GMT",
-      "suggestedTitleEn": "Behind the story: The Human Limitation of Artificial Intelligence",
+      "title": "Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption",
+      "source": "Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ?oc=5",
+      "published": "Sun, 29 Nov 2026 10:40:36 GMT",
+      "suggestedTitleEn": "Behind the story: Machine Learning Reveals Distinct Internal Drivers of Business Artificial Intelligence Adoption",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzBZNFEwSTdwdmZOU3pXM1A3b0pFWjRjQmZxMjY5M09DOTdjTng5U0o4TDYyRGFvd1JZWXRxSHNINlZTNUNxMnR1NnVzMngtZWhzTnFWTmc0WXJCbmY0czBsMGxwdkZYMEExbndZbzl4LVBtaFotaTlDOTAwWVYweG9kOVA?oc=5",
-      "published": "Sun, 29 Nov 2026 05:00:11 GMT",
-      "suggestedTitleEn": "Behind the story: Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "title": "American companies got rich off Chinese households. They're shutting the doors.",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
+      "published": "Sun, 29 Nov 2026 10:33:00 GMT",
+      "suggestedTitleEn": "Behind the story: American companies got rich off Chinese households. They're shutting the doors.",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
+      "title": "BDSM practitioners report higher well-being and more secure attachments than the general public",
       "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFlwWlFHQWwwVXFuUkdtY21sZkt0RTg4VkZXOWhWNzI5ZVlaVWpzZTNTeXh5aWpMS3I5MnpIUzRtRE1QM1VibERvRnZnb3huR3ZDbmVuUjZoUXJPbXJnbURfQnBMb2YtRjd3M0RTNk5MOHE4ZjR6TWhSQ0pITmIxelBtc3RNVzJJSWJGc1dtZFg4QnVqMmlaZXlKREFGTGVha0JsNk04OEE4dlIzWWhHNDM2Zkw3SGdFa3NyZGtrUVRGeE5SYVBuZnRCdnZnRXZDbmRCNmxmZ0lKU09LZHc?oc=5",
-      "published": "Sun, 29 Nov 2026 00:37:28 GMT",
-      "suggestedTitleEn": "Behind the story: Psychology says killing you with kindness isn't about winning everyone's approval — it tracks with something far more candid",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlp6S0ZBSGhZbmpWLXh1TlR4czBKRFVJS3JScnloSmRicl9aZkVHdG1HMGM3QUt6NGdKeW1FWnBxNFNNZXF6aGZwMEtvQnIzUkZfNDZ3bFprc1JUNkcwYjhUT3Y3NFJ6My1WRWdLMXpLU01oTG0tY2tvXzBjY2ZEbFJiWUh5SC14eXZNem5SamtMZFdDSm1SYmRLclZMNXFNc2dYRWhtWmk?oc=5",
+      "published": "Sun, 29 Nov 2026 13:08:22 GMT",
+      "suggestedTitleEn": "Behind the story: BDSM practitioners report higher well-being and more secure attachments than the general public",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
-      "source": "Medical Xpress",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnFiN2t5SEY5SFlJRVNJZFNzS242T3JLb00teHVCOGFKNWRjZ3lPV0JHSllOeTZBenpjTGQ0c0VZOU5YTkNwNF9MelV1aWdPb1pCT1BWT2tCbXBHNXUtRVFUalBfZUlNd0NzMGY1NXRLSlN1LU16NXNpVndYR2sxekhHS1N6OWNiSW1Z?oc=5",
-      "published": "Sat, 28 Nov 2026 03:40:02 GMT",
-      "suggestedTitleEn": "Behind the story: The sleepy sickness in Vilhelmina—100-year-old mystery investigated",
+      "title": "Keith Lockhart’s History Mystery for Nov. 29, 2026",
+      "source": "Delco Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkpVVUZfRUJ2TnJvcmRYeHJSNW9Da2tUWGRLQmt6WjhqWVc0RHB5dTVDQkI2ZXV4cC1qMzBiLVhhYldiV0EydE5zTVBtYUktTEMyYWFWcWMtVkFGTlZtV1hiLXJVUVp3YU12RXdJcm9xbWdDZ3Mxa0FhUjRPak91TWh6Y3FfZVRWOXZZMy1CTQ?oc=5",
+      "published": "Sun, 29 Nov 2026 12:02:17 GMT",
+      "suggestedTitleEn": "Behind the story: Keith Lockhart’s History Mystery for Nov. 29, 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -239,13 +239,17 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Astronomers Have Found a Star System That “Should Not Exist”",
-      "source": "Nautilus | Science Connected",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnZkZXFoT1JQdElVWWR5djlNLVVCOWx5UTB2Nmx2bkJfaGFydmtzd0NwSDBOVXc0OGlVWUNBVnFZR3ktOWlhSkdPRXRXSWQ5WF91NFBPYUpBMmNKbklISUJMbEotYjRxME8zTGVKeVAtdllYMm9GVmppdEt6T245UTRQajg5bnFfZ0s0VA?oc=5",
-      "published": "Sat, 28 Nov 2026 13:01:22 GMT",
-      "suggestedTitleEn": "Behind the story: Astronomers Have Found a Star System That “Should Not Exist”",
+      "title": "Astronomy - Ancient Greece, Stars, Planets",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xLUlCc1hfdmZPV1k2V09TbGIzOXlDdWxGQkcxQ18wbWNVeUJZYzdUc0hFVEQzbUx4NEFKOXM2SjdGbUNud0diOVVncnItalpneXZ0REhVYU15OUFtSXNJc1pnMDBaODNoTWhV?oc=5",
+      "published": "Sun, 29 Nov 2026 10:42:11 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomy - Ancient Greece, Stars, Planets",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/science: HTTP Error 429: Too Many Requests",
+    "ar/economy: HTTP Error 429: Too Many Requests",
+    "ar/society: HTTP Error 429: Too Many Requests"
+  ]
 }
