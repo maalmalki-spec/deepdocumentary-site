@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-30T13:33:54.389010+00:00",
+  "updatedAt": "2026-11-30T19:19:04.489702+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
-      "published": "Sat, 28 Nov 2026 20:14:29 GMT",
+      "title": "السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNeEpQYTlmdGpfZHRUclBfcldjNnlUMmVHYy0yY1JZUkUtR0hpLXJGOVlhYTNjZWN0c0pCQkVvdUs5LTdmOVV5MXBYT0xTQTF4RmhKYTRQcUdOMUo5cFBuSk1jSzRPXzlKMmw0X3lUWG8yUnVmeGR4OVBHQTkyQkpiTVEzS3V2T3pOYlh2T2lhcHY2emU4U2ZhQ2xJUXdnZXBiN3ZMZkFjSXZDWF9hbmhpMXV6YzZnbFU5NWdaVWFucG9NRTJzVUJ5SmdvZjdtbFh3dFRTa3VrUnlXZ2R3Y25zb2JBXzFWcGlfd3dweGNjZWswel9sd0xHS19PUXdjOWFHVVpvUU1kT3pySmYyT21Yc0plNXFqSjQ3RjdVeENHVm1yYUlrV3pscVp1YVY2STF5WDZYU0FPYjhPczhMVGdLcWVjZU1HaEgwTm1CTXZuS2VWc3VXLTQyaXVUcklTdw?oc=5",
+      "published": "Tue, 24 Nov 2026 13:09:20 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
+      "suggestedTitleAr": "خلف الخبر: السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال"
     },
     {
       "category": "history",
@@ -35,12 +35,12 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات",
+      "title": "علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mOFhRUEF3dm1zeWNFUjgyUVZNX0E2d1JmbGdXcFVGNEZHSXF5aXVPX0ItRVRTbjQzbjJ6Um5LTzBLM0JzVEE?oc=5",
-      "published": "Wed, 25 Nov 2026 23:56:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ZMlVOUnQ1VHVxMHc1cTMwcmZiN2phczBOZ3lfUDc0V0pRLUpMRGVSQ3VHREVOLWFkNlRoNjFYNy1PdE9PdGc?oc=5",
+      "published": "Wed, 25 Nov 2026 07:53:09 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة"
     },
     {
       "category": "technology",
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "CA 442 Letters – December",
-      "source": "the-past.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVFIRTdNdWFoRzNKRW00dTBzSzE3NE1DaW5JWUJadkZkNU5NVXNrYmNsOEQ3MnNjRkx2dEtWcGZIZGl5RWFVUnV4UzRKUXo4bW56SWE0V3RwTm54UDh2WG5MbmxtR3JGemF5Y1BSa0phZW4xajkzbEcwaG5fQnpvVEZqbw?oc=5",
-      "published": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: CA 442 Letters – December",
+      "title": "Smart News: History & Archaeology",
+      "source": "Smithsonian Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2RU5ITkJQY25UNWlUR3F6V05aUUp5OFdkQlYzVnpzalhsMHQ0djdTUms5XzRPV0IzbVNzWVBMX2UtM0ZsaEVkVkpLemhvMC1QdlFYSUpDek1mcFg2eHdHOUtDejJ0S1FCUjlqRzdkWVBFcVUtanlqdWxn?oc=5",
+      "published": "Mon, 30 Nov 2026 17:44:12 GMT",
+      "suggestedTitleEn": "Behind the story: Smart News: History & Archaeology",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbldrMXJuaVlCZXk1aXFzaGctT0I2azluNlI1eHBMQi1Xd0VVZk0xVUczbUxvRElXZzFlUWpGVFI0eUlOUkhIbzZFcXJ3WklTd2lWc3lub3VMZXpPNktJZXpGRGN5eHVDMVJNZHlnQQ?oc=5",
-      "published": "Mon, 30 Nov 2026 12:48:01 GMT",
-      "suggestedTitleEn": "Behind the story: Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "title": "Rik Obiso Named Inaugural Chief Development Officer of UVA’s Paul and Diane Manning Institute of Biotechnology",
+      "source": "UVA Health",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzVaQjRMODYwb0pTUXByUFJxamZUMmZwT1RfVm44bDBiWERjT0ZhSnA1Um1QMUNWWEVRTjNZcUI1eFRtUzd0VG94aU1YWVhEQXQwQ2pMY3VjdU03RHBxaF9yNVRMYjRkTUFDdHd2dGxXa2dmQTRLX2JSZTZwZGJrY2NRZmNJU05sTi1PR0FCaWRFVE0tTFpjd2I2N016cUY1dXk2VWEyR3J2bGhXZUE?oc=5",
+      "published": "Mon, 30 Nov 2026 18:05:00 GMT",
+      "suggestedTitleEn": "Behind the story: Rik Obiso Named Inaugural Chief Development Officer of UVA’s Paul and Diane Manning Institute of Biotechnology",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Europe must accelerate AI adoption, strengthen tech sovereignty: Von der Leyen",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVBSNndMejJ0QzNqZFUyMG1nUmJrS3NZSUFxUDBRb1Robk5XU2xOQVJHWEpSLUdzRG9ST2hZMG5Ec2xsN0x1WjRBcUFPamFJeWdSNng2UHFKcFg0N3RuV0QxMldMalRsWjZ4d1FpVHBwcEprZGpqc3VTdG9GRVBtRDl3cDU5U1hRRzRNVVpwbzA4eFM4NmFGS3Z4UjVPZXpzZWtwd2ZQOWcxV3JiUFB4bFF4NzdKVEk?oc=5",
-      "published": "Mon, 30 Nov 2026 11:25:45 GMT",
-      "suggestedTitleEn": "Behind the story: Europe must accelerate AI adoption, strengthen tech sovereignty: Von der Leyen",
+      "title": "Why Hasn’t AI Broken the Job Market Yet?",
+      "source": "The University of Chicago Booth School of Business",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmZDdl9uaUFyamRjWU8xcGN1aE53amp3bTZuRzFaNURJRks5NDlNZW12bzFrNk9nMmN3YmE0MEVBbTFqZkY5VExtRFRnYlRhNjdibmNrS1pQY1JMRVVpRjl4V3g1UWRHSVdldlFBcUx4ZUJaUThNRGxweU16a0dud3VPaHNhU1piVjRQdA?oc=5",
+      "published": "Mon, 30 Nov 2026 18:32:15 GMT",
+      "suggestedTitleEn": "Behind the story: Why Hasn’t AI Broken the Job Market Yet?",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "China called in its 'national team' to steady stocks. Its economy still needs more help.",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVR6M3dvbkhDZGF3ei1BTEVFNFdlN0ZoNUI2ZkE0WUowam9neDdwSlBTUXFJQVpmcGE0ZEJiX0p4TlBZbmlVV1Vkb0U5ajBWTURWZENiaHNzVkdOUzhkTjhmUjJSWnZRY3Q4S3pZY1VITEFyLVhzUHBSNndYRXVfNUVtdHNLTml6WmJNUTN5U29Da3FtMTd6bnN2NVFiS01JZjR2OVAzNjk?oc=5",
-      "published": "Mon, 30 Nov 2026 08:33:00 GMT",
-      "suggestedTitleEn": "Behind the story: China called in its 'national team' to steady stocks. Its economy still needs more help.",
+      "title": "Ryan Schram to Offer Congressional Testimony on Creator Economy",
+      "source": "Syracuse University Today",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaURXYWJYOGV4MGJ2VUJOUkYtQzIyZU5mLUdvNUpreE5fT1hrdGxjSmdmaEFmbUt0M0tldVVZLVQ3Yl9MTldpY2tiUGF3LTBPbWRzVmRtTnFSOE1VeERFTkkwQXZCUVB0RkwtSEJnVXQ3ZEdiTFZhNW5ndEE4MFpUcXotLXV4OVlxY3lRdV9VVEZVTWhRbmdwSDBJS18?oc=5",
+      "published": "Mon, 30 Nov 2026 18:36:29 GMT",
+      "suggestedTitleEn": "Behind the story: Ryan Schram to Offer Congressional Testimony on Creator Economy",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "600 years of collective happiness research points to one surprisingly simple secret",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OcTFhel9DbF9fMGhZclFOTjZ3YmJyYUs5RzlXRU5XbEVESngzVEpTQktXOU91MWh0UEo0M3VKeDZNT3JvenJUTGppMkxrSWNQN3lSaDlzZjRScWM2WTZ2bHZselA3MVFIaWtUNGNWUQ?oc=5",
-      "published": "Mon, 30 Nov 2026 12:26:53 GMT",
-      "suggestedTitleEn": "Behind the story: 600 years of collective happiness research points to one surprisingly simple secret",
+      "title": "Lives Lost in 2026",
+      "source": "Association for Psychological Science – APS",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHVCWXZseEtnM2RhNDBFaDkwS2JVbUxiZ3hJYmJiLXJhaEMwZE5IXzNvcGNkdWRoY25fbVd5X0FGVE9UMmlYdTJ1MVNxWWNyXzNZeWZoUWJHU1lyMFVKRE1wNTUzUGlYbVBCWEktaFRMcy1RbWRXaFI4TlFLSjU2STRkTXFIQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 17:12:26 GMT",
+      "suggestedTitleEn": "Behind the story: Lives Lost in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Corby submits its final bid to be UK's first Town of Culture",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYWp2LVNIUUVFUkFXWnZndUo4SHBzdjVGaVUxSFcxd3FRRHhKdVdYM1l5SGhTd2NSTW41bDNmYUpObW82eTVIaWNkWUFqNy1USzZ4dGJFOFdzOFE?oc=5",
-      "published": "Mon, 30 Nov 2026 12:14:23 GMT",
-      "suggestedTitleEn": "Behind the story: Corby submits its final bid to be UK's first Town of Culture",
+      "title": "Culture.pl’s Monthly Cultural Round-up: November 2026",
+      "source": "Culture.pl",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTVGVmRHRUY4Y2FvUUZxVDM4cXU0XzBUNzJTQm5RX2ZUMDVocUZocnpreEhvQU5yNFhRWnp2QzNZUjVyN20wOFhZa3A4SVRLU09MRzkyc3BTOTNDSDd6SUVnYm5Va29HNVFLbWkwSXk2ellXRWFlbTlKcUttaFNFOEVTSDQ5Vk0?oc=5",
+      "published": "Mon, 30 Nov 2026 15:29:25 GMT",
+      "suggestedTitleEn": "Behind the story: Culture.pl’s Monthly Cultural Round-up: November 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Keith Lockhart’s History Mystery for Nov. 29, 2026",
-      "source": "Delco Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkpVVUZfRUJ2TnJvcmRYeHJSNW9Da2tUWGRLQmt6WjhqWVc0RHB5dTVDQkI2ZXV4cC1qMzBiLVhhYldiV0EydE5zTVBtYUktTEMyYWFWcWMtVkFGTlZtV1hiLXJVUVp3YU12RXdJcm9xbWdDZ3Mxa0FhUjRPak91TWh6Y3FfZVRWOXZZMy1CTQ?oc=5",
-      "published": "Sun, 29 Nov 2026 12:02:17 GMT",
-      "suggestedTitleEn": "Behind the story: Keith Lockhart’s History Mystery for Nov. 29, 2026",
+      "title": "Newly Released Government Files Reignite the Bigfoot Mystery",
+      "source": "Adventure Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXFVSmk0WTJTeFJWS3kwQVdYNmV3czVfUFZvWGFrNlcwQmF6OHJZRmtlclh1ZmtTeDBNTERyZC1NTGFMdjVYOWdSWWhmMnk2eFlhWkR4ZHNDWDBBUmVhQXBpZ0pfYllyc2l1OFdDQkhGQXNLMlpGUHo2cDlXNnljSmJPeVZIMWVQR1dvbDRQQlI4SnpXeDdubg?oc=5",
+      "published": "Mon, 30 Nov 2026 17:07:39 GMT",
+      "suggestedTitleEn": "Behind the story: Newly Released Government Files Reignite the Bigfoot Mystery",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "title": "Astronomers discover an 'invincible' star that survived its own supernova explosion",
       "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1h1LU5Vczl1ZkhRcXJ2R3hSaVRwUVIxN0RFMFBKdWZrTnAxbnRocDlwRGRHSlVXQjdVcEt5Q2lxZXB4bHZQM3pvbUdBakM4SU9aVjh6OU0xT0lhWTRZZ2x3SUpaNFlSdi16cV90UWxFdHhCdXRXa0UzdW90SlJDUHF5YVJYemhlTjZDZzRMT09TUFhFU3Y1b0pwTDlTUXRWSzh6MlRNM0ZpamtGa2ROWUVScDBhVXFGc1E?oc=5",
-      "published": "Mon, 30 Nov 2026 13:00:54 GMT",
-      "suggestedTitleEn": "Behind the story: Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc2dOZ015d1hEdldLcmt3dEQ0MzZPRFM0RHVGbUtmV0lrM0RpbFZUYUZPTGwxRF92R3lIeVJSd0ZnOGtwREhaeV9QTWFKZE9ySUNadUFvRlNtRjJSZkZwMXFiWTBLcnpsOWZpZ0ZpZmlnUlg2RjZKNll2NG05ZVhId1RZbzRpM0dQa3ZYQmh1ZGZjeHEwTlhJVXo4aTFNUWM1a2N6RmtJdWRWUm9rVExrM3pEdmVhN2g3bG9j?oc=5",
+      "published": "Mon, 30 Nov 2026 17:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover an 'invincible' star that survived its own supernova explosion",
       "suggestedTitleAr": ""
     }
   ],
