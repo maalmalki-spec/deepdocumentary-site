@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-30T07:49:12.672475+00:00",
+  "updatedAt": "2026-11-30T13:33:54.389010+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNeEpQYTlmdGpfZHRUclBfcldjNnlUMmVHYy0yY1JZUkUtR0hpLXJGOVlhYTNjZWN0c0pCQkVvdUs5LTdmOVV5MXBYT0xTQTF4RmhKYTRQcUdOMUo5cFBuSk1jSzRPXzlKMmw0X3lUWG8yUnVmeGR4OVBHQTkyQkpiTVEzS3V2T3pOYlh2T2lhcHY2emU4U2ZhQ2xJUXdnZXBiN3ZMZkFjSXZDWF9hbmhpMXV6YzZnbFU5NWdaVWFucG9NRTJzVUJ5SmdvZjdtbFh3dFRTa3VrUnlXZ2R3Y25zb2JBXzFWcGlfd3dweGNjZWswel9sd0xHS19PUXdjOWFHVVpvUU1kT3pySmYyT21Yc0plNXFqSjQ3RjdVeENHVm1yYUlrV3pscVp1YVY2STF5WDZYU0FPYjhPczhMVGdLcWVjZU1HaEgwTm1CTXZuS2VWc3VXLTQyaXVUcklTdw?oc=5",
-      "published": "Tue, 24 Nov 2026 13:09:20 GMT",
+      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:14:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال"
+      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
     },
     {
       "category": "history",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Saudi Warplanes and Cardamom Tea",
+      "title": "Are We Closer Than We Think to World War III?",
       "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1lEaUNzLXhEUjZQZjZ4aTN1TWdjSVV6S1I2YU9hUzZUVGJmYjA5X0pnRG1Ec0hNRXBTZ1ItWXRZdjk1M29ZX21FZjR3UnZBUHVFSGN3TjNOcEtKQldpWTJKaTdTTFpwbWljdEVma21CbmE1V0FLMGdrNUxJSXpXeQ?oc=5",
-      "published": "Mon, 30 Nov 2026 05:45:00 GMT",
-      "suggestedTitleEn": "Behind the story: Saudi Warplanes and Cardamom Tea",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQW5MdWY4SEhiay1udzJuZUlQVW9PQlBmUE9tSGM2NWZDN1BsdHIyNmJqMUJGTXZHczlNbXNBU0dvMjRmXzJlTjlsRjAxcHpudnRzNzdlZ0tuXzVSd2tiS1kwaFdER2thYjg3Slc5YzVIOGk5bUJodUVMTHNoa3pWYldRYWxvRjBSLVBVOV9KWkFSMlZkQVE?oc=5",
+      "published": "Mon, 30 Nov 2026 10:00:32 GMT",
+      "suggestedTitleEn": "Behind the story: Are We Closer Than We Think to World War III?",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Archaeologists open 1,800-year-old Roman child's tomb in Romania, uncovering a toy horse, a clay rooster,",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNck9XRGVKM2VjT1JQckRyOGlZVXJEeVJtWE0xcTdKTjdYR0ZUV2MtWl9IMFVRRUxFVzNlMnczOTNvMEo0YU5DY2RHaHpEbFhPcksybXJmZlF1QUtmR1ZzVVBFaDJtRDMzbWVkcndvdnByYnJDdy04TWJWMTJRX2pFV0pmcTBoT0pSSS1JR0dGUmhZT1FfVFRrYWFEc0dvU3UwN0pNVm9sMjVTZXNmREZ0enNBNmdabnUwaUNTVW4xV3BmaEdyZjVOR0hLM3JOcVhmZjZTdDVjbXA1YXFkcHFIRDR2V2ZTSERrajE4Y0c0T0hKM3o3R1pMNGZqbmowTEVIbS1keTY3Nmc0WDc4QnhxNlFPbU95WmxBdm52NmdLQ1pvRXJ6RmZrdUQ1T0RYS25teFluaWRNTWxrZmpHcDh4YUh0VWhpRWYwUGR1ekM0V1p1WTExdkhMbG1QMTJUMG51TUlZTEpoUmpMRC1pc0Fn0gH0AkFVX3lxTE9aLUpFSDhhTHpYakFOTndkdnFIendjOWh0ZExPRmx5cmdnZUNLd0Fudy1nbktENVMyc2Y3UFF4cUxYRjZGOThYOWJXangxZ1BVTDR6X09WNXotQU9JU3cwWnEzcXNMbUJvX3pXdk9wNFlNNXZadkZNTmc0MkM3eE04R1RWVGtGMWNWSGZ1RkRVeU41b3YyS3lTaU0yQmNud0NrNmRqYkNhQzlKZ2Y0THNUeDh4QUNQQ3lLOU1ZVkljWjBoZnRXVHNEdFpjWUY5NWozVVUzVFVKNlN1NU9ka3dON0R6SHhoS2xKTWVJOXVIT0M1aU5FTU55QTlGczdNZm1ERkVQNE9wY2E4RjQ5dFd0T0F4eTE3WmFEZTVMMTdTR3hQU2hmUnN0NlI5ODhnNlFxMEhDTFZpNDhybW1JOUdkYWxnUVJUX0pqYWJlcnVoUnNNWmxCNENFNEExR1BYWnVmcEhWMUQtTzZpdUcwWm1HY0lfYw?oc=5",
-      "published": "Mon, 30 Nov 2026 03:50:00 GMT",
-      "suggestedTitleEn": "Behind the story: Archaeologists open 1,800-year-old Roman child's tomb in Romania, uncovering a toy horse, a clay rooster,",
+      "title": "CA 442 Letters – December",
+      "source": "the-past.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYVFIRTdNdWFoRzNKRW00dTBzSzE3NE1DaW5JWUJadkZkNU5NVXNrYmNsOEQ3MnNjRkx2dEtWcGZIZGl5RWFVUnV4UzRKUXo4bW56SWE0V3RwTm54UDh2WG5MbmxtR3JGemF5Y1BSa0phZW4xajkzbEcwaG5fQnpvVEZqbw?oc=5",
+      "published": "Mon, 30 Nov 2026 10:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: CA 442 Letters – December",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Competitions Give AI Drug Discovery a Reality Check",
-      "source": "The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
-      "published": "Mon, 30 Nov 2026 05:31:17 GMT",
-      "suggestedTitleEn": "Behind the story: Competitions Give AI Drug Discovery a Reality Check",
+      "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PbldrMXJuaVlCZXk1aXFzaGctT0I2azluNlI1eHBMQi1Xd0VVZk0xVUczbUxvRElXZzFlUWpGVFI0eUlOUkhIbzZFcXJ3WklTd2lWc3lub3VMZXpPNktJZXpGRGN5eHVDMVJNZHlnQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 12:48:01 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists challenge a Nobel Prize-winning theory of how we hear",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
-      "source": "Inter Press Service",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5",
-      "published": "Mon, 30 Nov 2026 06:14:14 GMT",
-      "suggestedTitleEn": "Behind the story: Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
+      "title": "Europe must accelerate AI adoption, strengthen tech sovereignty: Von der Leyen",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVBSNndMejJ0QzNqZFUyMG1nUmJrS3NZSUFxUDBRb1Robk5XU2xOQVJHWEpSLUdzRG9ST2hZMG5Ec2xsN0x1WjRBcUFPamFJeWdSNng2UHFKcFg0N3RuV0QxMldMalRsWjZ4d1FpVHBwcEprZGpqc3VTdG9GRVBtRDl3cDU5U1hRRzRNVVpwbzA4eFM4NmFGS3Z4UjVPZXpzZWtwd2ZQOWcxV3JiUFB4bFF4NzdKVEk?oc=5",
+      "published": "Mon, 30 Nov 2026 11:25:45 GMT",
+      "suggestedTitleEn": "Behind the story: Europe must accelerate AI adoption, strengthen tech sovereignty: Von der Leyen",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "2026 Virginia Business Person of the Year: Buddy Rizer | Loudoun County Economic Development",
-      "source": "Virginia Business",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTmo4WVQtYkwzSTl0LUhtNXp5X0NFTzdGazNjdzVoTml1eWRSb0RzaUV0Y2Z1VW5sUTc1STNiX3hNbUpwa0U2ZDdfX25YN18xb3puU3kwM1lpbzluMVF4VXlaUEQyTHBoODNTUDBqRGJoeDZfOUVLZGd2aFBWdjhvYw?oc=5",
-      "published": "Mon, 30 Nov 2026 05:08:59 GMT",
-      "suggestedTitleEn": "Behind the story: 2026 Virginia Business Person of the Year: Buddy Rizer | Loudoun County Economic Development",
+      "title": "China called in its 'national team' to steady stocks. Its economy still needs more help.",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVR6M3dvbkhDZGF3ei1BTEVFNFdlN0ZoNUI2ZkE0WUowam9neDdwSlBTUXFJQVpmcGE0ZEJiX0p4TlBZbmlVV1Vkb0U5ajBWTURWZENiaHNzVkdOUzhkTjhmUjJSWnZRY3Q4S3pZY1VITEFyLVhzUHBSNndYRXVfNUVtdHNLTml6WmJNUTN5U29Da3FtMTd6bnN2NVFiS01JZjR2OVAzNjk?oc=5",
+      "published": "Mon, 30 Nov 2026 08:33:00 GMT",
+      "suggestedTitleEn": "Behind the story: China called in its 'national team' to steady stocks. Its economy still needs more help.",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "The hidden environmental cost of AI data centers",
+      "title": "Was the heat of this summer really 'normal?'",
       "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
-      "published": "Sun, 29 Nov 2026 22:57:23 GMT",
-      "suggestedTitleEn": "Behind the story: The hidden environmental cost of AI data centers",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zekZMTHdndWZHWVhNbmZBR1FacWI5THdmZkxvQVhXdWpEZlVFMGpka0QzSFk2RXVEUC1nYXljY0NrWVNqTFczYW01RGV3NkxqcllWQi0zYnJQSE1BamJQUU40X1lsWnBaQjBPSV9VUTI0WkZ2ck43SnZNVHdGNDjSAX9BVV95cUxNWWdiUGpVWmxCdkp5TGRhTXNNRlN1Y3d3UlptMDVQMTFKREc0YWpJOVo5dDF2QWJMSHFLWmVvNE5ic2pNQm91QS1qcjZ5cHpUeW9OWWlqTEVLeDUxR3FCbGJuWlNmenlfcEV5Y3Y2c0ZpV1VoQmM4UzlTTVFXQlhZ?oc=5",
+      "published": "Mon, 30 Nov 2026 07:06:53 GMT",
+      "suggestedTitleEn": "Behind the story: Was the heat of this summer really 'normal?'",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "22nd SKKU Psychology Day",
-      "source": "QS GEN",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4Tldnb29sQkRuVUkxNWNyNm96cjJDUTcyU2VSeno2S2oyUmVZRHRYbVVnSUVIN1I2WHZBR0ZxazkzYnl1NVlkbkU4ckNOOWc5YWk4MEZsdw?oc=5",
-      "published": "Mon, 30 Nov 2026 03:03:04 GMT",
-      "suggestedTitleEn": "Behind the story: 22nd SKKU Psychology Day",
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OcTFhel9DbF9fMGhZclFOTjZ3YmJyYUs5RzlXRU5XbEVESngzVEpTQktXOU91MWh0UEo0M3VKeDZNT3JvenJUTGppMkxrSWNQN3lSaDlzZjRScWM2WTZ2bHZselA3MVFIaWtUNGNWUQ?oc=5",
+      "published": "Mon, 30 Nov 2026 12:26:53 GMT",
+      "suggestedTitleEn": "Behind the story: 600 years of collective happiness research points to one surprisingly simple secret",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Culture also rebuilds after emergencies: UNESCO documentary launches national tour in Mexico",
-      "source": "UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWFCbVRhdXZGWTkwbm5MV3NvcWhNNU9SUHQ1U3ZZaEN1RDJZSks2TW04RzYtV3FqM0xFTkw3bUd6eXFXMWdTMVVhRDdWS2FIQlRKbF84T1M5ZE9ITnBweGlSN3huRXNESFFXYndhWXd1aGFMU1FqWjNEamVVUXI3Wko3Z1pDQUY4YWFSR0ZCdW9lZjJrQzJDNWsxNF9ZUGM2MmZwVlVlOTF5Vk5jUzZuRjNtWlFxS2FwazlENll4SHc?oc=5",
-      "published": "Sun, 29 Nov 2026 13:14:49 GMT",
-      "suggestedTitleEn": "Behind the story: Culture also rebuilds after emergencies: UNESCO documentary launches national tour in Mexico",
+      "title": "Corby submits its final bid to be UK's first Town of Culture",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TYWp2LVNIUUVFUkFXWnZndUo4SHBzdjVGaVUxSFcxd3FRRHhKdVdYM1l5SGhTd2NSTW41bDNmYUpObW82eTVIaWNkWUFqNy1USzZ4dGJFOFdzOFE?oc=5",
+      "published": "Mon, 30 Nov 2026 12:14:23 GMT",
+      "suggestedTitleEn": "Behind the story: Corby submits its final bid to be UK's first Town of Culture",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Astronomers Discover a Strange Galaxy Almost Untouched by Evolution",
-      "source": "ScienceAlert",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMzZUhCbWZIekwtbDQxdWxkVHBEVUlpN3k3NEJHQVNpajhtblJucGZ6Y0p0ZTdXVEI2dHd6NUV6eDhOdVlabjRkYndVWmx5WWJkdkVTdnNKSllUZnNDNWlfUXhpc3VlTlFqTGlfamowUmFmYV91djg0bENuUEtncmpieVBtYml4NExPNm1iR3ZKNlhSbWJFR3FHNk1YQWNGUWhQZXdCVW9HTG8xVUpSX0VPSC1iLUZMenFFdmRsQ3Q?oc=5",
-      "published": "Sun, 29 Nov 2026 22:00:27 GMT",
-      "suggestedTitleEn": "Behind the story: Astronomers Discover a Strange Galaxy Almost Untouched by Evolution",
+      "title": "Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1h1LU5Vczl1ZkhRcXJ2R3hSaVRwUVIxN0RFMFBKdWZrTnAxbnRocDlwRGRHSlVXQjdVcEt5Q2lxZXB4bHZQM3pvbUdBakM4SU9aVjh6OU0xT0lhWTRZZ2x3SUpaNFlSdi16cV90UWxFdHhCdXRXa0UzdW90SlJDUHF5YVJYemhlTjZDZzRMT09TUFhFU3Y1b0pwTDlTUXRWSzh6MlRNM0ZpamtGa2ROWUVScDBhVXFGc1E?oc=5",
+      "published": "Mon, 30 Nov 2026 13:00:54 GMT",
+      "suggestedTitleEn": "Behind the story: Ripples in space-time detected by NASA spacecraft could reveal alien worlds",
       "suggestedTitleAr": ""
     }
   ],
