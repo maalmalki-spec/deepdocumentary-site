@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-11-30T01:32:03.781663+00:00",
+  "updatedAt": "2026-11-30T07:49:12.672475+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
-      "published": "Sun, 29 Nov 2026 20:22:52 GMT",
+      "title": "السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNeEpQYTlmdGpfZHRUclBfcldjNnlUMmVHYy0yY1JZUkUtR0hpLXJGOVlhYTNjZWN0c0pCQkVvdUs5LTdmOVV5MXBYT0xTQTF4RmhKYTRQcUdOMUo5cFBuSk1jSzRPXzlKMmw0X3lUWG8yUnVmeGR4OVBHQTkyQkpiTVEzS3V2T3pOYlh2T2lhcHY2emU4U2ZhQ2xJUXdnZXBiN3ZMZkFjSXZDWF9hbmhpMXV6YzZnbFU5NWdaVWFucG9NRTJzVUJ5SmdvZjdtbFh3dFRTa3VrUnlXZ2R3Y25zb2JBXzFWcGlfd3dweGNjZWswel9sd0xHS19PUXdjOWFHVVpvUU1kT3pySmYyT21Yc0plNXFqSjQ3RjdVeENHVm1yYUlrV3pscVp1YVY2STF5WDZYU0FPYjhPczhMVGdLcWVjZU1HaEgwTm1CTXZuS2VWc3VXLTQyaXVUcklTdw?oc=5",
+      "published": "Tue, 24 Nov 2026 13:09:20 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
+      "suggestedTitleAr": "خلف الخبر: السعودية تتوقع عجزا في ميزانية 2027 يفوق 190 مليار ريال"
     },
     {
       "category": "history",
@@ -35,24 +35,24 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة",
+      "title": "علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ZMlVOUnQ1VHVxMHc1cTMwcmZiN2phczBOZ3lfUDc0V0pRLUpMRGVSQ3VHREVOLWFkNlRoNjFYNy1PdE9PdGc?oc=5",
-      "published": "Wed, 25 Nov 2026 07:53:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mOFhRUEF3dm1zeWNFUjgyUVZNX0E2d1JmbGdXcFVGNEZHSXF5aXVPX0ItRVRTbjQzbjJ6Um5LTzBLM0JzVEE?oc=5",
+      "published": "Wed, 25 Nov 2026 23:56:53 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مقرأة جامعة أم القرى الإلكترونية.. تعليم قرآني عابر للحدود يخدم أكثر من 32 ألف طالب وطالبة من 90 دولة"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات"
     },
     {
       "category": "technology",
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSVo3eE1RblgwZWkxNEV5cE00NmM3WDlacFZjaDUyT0dydFlONk10STlnTFl0by1Scm9yZnY2Wlg3ZXR5cjdyYldqRGFaWms5akVLaEJTR2JuOTRLT2l2dEF1b0ZvcnAta1UyRy1rLXNITkdpbXY1LVQtcWJVVjNOOVY0ZkFIQi1pV0ZxdWx1TTNfa3JEMDNHSk1aNA?oc=5",
-      "published": "Wed, 25 Nov 2026 09:37:07 GMT",
+      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGdqenUzQmh3UXFsc0F5ZEUyX1BtSlJHeUtFYXV6WE8xZ3hPYm0ybktNTVZBaVVWc3hUdW1RMFd3bWFWUFgyeTF4UGRpS0h6cWltRnFBOVliWUQ1bEJndGFnRjA0OHhVSTRZRVIybTJhbEFNNHBaTHFDaEVMbDB1Wkt5YlNSbzhycFN0alFOODJ2Wjk1b0pOMnkwYnRFaXlZeVpUNjVjaXMxVk9RUXJWVmEwZXAtM2Zhckd1RUdkcUlmbWV1X2VLQXJlNzRmZWxRVTVYdVY0UkFjTVdCSUJzZU9zWnBEZmJvVF9UTTl5dWNYVWVjUnY3LXlRWUpVNk9uS0pxUmxMRTQ0M3A5RnN6MDhfejJxQzkzWGxPTGFsSnZreFpNQjBFZzFtZWVqNVVPTEt2NlNZWlY4WWpsM2FpRlhZck9icnYxUzJpcXBoQzk?oc=5",
+      "published": "Sat, 28 Nov 2026 08:35:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 3 دول عربية ضمن الـ10 الأوائل عالميًا في استخدام الذكاء الاصطناعي بالعمل"
+      "suggestedTitleAr": "خلف الخبر: ما مصير التعليم في عصر الذكاء الاصطناعي؟"
     },
     {
       "category": "economy",
@@ -71,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52TmkwemVtWG9henlVdEVUcUkwR3FHX2phcGpDMnpieU4zYmFFU3lIcHhIRGl5ZUFvdktfVm52LTZaNjZrcXc?oc=5",
-      "published": "Tue, 24 Nov 2026 00:05:54 GMT",
+      "title": "اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة",
+      "source": "UNESCO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZURVMjRJWmFVZTRubF84SDlGdTBVb2xQQnVBS1k2dzlMMTBpbEQtdzVfelhyU0tmYl9yc3U5NUZvZ0VTYTVUcFVURnlsZGJJZl9PY0RhTkNGbzJFLW85bGVtaGNKN2pEWXBOQWlHcDNRZU8xOVJRYVEzbnJjTEMxajBVU2FUTUlMbUtfVUtuWnlNOEFpNlBfNTlFME5XRDBMMEQ5VDc4QmdoM25sdlFPYQ?oc=5",
+      "published": "Thu, 26 Nov 2026 19:29:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / أكثر من 70 مزرعة بالمدينة المنورة تعزز استدامة الإنتاج الغذائي العضوي"
+      "suggestedTitleAr": "خلف الخبر: اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة"
     },
     {
       "category": "society",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
+      "title": "Saudi Warplanes and Cardamom Tea",
       "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5",
-      "published": "Sun, 29 Nov 2026 23:57:58 GMT",
-      "suggestedTitleEn": "Behind the story: Right-Wing Bloc Wins Spanish Election, Defeating Sánchez",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc1lEaUNzLXhEUjZQZjZ4aTN1TWdjSVV6S1I2YU9hUzZUVGJmYjA5X0pnRG1Ec0hNRXBTZ1ItWXRZdjk1M29ZX21FZjR3UnZBUHVFSGN3TjNOcEtKQldpWTJKaTdTTFpwbWljdEVma21CbmE1V0FLMGdrNUxJSXpXeQ?oc=5",
+      "published": "Mon, 30 Nov 2026 05:45:00 GMT",
+      "suggestedTitleEn": "Behind the story: Saudi Warplanes and Cardamom Tea",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "10 Archaeological Sites in South America to Explore",
-      "source": "ListeList",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsRlduZ3RwUlVLX3JIRElLWkNGazZtaDNDWFhrd1cwemQwT1RUa1ROV2R4cldwTnBQN3lYbHNPVzlPb2dWVFhqVFB1ZXVGRHo5ZDFhUkpfMjVzTjZoMklqVmhscHJjOTlnYXdnNw?oc=5",
-      "published": "Sun, 29 Nov 2026 22:53:30 GMT",
-      "suggestedTitleEn": "Behind the story: 10 Archaeological Sites in South America to Explore",
+      "title": "Archaeologists open 1,800-year-old Roman child's tomb in Romania, uncovering a toy horse, a clay rooster,",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNck9XRGVKM2VjT1JQckRyOGlZVXJEeVJtWE0xcTdKTjdYR0ZUV2MtWl9IMFVRRUxFVzNlMnczOTNvMEo0YU5DY2RHaHpEbFhPcksybXJmZlF1QUtmR1ZzVVBFaDJtRDMzbWVkcndvdnByYnJDdy04TWJWMTJRX2pFV0pmcTBoT0pSSS1JR0dGUmhZT1FfVFRrYWFEc0dvU3UwN0pNVm9sMjVTZXNmREZ0enNBNmdabnUwaUNTVW4xV3BmaEdyZjVOR0hLM3JOcVhmZjZTdDVjbXA1YXFkcHFIRDR2V2ZTSERrajE4Y0c0T0hKM3o3R1pMNGZqbmowTEVIbS1keTY3Nmc0WDc4QnhxNlFPbU95WmxBdm52NmdLQ1pvRXJ6RmZrdUQ1T0RYS25teFluaWRNTWxrZmpHcDh4YUh0VWhpRWYwUGR1ekM0V1p1WTExdkhMbG1QMTJUMG51TUlZTEpoUmpMRC1pc0Fn0gH0AkFVX3lxTE9aLUpFSDhhTHpYakFOTndkdnFIendjOWh0ZExPRmx5cmdnZUNLd0Fudy1nbktENVMyc2Y3UFF4cUxYRjZGOThYOWJXangxZ1BVTDR6X09WNXotQU9JU3cwWnEzcXNMbUJvX3pXdk9wNFlNNXZadkZNTmc0MkM3eE04R1RWVGtGMWNWSGZ1RkRVeU41b3YyS3lTaU0yQmNud0NrNmRqYkNhQzlKZ2Y0THNUeDh4QUNQQ3lLOU1ZVkljWjBoZnRXVHNEdFpjWUY5NWozVVUzVFVKNlN1NU9ka3dON0R6SHhoS2xKTWVJOXVIT0M1aU5FTU55QTlGczdNZm1ERkVQNE9wY2E4RjQ5dFd0T0F4eTE3WmFEZTVMMTdTR3hQU2hmUnN0NlI5ODhnNlFxMEhDTFZpNDhybW1JOUdkYWxnUVJUX0pqYWJlcnVoUnNNWmxCNENFNEExR1BYWnVmcEhWMUQtTzZpdUcwWm1HY0lfYw?oc=5",
+      "published": "Mon, 30 Nov 2026 03:50:00 GMT",
+      "suggestedTitleEn": "Behind the story: Archaeologists open 1,800-year-old Roman child's tomb in Romania, uncovering a toy horse, a clay rooster,",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "US initiative targets $200M to accelerate therapeutic cancer vaccines",
-      "source": "Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZUQtak45LV9KaWZOdWI0U016ZFAzV0VZYnVSZ2V2blZrN1FsOFdjZUJfdWxEUHZULTFmSG51cXpLNUhCNTRCeUhoblVQSW9Sem5ZTG9qYkVtanpNdXdMZkxiMWRjbl9HckFnbW5Yejk3UW1TMm40U01oQkdXOUVDRzNmN0xDNmZ1NGthZjhQVEtXdVprbDNjcFJ1R3NZNkR6cGU0ejRYcWwtZUJG?oc=5",
-      "published": "Sun, 29 Nov 2026 17:56:18 GMT",
-      "suggestedTitleEn": "Behind the story: US initiative targets $200M to accelerate therapeutic cancer vaccines",
+      "title": "Competitions Give AI Drug Discovery a Reality Check",
+      "source": "The Scientist",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc28xdm5zOXo5dHRhSUFuVlVLNkI5WEVHMk1BZzlxaG1TS2lhMXVMcFJwYmdkc24xbXo0bkg0MExpUk5KcGJCNXZQNERoQWZLb1BBWkxKUW5GTENQckExNnF1RktaRnRsRVJEb2dNVmlpME92LW9veE1fVDdRYlB1ZHdMMnhBWWNSMDVGMk00Nlg?oc=5",
+      "published": "Mon, 30 Nov 2026 05:31:17 GMT",
+      "suggestedTitleEn": "Behind the story: Competitions Give AI Drug Discovery a Reality Check",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Black Friday Shoppers Spend Heavily on AI and Tech",
-      "source": "PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT0VRcTl0UkxqUWtsRE1KTUJyRG45dlZlc1RyQjI0V05pNVZuZDRlcVc2MURxbWtwUEhBdExMaHlYUW5Ga25FYTgwUHY5Q3cycVBZUUVwZnJtOHQ4c2hOMkMwVWdfZzN0eTR5X2hWUVFFY1VhNG1HemhTUkpFamtpcDhhTGJTR0EtLVZ6U2VqWDJxYWR1Rnc?oc=5",
-      "published": "Sun, 29 Nov 2026 23:51:34 GMT",
-      "suggestedTitleEn": "Behind the story: Black Friday Shoppers Spend Heavily on AI and Tech",
+      "title": "Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
+      "source": "Inter Press Service",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGlVbVdZb3BtMUVCUldpZ0pSOVN4czFDeWIyeXBmTTJvOUtqYXVfcXJDSnBWbHptZGg0aDQ4Qk0wOG5kZ29nMU5PcFhRelozZmpjeFBrUFJYazBjVlRCblpjcnRhUGE5V2NwTjdBSkJfZDQ1QzNSTGpMbVp4eUpLQ29zS3BpNHR4blhlSTVpaFloRm5MSUVJVkJJTkVwY2lhbE5sd2dDZWU0SGV1SEpROU14SkVEanJTQnc?oc=5",
+      "published": "Mon, 30 Nov 2026 06:14:14 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial Intelligence at the UN—Can it be Controlled Before it Becomes too Powerful?",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "German Business Sentiment Rises Again as Firms Say Conditions, Expectations Brighten",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQjAtZVJpLXdBRHhBRTMtSGtBR2dkRHBnLW8tMnpUYzBVOEl3SU9KV041Vi1rMFNFNEJJYlpjU2NmQllGLTdWdFRORjBQTFp4Y2hlY1NNYUVlZmRDUURwTWNGbWFncjl1aG5XUlItMDdNalNEZk1raFAzSGlWNE9aNzJidHVLWDhVUU8zMzFuZmZPVzBUYkZndHVsZG13Z3VocnR5WTZLaDBtYjg5MTNHd2J4MXpDQmt2TzgtQlVRSTFOMnFFR3ZkREJIbklreWFkeEE?oc=5",
-      "published": "Sun, 29 Nov 2026 12:47:31 GMT",
-      "suggestedTitleEn": "Behind the story: German Business Sentiment Rises Again as Firms Say Conditions, Expectations Brighten",
+      "title": "2026 Virginia Business Person of the Year: Buddy Rizer | Loudoun County Economic Development",
+      "source": "Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTmo4WVQtYkwzSTl0LUhtNXp5X0NFTzdGazNjdzVoTml1eWRSb0RzaUV0Y2Z1VW5sUTc1STNiX3hNbUpwa0U2ZDdfX25YN18xb3puU3kwM1lpbzluMVF4VXlaUEQyTHBoODNTUDBqRGJoeDZfOUVLZGd2aFBWdjhvYw?oc=5",
+      "published": "Mon, 30 Nov 2026 05:08:59 GMT",
+      "suggestedTitleEn": "Behind the story: 2026 Virginia Business Person of the Year: Buddy Rizer | Loudoun County Economic Development",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Exposed to the elements: Why business needs an integrated approach for climate adaptation and resilience",
-      "source": "BusinessGreen",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ1o4NmVvTmQ3eUlucnctaGhsV2NjV2h3WXdYWHJpakVnWEJScVRaRVZJdDNNa3lkZlpxc284WEttR1ptRTQwUk1CTUQ1Z09QcVJhZEJ2NHBEb1FvbjlKckxla2RFS3J4N3A0NG9PR3BINWVmUlhmMWFPV2MxRGpaa2NTeWVFYXJHWVFlNVc5bXV6RU1QSnh6ZnZKUDVlOUhKSF83VzJPNW5MNXlPUC1BeGt5X3FIcEdXMzEwY1lB?oc=5",
-      "published": "Mon, 30 Nov 2026 00:30:57 GMT",
-      "suggestedTitleEn": "Behind the story: Exposed to the elements: Why business needs an integrated approach for climate adaptation and resilience",
+      "title": "The hidden environmental cost of AI data centers",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
+      "published": "Sun, 29 Nov 2026 22:57:23 GMT",
+      "suggestedTitleEn": "Behind the story: The hidden environmental cost of AI data centers",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Social Media for People With Brain Injury",
-      "source": "Psychology Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVGRvV2JkQWZNTzlNNzlsV1FhMzBYcFBZRE5VVkVZZHpVWHRJcHZWQ3U0SVF2ZEdqZ2dxdFA1cU1EYm5fOEFwZ0pOTWw2c1pleXRtX1NLQTZjVm5DNjZOSFJpdzE3cHNCVkNrNXF0bDNrN2hnbTVKZ2h3ek1obTc4ZUNqZW03WkxWd0ZyVmZabmRrbDBfOHQ4Y2EwT1puYWk5LUZCaFBidFhKQ1NxVGMzTVpHeWdidw?oc=5",
-      "published": "Sun, 29 Nov 2026 22:14:21 GMT",
-      "suggestedTitleEn": "Behind the story: Social Media for People With Brain Injury",
+      "title": "22nd SKKU Psychology Day",
+      "source": "QS GEN",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4Tldnb29sQkRuVUkxNWNyNm96cjJDUTcyU2VSeno2S2oyUmVZRHRYbVVnSUVIN1I2WHZBR0ZxazkzYnl1NVlkbkU4ckNOOWc5YWk4MEZsdw?oc=5",
+      "published": "Mon, 30 Nov 2026 03:03:04 GMT",
+      "suggestedTitleEn": "Behind the story: 22nd SKKU Psychology Day",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Astronomy - Ancient Greece, Stars, Planets",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xLUlCc1hfdmZPV1k2V09TbGIzOXlDdWxGQkcxQ18wbWNVeUJZYzdUc0hFVEQzbUx4NEFKOXM2SjdGbUNud0diOVVncnItalpneXZ0REhVYU15OUFtSXNJc1pnMDBaODNoTWhV?oc=5",
-      "published": "Sun, 29 Nov 2026 10:42:11 GMT",
-      "suggestedTitleEn": "Behind the story: Astronomy - Ancient Greece, Stars, Planets",
+      "title": "Astronomers Discover a Strange Galaxy Almost Untouched by Evolution",
+      "source": "ScienceAlert",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlMzZUhCbWZIekwtbDQxdWxkVHBEVUlpN3k3NEJHQVNpajhtblJucGZ6Y0p0ZTdXVEI2dHd6NUV6eDhOdVlabjRkYndVWmx5WWJkdkVTdnNKSllUZnNDNWlfUXhpc3VlTlFqTGlfamowUmFmYV91djg0bENuUEtncmpieVBtYml4NExPNm1iR3ZKNlhSbWJFR3FHNk1YQWNGUWhQZXdCVW9HTG8xVUpSX0VPSC1iLUZMenFFdmRsQ3Q?oc=5",
+      "published": "Sun, 29 Nov 2026 22:00:27 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers Discover a Strange Galaxy Almost Untouched by Evolution",
       "suggestedTitleAr": ""
     }
   ],
