@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-01T01:58:05+00:00",
+  "generatedAt": "2026-12-01T14:16:25+00:00",
   "site": "https://deepdocumentary.com",
-  "status": "healthy",
+  "status": "issues",
   "checked": {
     "pages": 18,
     "assets": 37,
     "links": 3
   },
-  "issues": [],
-  "issueCount": 0,
+  "issues": [
+    {
+      "kind": "asset",
+      "url": "https://deepdocumentary.com/assets/news-ticker.js?v=1",
+      "status": 503
+    }
+  ],
+  "issueCount": 1,
   "limitations": "Public URLs only; authentication, newsletter delivery, and gameplay are not tested."
 }
