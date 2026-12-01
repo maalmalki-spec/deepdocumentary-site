@@ -1,9 +1,9 @@
 {
   "counts": {
-    "arab": 10,
+    "arab": 9,
     "global": 10
   },
-  "updatedAt": "2026-12-01T14:18:24.524231+00:00",
+  "updatedAt": "2026-12-01T20:15:00.733611+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة | CNN Arabic | CNN",
+      "title": "ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
-      "published": "Sat, 28 Nov 2026 20:22:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXN4TFAtS0h1U1ZMWlpVc24xM2JNQ09VU04xakk4RGZCVE14VEJ3OVkweU9PdGZoQ0lSQlladWxTRHZBYmhJWnE2TC1HTlVmSi1UZzQ2aTdVWUJ5Y0RqN2xxLW9ucTFxdlVrS1I1ZldEVzhaR1pzUWJuVVBYam9yQzllelZnUGRGQjM4eEpLN3F3cU84cEotV1JPWW9OaUFZNkRUWHN1TlNxdw?oc=5",
+      "published": "Fri, 27 Nov 2026 05:59:01 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة | CNN Arabic | CNN"
+      "suggestedTitleAr": "خلف الخبر: ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "حل مبتكر للحفاظ على برودة أبوظبي..كيف سيحد من آثار تغير المناخ؟",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMHJieTJvWERJRGRweC0xeThDZ29UWVVWSWhlX3NHODdUbFZFNTVfT3I4VlROVHAxcFdzRHRPOUVBdzFvbVZFbjMxa1FVYXBuU2ZOR2c3ZGJIWHNicGFjeDB3cmNTVEFYUXNTT2ljSkNEODBkSDJzWll2dVNnYzJyNmJMMFVjclFTRktsT1BObmRoM1ZyS0xTb3BEWFh0Um42ZHhxSWcwNmE4eUNf?oc=5",
-      "published": "Wed, 25 Nov 2026 06:06:42 GMT",
+      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
+      "published": "Tue, 01 Dec 2026 13:34:22 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: حل مبتكر للحفاظ على برودة أبوظبي..كيف سيحد من آثار تغير المناخ؟"
+      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
     },
     {
       "category": "science",
@@ -59,24 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "الهجمات الحوثية تلقي بظلالها على الاقتصاد السعودي - مقال في التلغراف",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92WTZhM3RHSG9nb3hIVVJoRnE5bG9ZMkhsY2UwdTFLdEZCOXlHWFR4QnVBbVJaY0Q3Y3F4dHlqZGp4V0xIazZBeTNaUHNiZWN4azNHYmJtQk5vOTlrM1HSAWNBVV95cUxQcnlLa25IcU5rLXluM185X3RndXI2ZVZWX3hIZ1BHMnhOc0w2amVPelF4eHZVbzNSNUdBc0tqZzVQT2h2NEZoRDIyeFZoQm1wV1FMQ190U05vYW1aVU55TEtvcWs?oc=5",
-      "published": "Sat, 28 Nov 2026 12:19:09 GMT",
+      "title": "البنك الدولي لـ«الشرق الأوسط»: انحسار صدمة «هرمز» يدفع نمو السعودية لـ7.9 % في 2027",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNTXFOT0hSWjUzYVRTU1RhcDNZYThMUVUzQXFBbDNTR3JkcndJNGx4MWNVUl9EUFZwdUpOd3ljMTVVTnNnZFVPZVFxZ25WNUJ1SE1wRGtvd3VReVFXSm1HenpEOWc4T2JmXy1zanVWd0U5cFVMN1pvZkVabmxSVG44aFZ2V2daQVBabU1kajFfVWxhM2d0MzhTanE4OFpTbDZrc1FYSlNoalN1Z1pzbkc5Y3J2NmMzX3NOUkdxdk14XzI3elFyTjZTcW5HUHhIZHJZUUJiZ0hwVEJaZVpadVpLbF90YTQ3UXB3LW9BaFZ2VUdBMHFxbzQ2cDRSQzBTS1U0QUNYdTJ1NjJBMFRQdVZsN3dhMTJCS0wyMVhXNW9rMTY2b3d2dnNkR1ZuVkVGVHVWNlFubDJQdWpwSzY2Zk01cE5HVzlZRU5OV1JaR3JXNXp1SEd1UV9XRnU2NFpXbEEtY1dDdS1QYUhjU1hhdzFwYUF2RTZXQU1KcEZlSTFMSFBfc0pWV2stblNYdy1sNy1XSHVVeUdBTFBQYVZiZ25yZXFMckdOU2VldjhkdS1MalVXSmlfcVRGdzJtN25NcHlSMkhNdlozRmJ6OU5rb3d0UlREQnY3RGo3WF84Y1d1OWZ2eGxuWHhYaE1wYVlXWGxVVnVaY3Jna1RuTVpZQVoxWDlNeTRnUndQZGhKYndnd29EQlJhS1d3UXR5MkltbG1TM1haTE1QclBCcFkwc0pqeFJTeTZfazVEVERmTXl6TmM4d2V0RWs5OVltdlVZelNkV2NQTS1UQlUteXN4Y2FRV213?oc=5",
+      "published": "Mon, 30 Nov 2026 13:48:07 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الهجمات الحوثية تلقي بظلالها على الاقتصاد السعودي - مقال في التلغراف"
-    },
-    {
-      "category": "environment",
-      "categoryAr": "الطبيعة والبيئة",
-      "categoryEn": "Nature & environment",
-      "region": "arab",
-      "title": "اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة",
-      "source": "UNESCO",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZURVMjRJWmFVZTRubF84SDlGdTBVb2xQQnVBS1k2dzlMMTBpbEQtdzVfelhyU0tmYl9yc3U5NUZvZ0VTYTVUcFVURnlsZGJJZl9PY0RhTkNGbzJFLW85bGVtaGNKN2pEWXBOQWlHcDNRZU8xOVJRYVEzbnJjTEMxajBVU2FUTUlMbUtfVUtuWnlNOEFpNlBfNTlFME5XRDBMMEQ5VDc4QmdoM25sdlFPYQ?oc=5",
-      "published": "Thu, 26 Nov 2026 19:29:30 GMT",
-      "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اليونسكو تجمع بين التعليم والعلم والثقافة لإلهام شباب من حماة البيئة في العقبة"
+      "suggestedTitleAr": "خلف الخبر: البنك الدولي لـ«الشرق الأوسط»: انحسار صدمة «هرمز» يدفع نمو السعودية لـ7.9 % في 2027"
     },
     {
       "category": "society",
@@ -95,12 +83,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "عام / نائب أمير المدينة المنورة يطّلع على جهود جمعية \"الثقافة والفنون\" لتمكين المبدعين والموهوبين",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqODJFYmN3WnF3RWhFT0RGQWMzVnEwUW9fdWhoOWRrVFBsT1hEV3F3cmJfZXFMbTh5OFJMSTVxeU9Xa0ZobWc?oc=5",
-      "published": "Mon, 30 Nov 2026 11:43:26 GMT",
+      "title": "«ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTXVYVjM0QTRYNF91MHVhVGJvVXJOZnJEcGdmbUhYRXZIZ3VmZTJGcUlnczUyX295NTlXRmxlWkZFTDNuMGN5bWtKWlBDSHJ4bnhCT2ZKT05OMVR2VEhMUjZ2Z0xMOXBOcDYwakE2Q0tCN0hGSFpZLTVkSG1nNjdsSjN4LUNwM2F4RUFHUWQ0MXpBVHlZaTR5NjQ0WGpWVXRuSmwyOE5jNXB2QWxrQWh4VHVsc0Z5dVFHTEp5VzBiMV9aS1U4a09BX053emxOR0RMMTFfcXJieTFQRklma2pNeW9JNktlbTNGM1pEYWlLMXRmZjktRDJmTnNidVpfV0xBYUxLalZoeUpOLXNYSkY4RHpxX3ZhYjQ2Mk1UeWFzdnFUX0tEY2FVdlFLNzJ6a2w2ZDdsWjJKQktCWTRIRnVpczBfdi1FRk16ODJnMzBSbWJVclhvUzc1ZlJ1bm9pU0dhMjdtTjY4WFFKYXVyYVY0ck01ZmxYQUtGVW1SZDl1M3NXZmpyMUU4dlRKVzIwcEpmMnlhM1ZhRGhDMFFlclJLQ3dXcTZBLWJmZnFiWVl3U1FmM1N0bGk3Yi1jZEl5MktGaGtrNFNKSXZCZm8?oc=5",
+      "published": "Mon, 30 Nov 2026 19:55:50 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: عام / نائب أمير المدينة المنورة يطّلع على جهود جمعية \"الثقافة والفنون\" لتمكين المبدعين والموهوبين"
+      "suggestedTitleAr": "خلف الخبر: «ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً"
     },
     {
       "category": "mystery",
@@ -119,23 +107,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "شبح الحرب النووية يصعد إلى الفضاء.. تحقيق ألماني يكشف استعدادات روسية",
+      "title": "الصين ترسل أول رائد فضاء باكستاني إلى محطتها الفضائية",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVTBWT0Jyc3dMUkk3SENtNWtBRzI3Q3hOQ0lsX05qYmlBWVBFVXlYR3htTk9ucEhGNXk5Z255eUNlSF84MXdTZnBZenQzTHNzLURfcmZqclJycllxWlhoSXZnSDg2ZTRsU3RzSUVXOTh1MUN1RDdHS3lKNURjaU5FbVdYclNYcnRjVjJiVUw3NVR1eVhrY2JLM2FaZHJGQmRUUWpNMjRSN0pMaC03ZEQ2OGtuVUJPREQzRXpJeTJBdlRBaUtpV0RtQlhpWGJINnBwY2h5LWJtcm1EZE5Hckw5REh4ODJ3VW9oaGxfdVFJOWc1UmlLYTRpT29GeXFCUk9XcFZQQW1ERnhBOVYxejBGVVVGNUo1MnV3V21TNlVIZnBBaWRwNGloOXFQTUYyRzlyYXZGNVM2VkhHN0Q2NVZwVg?oc=5",
-      "published": "Tue, 24 Nov 2026 17:53:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNR3NtZ1FjMDdPa2N2R1NPLTJtVklSUUdRNWxnb0FsMndqTHh5UE9MUXpkQ1A3UmpSQVhRTVNsVnFtN0hVVUZHWHUzMWF0Y2pNaGVqZ0pvTUFOaHVObGFINEQ0UDZKam81V1N6RF9WU1R0UGNEcGw1a0VsSjlzNFk2RWU2MzN0b3RySzV1eDhXUnM3RWd4c0U3cm43amMxUzhKMTRJWkhXWjh3NExPVU9fV0xrNElGam5qNzVQU3llTTQ1Umt0eklHUDZoVm1nY3Y4dk9oMU1wOEpiQlVUWFFTZk1tTUpoTVlPVHhtclJkVVd3UVJLNk9wNDdUOFdWN01EZWJ1Vm9UREJwT2VvQjUzMk9rdDlGT1YyRGNIZjZ5cVdqMmxpa3llVmloMGhsUVQ3NGlPOUxmZkRzZk5oU09jYlhqWDVDYmt3QlhRLW0zd1E2ZjJMTzNOOQ?oc=5",
+      "published": "Wed, 25 Nov 2026 09:47:58 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: شبح الحرب النووية يصعد إلى الفضاء.. تحقيق ألماني يكشف استعدادات روسية"
+      "suggestedTitleAr": "خلف الخبر: الصين ترسل أول رائد فضاء باكستاني إلى محطتها الفضائية"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "What plants did the dinosaurs see? This New Jersey garden offers a glimpse",
-      "source": "WHYY",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUmJGUTJDUE52ZG5YaHhYd3BOMXZMU21xcWQ0R2NkbVo1Mjh6TFM2am1QcVhzeDhkLXc2dFNuOERwVWNvM1p5c3Atcl9aMi01b2VOTG9BVFpmZzFnaHVwMm4wU2tWUF9QZXlTM2xNTjF0MEw3RnlENmRXTmp3V3hZU1YyaVp5VEN1?oc=5",
-      "published": "Tue, 01 Dec 2026 10:33:50 GMT",
-      "suggestedTitleEn": "Behind the story: What plants did the dinosaurs see? This New Jersey garden offers a glimpse",
+      "title": "After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSmFfTEEweVZpSE9uWkFoX1h1TjJtX0ZmRmRXS0lTNUFYenVOcTZDRUY1OFFWZ0xNTkJ6VzhCMThROWt4cUxMV1hYNE02ZnRhaUQxUlI3eWlib0YxR1VfWk04ZTFESlJxWmY5ZHJwLXNuY0F3a05OSzdrNzBMNkJjTWp6VVlkV0g2Nnl5QkpON3dhVUVpMlJpdGNab1BoS2JVQlAtVFNod2dmV08tRk9UVHBB0gG3AUFVX3lxTE9xSEdwdmZFeHhBQXY4dWp3UzAweWd6eG1oYWg1cEExMjY1X0w5ZVJNRnZLSktFUDhPX2RiR2VwNmFvYWFibFBncVF6ci1TdHV2dDNFcjVldnpUTVZNQWNaWEtnaFR2RTdMQW1nTVRlZ3otaU12YS1UU29LSVB4aVNQU0ZXdEl3cVdrMWJ1MWQ1RVNWUXQ2X3otVHpVaHAzVTNCbk9aeEhmODllWWhPWFNUZjlKcW1haw?oc=5",
+      "published": "Tue, 01 Dec 2026 17:37:54 GMT",
+      "suggestedTitleEn": "Behind the story: After key deal, Gadi Eisenkot says he's close to forming new Israeli government",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +155,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
-      "source": "KFF",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
-      "published": "Tue, 01 Dec 2026 00:25:10 GMT",
-      "suggestedTitleEn": "Behind the story: How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
+      "title": "Xero helps small businesses reclaim their time with everyday AI technology",
+      "source": "KEYE",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVE5NVDRxMWs3c3VhX3lEVTJuTmtfQ2dsTmVJM1lfMXVUSm54VHpQSnpKbDVYLTBUc24xSC1KdnJDLVF2eXZyMTBUQTZfZjJNbzAxYy1mdno2eWRPTURCZGZBQkI5VUd3UnhoVmN3Nm5SN01NTlc3eFJ1d3RyLWRQV2pIOTFGNC1lSnJzRVhVY09jbUV4OUdJblpXbHhRcjdHTjM1dGF2TG5lRkVoallXdnVNUzFBVjJnMUow?oc=5",
+      "published": "Tue, 01 Dec 2026 17:31:05 GMT",
+      "suggestedTitleEn": "Behind the story: Xero helps small businesses reclaim their time with everyday AI technology",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +167,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdk15aFFvM2tLN2RFMzdhYWh3SjBFcWlMRTVkSlVwYTZIMlhha3pyeFR0d2g4WXJBS0dSZzZ2eWdDRkc2SkRPSDdkeFJ1bGt2cjlLT1hiNzhDbEpOVE1Rc2IzeEJvYmFOUlROV2dzdE5fdVozblVNc2F1VTRCbzE1ZVRxRTdhSjBRa1JYSmhGNA?oc=5",
-      "published": "Tue, 01 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "title": "Businesses want Transparency and Openness from the Fed",
+      "source": "U.S. Chamber of Commerce",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUFB4cTRpQXBxdzJxYUNINUdtUU9pTV8xX0pFWDJOYzVzenBPZ1V4TklTbndVcEVoZndYemVyZFFpUkNuNnJDb1hzRURVSThvdkhDQ3NIV0RBcGtiQm5HaF9EU2R6Q3kzekFnUGZ3ZDQ5ZVZ4ZWRqZ3pfOGJ0VEx6YWszRnNWd3NkV09CRkc4ZHY4dw?oc=5",
+      "published": "Tue, 01 Dec 2026 15:09:51 GMT",
+      "suggestedTitleEn": "Behind the story: Businesses want Transparency and Openness from the Fed",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +179,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Here’s Where People and Nature Are Thriving Together",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSmNRLXhrTlJZVXI5VVpVM3Z2RWx0enEwTkxkZ3NKVF8teEZoUG03NHZXTVBzcWtxYWliSTF5a1hoME0yTVRzVnZWeDJFSWlJUDhTTWVmYW1FYUNhSE1rTkV2aF85dmM0eGdBWEZuemVCZDIzOUZyV3BGNGlSam1rQWN3?oc=5",
-      "published": "Tue, 01 Dec 2026 05:01:17 GMT",
-      "suggestedTitleEn": "Behind the story: Here’s Where People and Nature Are Thriving Together",
+      "title": "New Film Highlights UMass Boston’s Nature-Based Solutions to Protect Coastal Communities from Climate Change",
+      "source": "UMass Boston",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFdnSjJjVFRKWEpVTWQwcEtOa1o1Rmg1X2htU1ZXMHhnNjhCa0hmQV9lMGRVWndQU2gzMlh0YWdnOUltUDdrMlRraE5uSkNyR0JPNFFSQ2lpWlRyMEo0dGtLNW5UUERlM2RIZnpaSlRjWVZsMzkwX0hvR2NUWVY0eWFfVEduclVFNk5kcTlTcDkxaG9ZTTAxT01KeFpwRmZFdTI4LTJHV3JpUDJxdmpwTl9Bdw?oc=5",
+      "published": "Tue, 01 Dec 2026 16:08:10 GMT",
+      "suggestedTitleEn": "Behind the story: New Film Highlights UMass Boston’s Nature-Based Solutions to Protect Coastal Communities from Climate Change",
       "suggestedTitleAr": ""
     },
     {
@@ -247,5 +235,8 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/environment: HTTP Error 429: Too Many Requests",
+    "ar/environment: HTTP Error 429: Too Many Requests"
+  ]
 }
