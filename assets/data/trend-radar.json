@@ -1,9 +1,9 @@
 {
   "counts": {
-    "arab": 9,
+    "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-02T02:25:26.671427+00:00",
+  "updatedAt": "2026-12-02T08:39:52.345778+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,48 +11,60 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر",
+      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXN4TFAtS0h1U1ZMWlpVc24xM2JNQ09VU04xakk4RGZCVE14VEJ3OVkweU9PdGZoQ0lSQlladWxTRHZBYmhJWnE2TC1HTlVmSi1UZzQ2aTdVWUJ5Y0RqN2xxLW9ucTFxdlVrS1I1ZldEVzhaR1pzUWJuVVBYam9yQzllelZnUGRGQjM4eEpLN3F3cU84cEotV1JPWW9OaUFZNkRUWHN1TlNxdw?oc=5",
-      "published": "Fri, 27 Nov 2026 05:59:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:14:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ما عليك معرفته عن الهجمات الحوثية الأخيرة في السعودية ورد الرياض قبيل زيارة محمد بن سلمان لأمريكا وفقا لمصدر"
+      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "آثار الحكيم لـ«الشرق الأوسط»: تشبعت من الأضواء ولن أعود إلى التمثيل",
+      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
       "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPLWpma3FLbGZhODU0TEo0RVY3WDJtbk1rTDBaZlFUZEpiY1NHWUgyckJ6ZVVISDQwV2NVclJSeXh4UXVvYU9XZ2VfTTZfeUxKQzB2WU51M19FeU83ZDQ0QVhadUY1bHc4Vk9jY1BiNDlPcmw2bmkyWU9uVnlMSzcxa2twRDZQR1NJZ0Jic2pRdmNaNUxLb2tJb2NIaUJDYnExQjNldHFFd0pTZjNTTGhUSzBEc2xVak5jWlpObkNaazczOWRRT3FyQk03SWRCSWZQVWhZYjdkTnJicm1BTE5YN05oclc5Q21wakdaSkJuWWlqaDRYQXF5VnR6RG1wOW9NM2pwbG0xTk41SVJfMjZrRmtQVk52Rnp0TlRJY0pZa3dNSDF3by1malJ2STZkMlZHak14dC0xbHRsd19uZU9EYkRremdfejJ6SXdjdFJNNVB5YXpqbGdCR29VMGRqaDFIbG5iSE1ydm00QnJLRmg3MzVSM0ZRZzI0T29HNTNHUUNuQ3hyTE83V0MxRXhEYzh6bHpMSHVKQzFpR3hyNDUzbFRsYUppTkdDUzN6ZFdMZWltemZReHJjWjZRZ1RHUmpJUWJEVEdxTjc1TVdvVUpBVnRtNVJNdUdMajFDalhVMDFLM3UybHNOTGhMZUdUczhLUjFhQ296aFRZSEMzSm5kV0RSMm5yYkR0d2VMMUwyenBoaUVTWEVaY2tMNmg4NGgxbFBjUXlCWkZFRVJsMnBpa2hVZ1I3WVFBM09kS1c1aURIUlBiay14UHBQemlJeXROZFFVcWVsZXg?oc=5",
-      "published": "Tue, 01 Dec 2026 16:19:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
+      "published": "Tue, 01 Dec 2026 13:34:22 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: آثار الحكيم لـ«الشرق الأوسط»: تشبعت من الأضواء ولن أعود إلى التمثيل"
+      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\"",
+      "title": "علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05dmpjckhpejJQUTd4SUp5d3VvOWUxMUFFNHFZZm9nLW9odlZaMUpwTnAxU0pTaWFXRFV2QU00OVQ?oc=5",
-      "published": "Tue, 01 Dec 2026 11:13:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mOFhRUEF3dm1zeWNFUjgyUVZNX0E2d1JmbGdXcFVGNEZHSXF5aXVPX0ItRVRTbjQzbjJ6Um5LTzBLM0JzVEE?oc=5",
+      "published": "Wed, 25 Nov 2026 23:56:53 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\""
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة الحدود الشمالية ضمن الفئة (201–250) عالميًا في تصنيف التايمز للعلوم المتعددة التخصصات"
+    },
+    {
+      "category": "technology",
+      "categoryAr": "التقنية والذكاء الاصطناعي",
+      "categoryEn": "Technology & AI",
+      "region": "arab",
+      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGdqenUzQmh3UXFsc0F5ZEUyX1BtSlJHeUtFYXV6WE8xZ3hPYm0ybktNTVZBaVVWc3hUdW1RMFd3bWFWUFgyeTF4UGRpS0h6cWltRnFBOVliWUQ1bEJndGFnRjA0OHhVSTRZRVIybTJhbEFNNHBaTHFDaEVMbDB1Wkt5YlNSbzhycFN0alFOODJ2Wjk1b0pOMnkwYnRFaXlZeVpUNjVjaXMxVk9RUXJWVmEwZXAtM2Zhckd1RUdkcUlmbWV1X2VLQXJlNzRmZWxRVTVYdVY0UkFjTVdCSUJzZU9zWnBEZmJvVF9UTTl5dWNYVWVjUnY3LXlRWUpVNk9uS0pxUmxMRTQ0M3A5RnN6MDhfejJxQzkzWGxPTGFsSnZreFpNQjBFZzFtZWVqNVVPTEt2NlNZWlY4WWpsM2FpRlhZck9icnYxUzJpcXBoQzk?oc=5",
+      "published": "Sat, 28 Nov 2026 08:35:29 GMT",
+      "suggestedTitleEn": "",
+      "suggestedTitleAr": "خلف الخبر: ما مصير التعليم في عصر الذكاء الاصطناعي؟"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOSFh6NGhnT0V0S1hzbk5ocGcxMFd4TURCWmJfWUZUTEtGVEhVYlNwM2VfNkFuY2NxLVpCNURTVnpzT0lZTlVsZE9EX2ZWNC05UjZOV1EyWkJXTjFycE1iUzJNbEhidHdiWGVBOWpvaDJzc2JrZTZXNWExckcwTklRTHNUQXFqS0plRldXX1R1UVlSeDM3NkRuaWc4NUsxaHU1QXZpdVRiR3QwUFRiMDluNjVBYml0NE9waUdQTnkzZ1g4OXhSMHd3aWJrVzFWcHJILUszTVpLY2RLeTNXeW8wbE1ubTI5MEFqSTc3ME9hSzRFZTNET2hmdHJlVTVQRy1wMk1paUltcDRQV0hiWG1LNi1XM2FCVXQwakxLblZ0YzV6NlhBaGJvSVZQTjhxeGRnR3oxVmhTYm1jWWNlalI4WkJKaWtTNU03bFdWR1h0dzQwNFJzU3FDN2xHWQ?oc=5",
-      "published": "Fri, 27 Nov 2026 19:34:30 GMT",
+      "title": "وزير الاقتصاد: الصادرات السعودية تسجل أعلى مستوياتها منذ 4 سنوات",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQUEs1cXZoSWVGOF92TUdLSDBib0ZqQTlQZlloUkNndDhwdDA1ZzhNS09yUUdzSjFLXzRXM3VZYW5GenZHMktqdEVqZUdUV3ZXZHZJQzNxbE5rM2ZKS3pEUzJqaF9OQTdQem1jQ3hIbkdBSjh2Tk9MN216aVdyZGRMcFJweTZhcG11cHpvWHRDQUV0NTNKd1RwelVYOGRGeUhBUDRLZm9Za2lXMHdFM1RXQ2pOSWJmUDEtZi1SUkJaelNZcGF5V2o5YkxIdmtZaTJpQWNIVUZqMWtjcUlHUll1d1VSaVR2WWtxYldBNDZRb1pESDlxM0VRZkw3N3p1OWZxUlFuUXl6SmE2YlJrUDJlekp3SUl2LXk0Wk13Z3AyS1NUM2NPcUNBQzBZOGRFWTlBMUtYbXZpMjlOdVR2SEhTYWNkZ0t5TDRCWGVIcm9oWkNOMGhRMkpjZ1BIVGNiajd6ZG1HeGRka1IzTWJWV3JJU19rXzBnYXF1eDI0cXlUZ3VueUl5TGY4d0VNTkFuR0gzRktMRUZTRHZYWHpZOXVrREZ1ZHBLMlMzVnZFSzJxWFJRdEFZMkIwYUNFbDhrNTNGeVVmU3BqN1ZVanRkZHpvLTRVWElMTDZYQjAxMjVJVEw2T1F4T2JUV1BkWGxFYlRYODlVWWRMdE1tY1V6cDFzWFBkcnF3d2lQRzJaNkFGcTY2X2FLa2xXSUNvZmFkY1MtWl8yNlBoYzBUOU5IUU840gG0BEFVX3lxTE9jbzY2MTJ5Y3pXVlVlZExaYzZtQ25GNWxwVlhyRXNlUTlhc3hKX0FfaXZPLWdWZFZXZDF4TkZ2dkx2c2l5dS1TekZEQ2V6cFU0N2VzMjQwZGNxVlAtTThfU0JNN3BhR3JBaW10YTlVa3RiSnc5TE5fWndTcWduX0RJX3Y1bjNXWXhqNlMtQlh2VlItanVoNWJIYXpSdjlXc0xTaWN5QUVnUU5jbnZxLWtpSklGVDZ2UHpyQldoLTVVOTdJRVg0anpReXY1X1NTYmtETXhSZU92NVlsRlRCamlFelNCLWlvR3JpNS1Ha1VyQ3A5M0EwaTg5NTE5WmJ0dWZFUWlndEFiNjZ3bkFub1JYa1RXYXZ6dWhLQU1td0xCcjRlQm9HbmwwNWJ1MU1meTNTd281dFFTZ1ZUejBWbUZQMm9Hdy1oTC1nLU55Q014dFExb29LLXM5RnU1NkltS01LZE5JLXAzb2hhUlIxeE1rOW9ZdVJpbDBHOTNwcEd1alZIYV83dE9CcW5rZFBkckNjaTRGcWVZRU5sc2tNVzFnMkVGMHNhZVlaVkhEZFI1cWlsN1hKZHNPYTMwU3I0dDB6WElKOV9CcDUyd3hfcXdHczFLZlY0TDBrY0xoaUJ0ZWR5WTFBeUVWTXBkd3BsV3ZDRmMxQTNIMjU1bktVZVF2U1I5T1YtZDQ2VlJEbXRFM0VoMHFyMG5fX2ZtYmNiSDc2VDJLWjZYeGlOWEloLWJobWFjSg?oc=5",
+      "published": "Wed, 25 Nov 2026 08:44:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة"
+      "suggestedTitleAr": "خلف الخبر: وزير الاقتصاد: الصادرات السعودية تسجل أعلى مستوياتها منذ 4 سنوات"
     },
     {
       "category": "environment",
@@ -73,8 +85,8 @@
       "region": "arab",
       "title": "ثقافي / \"ثقافة وفنون جدة\".. حراك إبداعي يجمع الأدب والفكر وقضايا المجتمع",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VbmtzR3g3eTZ2WW5ibkhJZHUtYTFoNDNaVlM2RWFBYU9GbWNtdDJTYjZRVm94b0hKWkYzUThKY2xFcUtweXJHai1R?oc=5",
-      "published": "Tue, 01 Dec 2026 13:08:28 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSXA4ck1HWTIwajNBUGpYRVNmWUNiVzZydE1kcUxveHlEWDFCeG9LS1Jub1Q5VFFHU2V6WFlwTldabFdRWVBCaFpR?oc=5",
+      "published": "Wed, 02 Dec 2026 03:49:01 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: ثقافي / \"ثقافة وفنون جدة\".. حراك إبداعي يجمع الأدب والفكر وقضايا المجتمع"
     },
@@ -83,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "تسجيل 7882 موقعاً جديداً في سجل التراث العمراني السعودي",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQOEloTEo1eHoweXJ3SzRIWG5oZTRiWXc1ZFJORDExVDhUbG00eFFYSU05Mkw1YWlMTjA2RTJqSV9uYnFBN1hHVTczMXNVRlQ4aV9zelZuWjVmUWt2RjlhM3cxOUVWNUZkd05mNFUyTE5FUWVSZ0RaUUtWUjBEUWZ0VEo0SExUVFN4bExpb2laVjlaMElULXltWlg3QndjandWLXRCYWJzeVZ4ZFM0YXZYMVp5c1VvY2pSTkhFdnJZZGZ3bXZLeHd6VER4THVEQ3BTUFgzdFBQV0UtYUtNV284M3k3dVJKdDJ6a3VMdjZlc0NwNWlqZFgwUEZBSUwyR2QtemNoQXlpWDMwaDFOdjczVWVKSTNTb0R6X1hiOFN6eWt3dzJBd1Y3Vzk0TEltMzBzRmtIWVFuc2VqZ3hjLXQzVUdTZzBjMklEelN4UjFXVFNwX0JSWmUyOVZROWcwZmphd0c2NG9RV0pGcHdDdVV5Q2xOLVNLQWg1MzJ0VWRYMk9ETTkxMUJWaEdNZFp6UjZINnd6aldlZ1pzcEtDTk9aRzBNRElsWWRXOUQ3YktpY2ZwTi0wZHc?oc=5",
-      "published": "Sun, 29 Nov 2026 12:12:00 GMT",
+      "title": "عام / نائب أمير المدينة المنورة يطّلع على جهود جمعية \"الثقافة والفنون\" لتمكين المبدعين والموهوبين",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBqODJFYmN3WnF3RWhFT0RGQWMzVnEwUW9fdWhoOWRrVFBsT1hEV3F3cmJfZXFMbTh5OFJMSTVxeU9Xa0ZobWc?oc=5",
+      "published": "Mon, 30 Nov 2026 11:43:26 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: تسجيل 7882 موقعاً جديداً في سجل التراث العمراني السعودي"
+      "suggestedTitleAr": "خلف الخبر: عام / نائب أمير المدينة المنورة يطّلع على جهود جمعية \"الثقافة والفنون\" لتمكين المبدعين والموهوبين"
     },
     {
       "category": "mystery",
@@ -107,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "الصين ترسل أول رائد فضاء باكستاني إلى محطتها الفضائية",
+      "title": "هواة الفلك يستعينون بالذكاء الاصطناعي لاكتشاف \"كوكب قزم\"",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNR3NtZ1FjMDdPa2N2R1NPLTJtVklSUUdRNWxnb0FsMndqTHh5UE9MUXpkQ1A3UmpSQVhRTVNsVnFtN0hVVUZHWHUzMWF0Y2pNaGVqZ0pvTUFOaHVObGFINEQ0UDZKam81V1N6RF9WU1R0UGNEcGw1a0VsSjlzNFk2RWU2MzN0b3RySzV1eDhXUnM3RWd4c0U3cm43amMxUzhKMTRJWkhXWjh3NExPVU9fV0xrNElGam5qNzVQU3llTTQ1Umt0eklHUDZoVm1nY3Y4dk9oMU1wOEpiQlVUWFFTZk1tTUpoTVlPVHhtclJkVVd3UVJLNk9wNDdUOFdWN01EZWJ1Vm9UREJwT2VvQjUzMk9rdDlGT1YyRGNIZjZ5cVdqMmxpa3llVmloMGhsUVQ3NGlPOUxmZkRzZk5oU09jYlhqWDVDYmt3QlhRLW0zd1E2ZjJMTzNOOQ?oc=5",
-      "published": "Wed, 25 Nov 2026 09:47:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPQmM2TlFzQjlSdldMSTV0aEpfVE0wZ01wWXJ0WEtZY1dncU9XZ09OSWhEN0hhNTBBN3VibVliRTZhMGw0cGFsZ19oV0dQdnpIX05zcW1KUmZ4aWhsSFppSVlyX3NxcHFZYmE4bG05b3Mwa3AtY3BXT1diYnFyUl92TXJMT3JQVUU1V3B5X2ZZU1o0UnZsVFUweEtkbHd0ZEFXRXN3WlBoaUdvdWh5LTNybVo4MnJ0RXlHMlpVMGFRTEtMWVZ1N3FDVWlkZHNhYkp1T2tUSE5DRlNHbGplNVZVWjF5X1pWTGdWdDRicVlhdXlyUFZ6Y0FPLWZJZDd2NVVqOW5uWGZ0dVp6aUdyM1o4b1VoVGhPSjRzcnozLQ?oc=5",
+      "published": "Mon, 30 Nov 2026 14:31:20 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الصين ترسل أول رائد فضاء باكستاني إلى محطتها الفضائية"
+      "suggestedTitleAr": "خلف الخبر: هواة الفلك يستعينون بالذكاء الاصطناعي لاكتشاف \"كوكب قزم\""
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Around the World in 6,300 Miles: Mayor Mamdani Unveils Five-Year Plan to Bring the World’s Best Street Designs to New York City",
-      "source": "NYC.gov",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSHlJUWhJZnZ1b2hSVVAwRW1KUkM5ZHlaWktGQmNGUjB4MHluaHBoeWRVTUJuN09CenptTFhycDltcnJ0V2RZNFdvbWNUSGZDMy00QVZyWUtSSGZ6TFpuak9OZkswOUJPOUlhbmVHaEhweWlTWlhacllkS2dWRVJ5YmlLOW1jTzNudUNVb2VqcHo5R0Z2UXNpejdKUlpYbi14WmItdkNwR1ZpU0RhTUNvNQ?oc=5",
-      "published": "Tue, 01 Dec 2026 22:03:21 GMT",
-      "suggestedTitleEn": "Behind the story: Around the World in 6,300 Miles: Mayor Mamdani Unveils Five-Year Plan to Bring the World’s Best Street Designs to New York City",
+      "title": "The Bukeleization of the Americas",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNExlV0F0WXpLTmZmZ2NzQ0lYNHV4RVJKZ011OFRGc1RCQ0twbEVwckIxWHVDc21LMVE0ZF9IbW5xVFBhMzg5NzF6dnpnVkszRk55dE9abXFOcklJNUx1clJ2cVg3a2xPRzFlMmRvTmtjQVZIcHdOdzNzMUVWQnI5bnN3?oc=5",
+      "published": "Wed, 02 Dec 2026 05:51:00 GMT",
+      "suggestedTitleEn": "Behind the story: The Bukeleization of the Americas",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Molecule to Medicine: Drug Innovation Continues After Discovery",
-      "source": "IPWatchdog",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1o4akxsWGNRcU93MXdsMTBqNzZudVQ0TEFoUGp6VFJaem5wVHRKYWFaRHpGZGRXNE12NHh3bVpTZXhRd1J0Vm50dXRTTTdNVUE5bXdDVDBLQVpyT0tlbEV2eWp6djdVRVJwVFBQbjI3bVZrd3gxVzh4WDBVdmNlOTVVUVNobGhOckIyOG5FeERyeENEN3dORk0xam5ydw?oc=5",
-      "published": "Tue, 01 Dec 2026 21:15:20 GMT",
-      "suggestedTitleEn": "Behind the story: Molecule to Medicine: Drug Innovation Continues After Discovery",
+      "title": "Could we treat cancer with personalized vaccines? : Short Wave",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObEN3aDhmdmxQMXJBRG9zZlhQTy1uaDNseTZJRTlJVmp1UTNwdWRlV1M1UkZXa0I4djhEM2xJZHlIdXVHMF9iWFhzSlgxcWZzeHdFMlIwcS1Eazl2NFkzYmt4UG1RSHJ6V3NJZFBIMzFlWkpnd2c0czE0dTI3cHNORDJn?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Could we treat cancer with personalized vaccines? : Short Wave",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Contract Towers to Adopt AI Technology",
-      "source": "AVweb",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMTEhsV0JJU3dQbjN4dDd3S20tUmFtLWJDWHpBbGp3NGFma2FYVjladlNXZXhjRDhCc1puTHRoRThOYVNXSU9lZlNxVU4xQlpQSWxudG9NTENIVmlfRml2RkhrUmM2aUtta3NNbTNiT0VrWU10TEZ0N21idw?oc=5",
-      "published": "Tue, 01 Dec 2026 22:10:47 GMT",
-      "suggestedTitleEn": "Behind the story: Contract Towers to Adopt AI Technology",
+      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5",
+      "published": "Wed, 02 Dec 2026 02:38:00 GMT",
+      "suggestedTitleEn": "Behind the story: US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Annoyance Economy: Business model built to prey on your lack of patience meets its match with AI agents",
-      "source": "Startland News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhclNYUEdGMFRxWExNaHBYVFVxcGdXdUpTZGJQMW5TcHpZNllySk5IWk5BbUhKQWlhakNtdHZNS0M4YzNGLWhBcFh6T3JUWEhvN3JpUlhPMFF2ZWV5a3F5aW9ldEdsaHIzTGZiUmVMSExVUQ?oc=5",
-      "published": "Tue, 01 Dec 2026 18:21:56 GMT",
-      "suggestedTitleEn": "Behind the story: Annoyance Economy: Business model built to prey on your lack of patience meets its match with AI agents",
+      "title": "The bear economy: How Baylor keeps Waco in business",
+      "source": "The Baylor Lariat",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjNfdGgzbEkwa0taMzlFZUp4dzRxSlp1WkgxV2NzUVExNmJ6bWRVS2htek1XREoycW9yNExuRVBzTFVfMFROTkIxMWN5a0dwbERZZEYwTzNFZHh0ZWxrU3JsWXZlQlJyNE9jU2FpRkhMck9kaTVnX1BTaTg1ck5vTzItS29nRTFqdlZqUGxoU04?oc=5",
+      "published": "Wed, 02 Dec 2026 06:17:48 GMT",
+      "suggestedTitleEn": "Behind the story: The bear economy: How Baylor keeps Waco in business",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "LSU College of Human Sciences & Education Welcomes Arend Van Gemmert as Director of the School of Kinesiology",
-      "source": "Louisiana State University",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfT3E2VWpjeXZpSVVOUXNWVnZHR1Y4c1NMc0hEM1BYcmRIbDdfbW9rWXNhc0dzeHFoWUhkVUhmMzQyRXNNMDNRa3pRVF8yQUExNk9nS3Y0QVBKdHpGQXlfOUJnbFBUdG42Sm5fdFZhd24?oc=5",
-      "published": "Tue, 01 Dec 2026 21:22:52 GMT",
-      "suggestedTitleEn": "Behind the story: LSU College of Human Sciences & Education Welcomes Arend Van Gemmert as Director of the School of Kinesiology",
+      "title": "Student voice: The power of being believed in",
+      "source": "MSUToday",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Na21iLThsTjRnUnJMaUEwTEZXYUNHUjBqYTdtNTQ0UEcyYVViU3FiWVpxMFlSckZSaUtXbzhrN0hycTdrd25wRUswRGtVbk12VS13cHhIWEZWanpBRlFhVXVCelJHRFJ5VDZ4amxR?oc=5",
+      "published": "Tue, 01 Dec 2026 17:50:50 GMT",
+      "suggestedTitleEn": "Behind the story: Student voice: The power of being believed in",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Through the African American Lens – Romare Bearden: A Life in Collage",
-      "source": "Smithsonian",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGZJVHlvZ2E5cnF0cFFLc2t4dUk4YzVmVXFDbXhUMEVFU24zX2JLYkw3eGltLUJucGFDZG9rVF9JRUpWVTdGMzcxS3l4YkxNTW9SZUFaQklQLW5KY2p5eTNWR05ZejNPcGpuMTdzQ2pIM3Z0Qm5saWdfWFBPLWlvNnRuM0g4cGs?oc=5",
-      "published": "Tue, 01 Dec 2026 05:50:22 GMT",
-      "suggestedTitleEn": "Behind the story: Through the African American Lens – Romare Bearden: A Life in Collage",
+      "title": "40th Anniversary Restoration of Athens, GA: Inside/Out Brings the ‘80s Back",
+      "source": "Flagpole",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVHNmTkYxRjlnV2xxczV4bTVaVzdicDVsQndoOUdHNmZoSzJFRXgtVFM3UHhJMW15U3lsRFpMeVAyVTR6aHAtVk15am5rWFVwbDJWTV93NWxCSXpreTFoUUktSDhXbTJEOUV4bWpFZVRib0JiNW5lUjhTRmJUZFA4WWVlRTM5VTN0TEo2LTdSYndlMkE3QmVlRHVPTTUwVFg2cWNpZExIMU41c05RMlgtaF81UjRwdmN2WE8xRkRETUlUZEg5NllMWG5RZkVmdEVsd1B1QlBPQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 05:16:45 GMT",
+      "suggestedTitleEn": "Behind the story: 40th Anniversary Restoration of Athens, GA: Inside/Out Brings the ‘80s Back",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "‘Historical’ human remains found in city-owned building in Stockdale, authorities say",
-      "source": "KSAT",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWng1U1luWWpVaHlHMnVSckYzYWluNWhyRGlHMG8xRnVoM3pWWXRxbkZJRmlXM2tSaWY2OE82YXpSaXN2S3ptTFJaeEZiTEFVN3NwSDVTMl9JbTNrN1FaWXpBNzZUZU9tNzUxWVJodi1BYW1MRkNNZS1UdHVSbFJTdENQWmo5Y0huYk5PWHJTM21FbjB3WHJJbnh1OHlJNWhveW5MYUJsSTVnZzJFUmMycGdCdVpJTkNqVEtXN2tlM0NDSG9l?oc=5",
-      "published": "Wed, 02 Dec 2026 01:33:49 GMT",
-      "suggestedTitleEn": "Behind the story: ‘Historical’ human remains found in city-owned building in Stockdale, authorities say",
+      "title": "Crime writer Agatha Christie mysteriously disappears for 11 days",
+      "source": "History.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS3FHVVpNeC04UXJOMG02VmJ0cXVlNDhzRHhaaGlCRk5Pd1BMZlNvN0JVanBCNHBCMjhtQzFfUnJlZ2VUQWpIenRieHk3ZjB1d3NydkUtbDVaUXc4QkNWZEZnMG41OG0wMDNoN2g1U0M2T2NVbkZ2U2wtUERrMVRQS3Y4Nkd6UHRQZ1BKdg?oc=5",
+      "published": "Wed, 02 Dec 2026 02:36:47 GMT",
+      "suggestedTitleEn": "Behind the story: Crime writer Agatha Christie mysteriously disappears for 11 days",
       "suggestedTitleAr": ""
     },
     {
@@ -236,8 +248,7 @@
     }
   ],
   "errors": [
-    "ar/technology: HTTP Error 429: Too Many Requests",
-    "ar/technology: HTTP Error 429: Too Many Requests",
-    "ar/culture: HTTP Error 429: Too Many Requests"
+    "ar/economy: HTTP Error 429: Too Many Requests",
+    "ar/space: HTTP Error 429: Too Many Requests"
   ]
 }
