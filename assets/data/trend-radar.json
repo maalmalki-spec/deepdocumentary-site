@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-03T19:30:34.795830+00:00",
+  "updatedAt": "2026-12-04T13:26:30.852424+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "كيف تتسبب هجمات الحوثيين في فوضى عارمة في السعودية؟ - مقال في الإندبندنت",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FZG1SOVc4c1dJcGhobldVaWtHellFV0Y2RzM1WTBmZ2RkSFJGZ2Q0S2tXOWNTRFhkR1NoM2FuSURFdFJqdUpEZEdnNWNDdnlHZHZqeUlVVWRTeTQwYnfSAWNBVV95cUxOTVplS1RscHJKbWJzWEVZU2J3eFRKZ3F1bV9KdC1HNTNNMnBKOW5Cbmh5X0hPaXktNTBaNzBQN1AzX1NQNWdXdXNHenU0S1hocHRjdjdUc3BKb3NCYXFsVnJ0VE0?oc=5",
-      "published": "Fri, 27 Nov 2026 11:26:16 GMT",
+      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
+      "published": "Sat, 28 Nov 2026 20:14:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: كيف تتسبب هجمات الحوثيين في فوضى عارمة في السعودية؟ - مقال في الإندبندنت"
+      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
     },
     {
       "category": "history",
@@ -35,12 +35,12 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "اختبارات «معيارية» في العلوم والرياضيات للرابع الابتدائي والثاني المتوسط.. «الاستعداد» من أول ديسمبر",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRRXJHTzBQYW1vTVBkOUZTUDgxVU00TnlTeEktMXBDaHdTT3VpZW9zV2VLWFNuSXM0UE5sdXNld1pySWw0T3dWNzVtQmkxVGFrbXc?oc=5",
-      "published": "Mon, 30 Nov 2026 21:16:00 GMT",
+      "title": "علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\"",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xazJTRy1xdnl3bEJPdW8wZ2VhVG5FcHlVSEduS1pPNThjRHlUanJWVHZlTDdzU0gwck1BbXVJZXowQ2wwRlE?oc=5",
+      "published": "Wed, 02 Dec 2026 10:36:29 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اختبارات «معيارية» في العلوم والرياضيات للرابع الابتدائي والثاني المتوسط.. «الاستعداد» من أول ديسمبر"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\""
     },
     {
       "category": "technology",
@@ -59,24 +59,24 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOSFh6NGhnT0V0S1hzbk5ocGcxMFd4TURCWmJfWUZUTEtGVEhVYlNwM2VfNkFuY2NxLVpCNURTVnpzT0lZTlVsZE9EX2ZWNC05UjZOV1EyWkJXTjFycE1iUzJNbEhidHdiWGVBOWpvaDJzc2JrZTZXNWExckcwTklRTHNUQXFqS0plRldXX1R1UVlSeDM3NkRuaWc4NUsxaHU1QXZpdVRiR3QwUFRiMDluNjVBYml0NE9waUdQTnkzZ1g4OXhSMHd3aWJrVzFWcHJILUszTVpLY2RLeTNXeW8wbE1ubTI5MEFqSTc3ME9hSzRFZTNET2hmdHJlVTVQRy1wMk1paUltcDRQV0hiWG1LNi1XM2FCVXQwakxLblZ0YzV6NlhBaGJvSVZQTjhxeGRnR3oxVmhTYm1jWWNlalI4WkJKaWtTNU03bFdWR1h0dzQwNFJzU3FDN2xHWQ?oc=5",
-      "published": "Fri, 27 Nov 2026 19:34:30 GMT",
+      "title": "الهجمات الحوثية تلقي بظلالها على الاقتصاد السعودي - مقال في التلغراف",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92WTZhM3RHSG9nb3hIVVJoRnE5bG9ZMkhsY2UwdTFLdEZCOXlHWFR4QnVBbVJaY0Q3Y3F4dHlqZGp4V0xIazZBeTNaUHNiZWN4azNHYmJtQk5vOTlrM1HSAWNBVV95cUxQcnlLa25IcU5rLXluM185X3RndXI2ZVZWX3hIZ1BHMnhOc0w2amVPelF4eHZVbzNSNUdBc0tqZzVQT2h2NEZoRDIyeFZoQm1wV1FMQ190U05vYW1aVU55TEtvcWs?oc=5",
+      "published": "Sat, 28 Nov 2026 12:19:09 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: دخول اقتصاد فرنسا في ركود يشدد الضغوط على الحكومة"
+      "suggestedTitleAr": "خلف الخبر: الهجمات الحوثية تلقي بظلالها على الاقتصاد السعودي - مقال في التلغراف"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / صندوق البيئة يبدأ ورش البرنامج التدريبي \"الإعلام البيئي\"",
+      "title": "اقتصادي / صندوق البيئة يوقع مذكرة تفاهم لتحقيق مستهدفات الاستدامة البيئية",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85NFpfRFVPYklHeE1JLVhZRHo0ZTFKbG13aEU3OXhDd3JEUlVWX0ptemE1RlZGeEpnOHllMVoxQ3lTYTN5Y3c?oc=5",
-      "published": "Mon, 30 Nov 2026 15:58:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14REZpYjRiazh5bUpGNGNTVWUwSFZVQzFrb0sxVklWVGNXeWFxZm80WHVWMEVwLUx3YUhmOEo0d29LeDVQQ3c?oc=5",
+      "published": "Thu, 03 Dec 2026 07:55:48 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / صندوق البيئة يبدأ ورش البرنامج التدريبي \"الإعلام البيئي\""
+      "suggestedTitleAr": "خلف الخبر: اقتصادي / صندوق البيئة يوقع مذكرة تفاهم لتحقيق مستهدفات الاستدامة البيئية"
     },
     {
       "category": "society",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "ثقافي / وزارة الثقافة تطلق منهجية الابتكار الثقافي \"نَفَس\" لتعزيز الابتكار في القطاع الثقافي",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1aODJEa3ltNmdPN2p0MTdrQmVBSy1uT3BZcGRFX3FDSFhhNXdpS1VPcU4tMGF0bXFYTGV3NnpsdkFhNGZRTnc?oc=5",
-      "published": "Thu, 03 Dec 2026 11:26:33 GMT",
+      "title": "«ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTXVYVjM0QTRYNF91MHVhVGJvVXJOZnJEcGdmbUhYRXZIZ3VmZTJGcUlnczUyX295NTlXRmxlWkZFTDNuMGN5bWtKWlBDSHJ4bnhCT2ZKT05OMVR2VEhMUjZ2Z0xMOXBOcDYwakE2Q0tCN0hGSFpZLTVkSG1nNjdsSjN4LUNwM2F4RUFHUWQ0MXpBVHlZaTR5NjQ0WGpWVXRuSmwyOE5jNXB2QWxrQWh4VHVsc0Z5dVFHTEp5VzBiMV9aS1U4a09BX053emxOR0RMMTFfcXJieTFQRklma2pNeW9JNktlbTNGM1pEYWlLMXRmZjktRDJmTnNidVpfV0xBYUxLalZoeUpOLXNYSkY4RHpxX3ZhYjQ2Mk1UeWFzdnFUX0tEY2FVdlFLNzJ6a2w2ZDdsWjJKQktCWTRIRnVpczBfdi1FRk16ODJnMzBSbWJVclhvUzc1ZlJ1bm9pU0dhMjdtTjY4WFFKYXVyYVY0ck01ZmxYQUtGVW1SZDl1M3NXZmpyMUU4dlRKVzIwcEpmMnlhM1ZhRGhDMFFlclJLQ3dXcTZBLWJmZnFiWVl3U1FmM1N0bGk3Yi1jZEl5MktGaGtrNFNKSXZCZm8?oc=5",
+      "published": "Thu, 03 Dec 2026 19:25:20 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ثقافي / وزارة الثقافة تطلق منهجية الابتكار الثقافي \"نَفَس\" لتعزيز الابتكار في القطاع الثقافي"
+      "suggestedTitleAr": "خلف الخبر: «ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Record-breaking El Niño set to continue until at least March 2027",
-      "source": "World Meteorological Organization WMO",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcURxODBza2ZUZGtNUEM1ZHpvMmVjTENFYW5KYnFXb3pIZTRwbkFoWnFGWGprU043WlZZYmQ5UFFXUVk0VkUyQzlwNXYwTWMtd01aWWxyaGtRZWJDRmV1cVhnalNfUkJ5TmJnOHR5T2RLemJJaGVrSFBNZzY1dElhUEduTTFxb2g4Q1M4UFhUVXpCUjBval9oQg?oc=5",
-      "published": "Thu, 03 Dec 2026 07:04:15 GMT",
-      "suggestedTitleEn": "Behind the story: Record-breaking El Niño set to continue until at least March 2027",
+      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "source": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
+      "published": "Fri, 04 Dec 2026 09:07:29 GMT",
+      "suggestedTitleEn": "Behind the story: CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Miami’s Well of Ancient Mysteries faces an uncertain future",
-      "source": "The Art Newspaper",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYWNnQm9oeFlVUGdCWVUzWE1NdFNaUkhwbFg4aGpDMmw4WkFDV0o0S3pSOHFIdFo4SlBPLVctNmhRUGJjWkVOOFlWMGxTNHJjT3A2NEM3UTBVUllvZllvZnR4Ul9IY01SZm9oNDJ5ZWhpNlFoTUZyU3JvTUlsYWM5VFBENHc0SGgtUUlPa1NQaUh1LVJpVGlvWEVPbENibHJzOGFV?oc=5",
-      "published": "Thu, 03 Dec 2026 16:04:06 GMT",
-      "suggestedTitleEn": "Behind the story: Miami’s Well of Ancient Mysteries faces an uncertain future",
+      "title": "Abu Dhabi exhibition traces 7,000 years of camel heritage",
+      "source": "The Arab Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkZjWldTaTI3Z2RuZktHaTZkOFlKZnpyTXdVUFZYRmlSTmdvZko0UjlMSjA3cHExRjFQcUZTVlhOeE9WYlNCN2VHNVdsU2xTUXJSUVRKeTViMkZmMUxHbzNPTEpuUVRMV3Fwajd2MFUxSHozMi1FLU1WVzZ3bG9BNUVsNGtGbXE3a0E?oc=5",
+      "published": "Fri, 04 Dec 2026 02:50:22 GMT",
+      "suggestedTitleEn": "Behind the story: Abu Dhabi exhibition traces 7,000 years of camel heritage",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences",
-      "source": "Pharmaceutical Executive",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEptb1hsWTNHTnMwWFUtMG1QaXUzYXhhOHRjdVlHYzdpNkxHWUJXV3lIdEk2N0FDZE5aa1YtWFJmenJQc1ZpQ1kxcU11NUFaSUJNbWF0SldBUFRqMkxwOG9MaDFzT0tHYXQ3ZjVoTW54Uk1aNFRWVWVyMGM2Z3VKOVBkbmM5YVdvd2ZZdTlaam05bXJjcFVjQzVHbzQ?oc=5",
-      "published": "Thu, 03 Dec 2026 14:43:07 GMT",
-      "suggestedTitleEn": "Behind the story: Genesis Molecular AI Expands AI-Driven Drug Discovery Collaboration with Gilead Sciences",
+      "title": "HIE Initiative Offers Tools to Move Medical Research from Bench to Bedside",
+      "source": "University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdXI0STBSb3NkT1BjS1g3aTc0Z0pWNzFxZk1rRWJ0dFBFZVJOVks4NHltRDQ4cEZieXlCeVBDT2FVV0JGYklEeW5UTGRMeFhfbWlvaWFhZEZEYWlOSTA1Y0dCbWNUWTBRVFVKeUlkN1oyd1ZkeG5NZjJnOHZUNmJuQi1uWUJzcnY2eEoybmhra01iR1FySUxfNWZGb3BBOWJ1NnVrQ2t2cVJTT1hOZG9STGFYNGhpY0RQMVZqWGZtV2dCWmQ3UkZiMndFNGRZUm13Wngw0gHTAUFVX3lxTE51cjRJMFJvc2RPUGNLWDdpNzRnSlY3MXFmTWtFYnR0UEVlUk5WSzg0eW1ENDhwRmJ5eUJ5UENPYVVXQkZiSUR5blRMZEx4WF9taW9pYWFkRkRhaU5JMDVjR0JtY1RZMFFUVUp5SWQ3WjJ3VmR4bk1mMmc4dlQ2Ym5CLW5ZQnNydjZ4SjJuaGtrTWJHUXJJTF81ZkZvcEE5YnU2dWtDa3ZxUlNPWE5kb1JMYVg0aGljRFAxVmpYZm1XZ0JaZDdSRmIyd0U0ZFlSbXdaeDA?oc=5",
+      "published": "Fri, 04 Dec 2026 04:59:55 GMT",
+      "suggestedTitleEn": "Behind the story: HIE Initiative Offers Tools to Move Medical Research from Bench to Bedside",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Artificial Intelligence Technology Solutions Inc. (AITX) Stock Price, News, Quote & History",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oMWFybWZVOUlBMWxJMlZHbmM5dWYzNWQ1LUFBUUFEOGxIWmh2dmY2b2F4T29va2JqOFRucmJtZmJQczdxbW9VS2FxeTdPX044a3c?oc=5",
-      "published": "Thu, 03 Dec 2026 13:40:22 GMT",
-      "suggestedTitleEn": "Behind the story: Artificial Intelligence Technology Solutions Inc. (AITX) Stock Price, News, Quote & History",
+      "title": "Filling the Accountability Gap in AI Governance Series",
+      "source": "Just Security",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkRWRl9pUS1DRTVIY0hoYkhyb3VwbzZsdW1fbGFXTV8xZXRSamU0Z1RRU192VWdMaVVFUTBXSXE4aTFVRTM5dTdpRllfal9XWmxIUmMzSWxrRWNHMndUNlBJTTM3VEJqemhTSlJmNjl6clA4U0ljMjFZV2RndTRMSFV4VEZKQQ?oc=5",
+      "published": "Fri, 04 Dec 2026 08:14:15 GMT",
+      "suggestedTitleEn": "Behind the story: Filling the Accountability Gap in AI Governance Series",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "It’s time for leaders to push for a regenerative economy | Environmental Business",
-      "source": "Rochester Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTElPbHhKUk94elBLLThqLWswZlJwNUx1akppczRsUUhuSmZTTURydERodE52U2syNnlnRFhZUnF3bU9BRXYzV3gxa3F4MU56eFRiYnd6ZkEzeHZHaW4yYzJGZU1OVXlsbTNDLUgwU3V2M1FmNjBwUjBERDRRZ0c1ZDkybjVPV21Xd19rVURiSDFVd3I2VDhwMzBzN0lucTA2QUw1WjhrV3BVQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 15:04:27 GMT",
-      "suggestedTitleEn": "Behind the story: It’s time for leaders to push for a regenerative economy | Environmental Business",
+      "title": "Amundi is bullish on China's economy, but wary of its stocks",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
+      "published": "Fri, 04 Dec 2026 08:01:48 GMT",
+      "suggestedTitleEn": "Behind the story: Amundi is bullish on China's economy, but wary of its stocks",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "What ocean fishing communities can teach us about cultural differences",
-      "source": "ASU News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGdsNDIyWjRmZFdXLVdfa2VzTHZ4VkJnVWl2WkIyZW95VWQ5RW5OOG1rQmV1d05FalVUYm1scjRvUmY1bjhqNExQcnZ6aWZVb1RxRjM4NUo1d2RpREc4SUdjS2VKalFPcEtIYm5Vc25yMnJNS3VzSDFHN1UzNEhGWVFPa29Qdm9lMHZaUU1haHdhaVdIa2QyT0d5UU1uMXBvOHVkeTdWYl9RemQtcWdaSQ?oc=5",
-      "published": "Thu, 03 Dec 2026 17:46:29 GMT",
-      "suggestedTitleEn": "Behind the story: What ocean fishing communities can teach us about cultural differences",
+      "title": "Follow your interests with EdUHK's psychology programmes",
+      "source": "Study International",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakZqcE92NFJ1cGFUck82SWx2UU9fWHNPc2pZa2kzY0FhZ3lDd2R5d0k1R0NrT3R5c0dqYnJiR0Q0RXBsdGNaQTNzMkx2Ry1qRkdmbVA3d3oxUUlZQS00Wm10eHhuazUxV0htMzl3N0t0bWQ1SzlIQ1h4aDVVX2tTRGxzRk9MeHl3TWJWbXd6QlJBS1dQcUl0d3BrVQ?oc=5",
+      "published": "Fri, 04 Dec 2026 06:29:00 GMT",
+      "suggestedTitleEn": "Behind the story: Follow your interests with EdUHK's psychology programmes",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Short film 'Jabari's Beautiful People' showcases St. Petersburg mural artists",
-      "source": "WUSF",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjVYRmhVZzdHa0ppaFJvWFI4ZnJlT2gySnZ1WFJWcFhEbFZyNlhGSWRmb0hkeGYyRHF1eS1JbmJGMFVWMlQ4VHZuTDVxaG44STJtOG12ck4wSjF0XzQwZTdBb1ZyUjUwZWhvQ2pycHpqc25BekdFb240RGZNRjJ3SHVPYzE0QU1RR0U3THVaMW5UYmszaG1rWHBDamlxTFFnNkwzeEliMl9OWU1WOFB1OFhzRVFUZGh1eFE?oc=5",
-      "published": "Thu, 03 Dec 2026 13:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Short film 'Jabari's Beautiful People' showcases St. Petersburg mural artists",
+      "title": "Music on Film: 15 Documentaries on Iconic Musicians That Screened at the Sundance Film Festival",
+      "source": "sundance.org",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmlKaEVjbzBDTFlZQlJheXlQNU5HY2JDcTQzOE9vZk1QZWRCWTlrX2VXNmw1aUZ5cmJTZm1hdzZKbktLWEhoazRmMVJaX0x0XzZBU3NnN19nQVNYQkFkMmNVWV9aREJ4dWdpUExMR1VhckNKamU5LTlJbmVUNWpYdUhpZnJhTmM3aUh3R29JZ1A3TkNMT1hkam55TnNWN3F3WUtDLThFUlZmaE8xMWRfcmJCWV9ub1B4cGpHVjlIa3c3SFhk?oc=5",
+      "published": "Fri, 04 Dec 2026 07:48:16 GMT",
+      "suggestedTitleEn": "Behind the story: Music on Film: 15 Documentaries on Iconic Musicians That Screened at the Sundance Film Festival",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Li’l Friday: Old Wilmington Candlelight Tour, ‘The Nutcracker,’ Christmas Crime Club",
-      "source": "Port City Daily",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNHJRQzBsRjBDX1NraHR4dHNKa0VYcGtEUzdXOS1jTEg3SWtqTW5wYXY3LVhTblJUbE9mWnZXTVI5bnB2WVQ4M0o0dG5MVjk4dl9lVk4wMElUS0N3TFBOQzNYUm1yaXlKR0R3OW5fWGdHY3BPMkNxS1ItZmJYc2x2M3ROeWhOVlFaQ1VsdnVKSER1TFNnakIycWstV2VYZUQzWjdTSHdOSk1ELVpFMGw5aUlad0p3T2I3V2lHSHNNNTd4T1FNdXo4ZnBvcWJaMVlMTzdR?oc=5",
-      "published": "Thu, 03 Dec 2026 13:30:00 GMT",
-      "suggestedTitleEn": "Behind the story: Li’l Friday: Old Wilmington Candlelight Tour, ‘The Nutcracker,’ Christmas Crime Club",
+      "title": "Katz explores crime, class and visual culture in new book",
+      "source": "Nebraska Today",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUW5PcVpicEpGODF4bDlRVUhNcWtjWWpQcTN1NDlHMDFIT19XZzlCeUZGeDNMNmV2Yno3WUJZcDBDUzhTbTloUE9qTXNEVXgzYjdCeWl1dnF5VzB1ZVZyZnk1NW1GSUZOR01NcnlXby1aUlhwT1hzRm9xUWdQZGxYamxXTlRNX0N3MXNfcGdn?oc=5",
+      "published": "Fri, 04 Dec 2026 06:34:20 GMT",
+      "suggestedTitleEn": "Behind the story: Katz explores crime, class and visual culture in new book",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "source": "ESA",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSTVVXy1sazBRT0trMzhzT2Rhaldoc0R1Um5COTg5RmtvUS1RWlZGbUpzai1DeTV4NXFmN0RMcFVNS3J1UFlUZmI5T1JBY1E5N1lzdlFub1hMMlRFNjFrc1ZmTkt4MjdacDV4bW42WE9xY1U3NFNMeXJQV09CT0o1ZWEtajI5SjU3MG5zbmVmMURqNnZzeHI3NFdWbkdmajlKWFotYWFCbkN0UEVzd0RPeGx0ZFpSS1pJU0VYZFNEWQ?oc=5",
-      "published": "Wed, 02 Dec 2026 09:18:33 GMT",
-      "suggestedTitleEn": "Behind the story: Gaia unveils two-billion-star map of our galaxy and beyond",
+      "title": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0zZDFtVUM0eUYzZE8xU3JwdlhLVHJGYm1ESFh6T09wSFBYd0NUa2ZKTl9vb0dIS2dYakdNUmN5Q2hmN3d0ZmRMVEtlMDJzMV9KTHJ5bTdTeGkyM3hJdm5IOV80UFV2WFFXaE5zcGQ1NA?oc=5",
+      "published": "Thu, 03 Dec 2026 09:34:46 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover a triple-star system that should not exist just 28 light-years away",
       "suggestedTitleAr": ""
     }
   ],
