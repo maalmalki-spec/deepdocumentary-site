@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-04T13:26:30.852424+00:00",
+  "updatedAt": "2026-12-05T00:58:40.643890+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة",
+      "title": "السعودية.. إصابات لمواطنَين ومقيمَين مصريين بشظايا صاروخ طوّاف أطلقه الحوثيون",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWUVhMGd5TWRTT2ZMY1VVUTVPbFZjRll1YTRXa0xPMDJrMnlPcWJKcWFZWTB4bmZSTHFaTHBCakhzd2pQd2pVb3Jhd0RzWkQ5NFlJcFdSRF9LbUthZFFrZmQ5a2RCSEFVeVo0R2w1RUk5SzJYSzNDc2d2UWJiakhweWNpM3pWZlF2VHV0cWhZZm54SDVXMUt1aDB3WTlaREdlS1pZc2M4RDJXUUhGUjl0MEtpOE9XbDVFcjFQR2Y4NjJDSzVVdU9oNjRKdw?oc=5",
-      "published": "Sat, 28 Nov 2026 20:14:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUFNEU0tVWHVfTnptUjN5dExkRElkQkJtUTFKTzZPRkZuRmVsM1UzbUVtMXJYOUZ3dlpVV3JqV1VESmZMLVQ0Qi1XU3NtWXhabERud19tQnlMQXJnZ3BsRGpZZ05pMmp0eFBtQVVqdDZvcTRiQlBWV2d4NkpkRjFQM1VMREFSekVoVFNxVi1rUExadGhma2FOTUpzRTdwbTI2TmdEMkJ6aw?oc=5",
+      "published": "Thu, 03 Dec 2026 05:08:09 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون: نفذنا 5 عمليات نوعية ضد السعودية خلال 48 ساعة"
+      "suggestedTitleAr": "خلف الخبر: السعودية.. إصابات لمواطنَين ومقيمَين مصريين بشظايا صاروخ طوّاف أطلقه الحوثيون"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "تجارة الوهم.. كيف يخدع محتالو الآثار ضحاياهم في مصر؟",
-      "source": "سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOb3lZNXpzUUlIa1VuNjhVM1NWR1NhVE50SEhlZkhsMjE0UTRRVmp3ZmZlSl9pQi1wYWlPd2hZRWZvbHZxU0gyUkp5dC14b3ZuMkxpWVBGSVFLSXYzM1VFLWd1ZzNlODZ6UHg4TmprMDVzckVIS1pfZjVxV1FnTU0zYzBFejNaRHBEWDB6Uk9XQ0xxa2ZkeWxvVDF3VThMV0pwTWJ2R3RWUWFPMG5aNmI0ZXEtZzZfR1dmcVRDczJZajRPc0hwenRXYVZFbDBFQjcxM0VHN0FfdUFFcF9JTUJvLXhaV3RRX3JNMGVjanRsNTl2NUwxdk5reHJrM2x4R3JoWGRDS0tRMDA2REhRZkpDMmdvNWxnN0xucUpUYzd0cWRqendYQkNXYWNmTVYzU3NWdFgzeHRzYnIxTzdnT1VvZVh3WUlyRVctQ2JKSnl1ZVoycndsQUhGTlBWZ2Z3dWgwUDFjcGJEZTdiUXpGb1pldGNxM2J3ZUlGZ3FwNzVOMUQteFRr0gGKA0FVX3lxTE1aWHEtTGNPN1ZueDNKMUloM2FuSU4tX29xRzFLa1M4Q2RLcWo0QTc4bk1ZYUhXQ2xJeVNhc3B4a0hNNmhtazVLUmg1aVJ1VHVvX1dXVDJIUEhSTGIxa1lOaF9VN3o4amNKc1pzalZtY1lKZU5GVFl0cGlaU2w4Wkp4aGZSSzI0X0FvQ3UwQUVGVUtPTVlReFlmMU1nY2w0c1lid1RuRUdoOUdQcTF2c1VhM0owWjNtTXBtZGFpdlYwdmpUR0o3TzFxdzg0eXVFQzJiMGktcnV2ZjVheXdkVW5GX0pNcmk5QlV4dFAxSlV2dGJ4cVlrRlVua3c4TC02c2hhMUFkanBiTHBZcU50azhoZGFNSjdfSXVGWDlMOTZHLU9uQzJkQmp5bGZnRnVHR2tPVC1rX3hDUUtzVW8xcXMwS3dxZEdKVlZBMFM0N0p1Y1VmRU5PaDZGSElGWkdTeFc1eE1OemJ1MERrSEtWUjlCWUk0MWN0SmZONk5IcFBPQ19wWk81cV9KaHc?oc=5",
-      "published": "Fri, 27 Nov 2026 15:15:00 GMT",
+      "title": "سفن مغمورة وأرصفة متضررة.. صور فضائية تكشف آثار قصف ميناء رأس عيسى بالحديدة",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOVTBycjlPR3NtQV9DTEhyb1VCdzlkeFowS3J3TFNDVXpvRHRCR1QzOVNNc2lXdUZZenlobzVNSmo2V0hYNUlld0ZNSGxvOGs5LWE1WkRjY0dSLUJySVY0U2IxZGpGOEFTamxEWU1HbnpsbGNvNDNrRlZIbjFIcW9iVGR2aEJjdTExemtaaEZpUEFLcnNKYS1ESlo1Uk9hTUxVTzF4NGlndVFYWFVJUVQtVzRBUG84VzV3bjRvRVFsZjFoR29kRUVnSm8zVHpyYkd5VGJyT1pnUnZUYUhwaEI3cXh1d1Bzc2hSR3VJeU1KUC1DbkN2dDViMG44Q1Q1NzBHOHNneldSbU1yQ1daUlpWMDRyM0V4a2pUdGp5UUtQZHoxWTNBaGVDYzB1RjlTanVaTFo4TzdRcjJzZWxRcGZTT3hnZEM4ZC1lM2c?oc=5",
+      "published": "Wed, 02 Dec 2026 14:37:55 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: تجارة الوهم.. كيف يخدع محتالو الآثار ضحاياهم في مصر؟"
+      "suggestedTitleAr": "خلف الخبر: سفن مغمورة وأرصفة متضررة.. صور فضائية تكشف آثار قصف ميناء رأس عيسى بالحديدة"
     },
     {
       "category": "science",
@@ -37,8 +37,8 @@
       "region": "arab",
       "title": "علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\"",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xazJTRy1xdnl3bEJPdW8wZ2VhVG5FcHlVSEduS1pPNThjRHlUanJWVHZlTDdzU0gwck1BbXVJZXowQ2wwRlE?oc=5",
-      "published": "Wed, 02 Dec 2026 10:36:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE05dmpjckhpejJQUTd4SUp5d3VvOWUxMUFFNHFZZm9nLW9odlZaMUpwTnAxU0pTaWFXRFV2QU00OVQ?oc=5",
+      "published": "Tue, 01 Dec 2026 11:13:46 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\""
     },
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "ما مصير التعليم في عصر الذكاء الاصطناعي؟",
+      "title": "الذكاء الاصطناعي طوّر قدراته بنفسه.. هل دخلنا مرحلة الخطر فعلا؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQdGdqenUzQmh3UXFsc0F5ZEUyX1BtSlJHeUtFYXV6WE8xZ3hPYm0ybktNTVZBaVVWc3hUdW1RMFd3bWFWUFgyeTF4UGRpS0h6cWltRnFBOVliWUQ1bEJndGFnRjA0OHhVSTRZRVIybTJhbEFNNHBaTHFDaEVMbDB1Wkt5YlNSbzhycFN0alFOODJ2Wjk1b0pOMnkwYnRFaXlZeVpUNjVjaXMxVk9RUXJWVmEwZXAtM2Zhckd1RUdkcUlmbWV1X2VLQXJlNzRmZWxRVTVYdVY0UkFjTVdCSUJzZU9zWnBEZmJvVF9UTTl5dWNYVWVjUnY3LXlRWUpVNk9uS0pxUmxMRTQ0M3A5RnN6MDhfejJxQzkzWGxPTGFsSnZreFpNQjBFZzFtZWVqNVVPTEt2NlNZWlY4WWpsM2FpRlhZck9icnYxUzJpcXBoQzk?oc=5",
-      "published": "Sat, 28 Nov 2026 08:35:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOUWJpdjdhYWxMdEp1NXRiU2EyZzVFMEQzOXBqZm8teWEzeHJsbHFxZ0syOHdmYWRWcTN2UlhzNWRON1h2UUJGX3hfam5JNk5vNEFoakZYMVJISy11RXg5cHgyN1BjT2t3WS1RbV9JRHBVWXduaG1oRkkxN1czR3ZBV1lRMTdYR0ZpWjVId2pxX0RXR3QwWXM2X3pVTERobkhlQUpMYzdkb1dab2UzODdUMGc4cUVKYlU4aVoxYUVRWGw1cTBjdG5wakRIc3JlRmVQTFR2emtYYWdSREttSndJWVoxemotb1RUTFJ4S0U3SFo3SjRWakVuSHVrZkJpV0d2bC1zSFo3bHZlRnpMREo0NGFlODJHMnhNYzlQQ3JqbVpoSEpFUXdNQXVmWi1pYWo4dUo5LXFCZTNZVFUzT0RwWFNEeHVncTV6VTIxWEFfUGZkcGc?oc=5",
+      "published": "Mon, 30 Nov 2026 16:28:37 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ما مصير التعليم في عصر الذكاء الاصطناعي؟"
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي طوّر قدراته بنفسه.. هل دخلنا مرحلة الخطر فعلا؟"
     },
     {
       "category": "economy",
@@ -74,7 +74,7 @@
       "title": "اقتصادي / صندوق البيئة يوقع مذكرة تفاهم لتحقيق مستهدفات الاستدامة البيئية",
       "source": "وكالة الأنباء السعودية",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE14REZpYjRiazh5bUpGNGNTVWUwSFZVQzFrb0sxVklWVGNXeWFxZm80WHVWMEVwLUx3YUhmOEo0d29LeDVQQ3c?oc=5",
-      "published": "Thu, 03 Dec 2026 07:55:48 GMT",
+      "published": "Thu, 03 Dec 2026 07:56:17 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: اقتصادي / صندوق البيئة يوقع مذكرة تفاهم لتحقيق مستهدفات الاستدامة البيئية"
     },
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "«ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً",
+      "title": "الثقافة العامة التي نحتاج إليها اليوم",
       "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTXVYVjM0QTRYNF91MHVhVGJvVXJOZnJEcGdmbUhYRXZIZ3VmZTJGcUlnczUyX295NTlXRmxlWkZFTDNuMGN5bWtKWlBDSHJ4bnhCT2ZKT05OMVR2VEhMUjZ2Z0xMOXBOcDYwakE2Q0tCN0hGSFpZLTVkSG1nNjdsSjN4LUNwM2F4RUFHUWQ0MXpBVHlZaTR5NjQ0WGpWVXRuSmwyOE5jNXB2QWxrQWh4VHVsc0Z5dVFHTEp5VzBiMV9aS1U4a09BX053emxOR0RMMTFfcXJieTFQRklma2pNeW9JNktlbTNGM1pEYWlLMXRmZjktRDJmTnNidVpfV0xBYUxLalZoeUpOLXNYSkY4RHpxX3ZhYjQ2Mk1UeWFzdnFUX0tEY2FVdlFLNzJ6a2w2ZDdsWjJKQktCWTRIRnVpczBfdi1FRk16ODJnMzBSbWJVclhvUzc1ZlJ1bm9pU0dhMjdtTjY4WFFKYXVyYVY0ck01ZmxYQUtGVW1SZDl1M3NXZmpyMUU4dlRKVzIwcEpmMnlhM1ZhRGhDMFFlclJLQ3dXcTZBLWJmZnFiWVl3U1FmM1N0bGk3Yi1jZEl5MktGaGtrNFNKSXZCZm8?oc=5",
-      "published": "Thu, 03 Dec 2026 19:25:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaG5RWGpFbERSRjhKSTFlNExIelZNRlBHeVQzaHFXTTA5bW5iOGgzc0ZZQTFLNTdMY183VnJldWtJNXg4Si1vVld0YklOVExESldveEdUMXNMX0tVeW1SYWg2YnJPa3Z3aDdxcEhhN19mNU5md1NhLU5XVGpad2hGSUNOa1h2bkVVbnpPdXh5dDRDUzFMNGZob3c5SFJiTExZMGEwQmthbWtPZWU3R2NvRHhMWlpxMTRRXzlVZzAwa0EtVFI4WkR0bmFFOWh1eXRyaDUzbEtvUXAzU0N1UEJoTXVMTVI2ZXJZUlM3MEw3WkJDTTNBdzdYbklwTHlnT1BWYTlKbE5iQm5KTnZSbWRwM0Rqek9ieHVlRUI4VXBCTzBjel82VFg1bl9UeWhpVVBoUkFzNEM2aFpHZW01NXJ4MTNTbXBsNk1weHIwSVUxQy1SS28zZEJVYmRUSlliUFE1Um1mcFp3MnljUDRKSE9qMg?oc=5",
+      "published": "Fri, 04 Dec 2026 15:29:51 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: «ذاكرة الثقافة» مركز سعودي لحفظ التراث رقمياً"
+      "suggestedTitleAr": "خلف الخبر: الثقافة العامة التي نحتاج إليها اليوم"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5HX2lzR3d1S0x4Zm90S3J3alZlWnVhdG5ZTWRFUlBuNmJzakZZaVBGdWd5MVo5UHRpLU5iZzVB?oc=5",
-      "published": "Fri, 04 Dec 2026 09:07:29 GMT",
-      "suggestedTitleEn": "Behind the story: CoinDesk: Bitcoin, Ethereum, XRP, Crypto News and Price Data",
+      "title": "London, Paris Dismiss Russian Accusation of ‘Planning Nuclear War’",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVJJZ01BNm1Md2hDYjJxQjZSS1I4SDMzaVNCTFNtbWtyNWZZSGlyQVBzT1hQb2ZwdC1qa19keEt5ZF9tN2s3b0FfdmhJOWNoUW5wb3BHcW11TnpqRkU5R3J2V3hmd0c2LU9NSGZ6cWExd1hkY05LWl9jRGtHTW5tMXV3WEVHcndlYldqWXduZy1SS0d5U0k3ZjdIdWVLeDdpWjZ2bzEwb2toYjA?oc=5",
+      "published": "Fri, 04 Dec 2026 17:42:00 GMT",
+      "suggestedTitleEn": "Behind the story: London, Paris Dismiss Russian Accusation of ‘Planning Nuclear War’",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Abu Dhabi exhibition traces 7,000 years of camel heritage",
-      "source": "The Arab Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRkZjWldTaTI3Z2RuZktHaTZkOFlKZnpyTXdVUFZYRmlSTmdvZko0UjlMSjA3cHExRjFQcUZTVlhOeE9WYlNCN2VHNVdsU2xTUXJSUVRKeTViMkZmMUxHbzNPTEpuUVRMV3Fwajd2MFUxSHozMi1FLU1WVzZ3bG9BNUVsNGtGbXE3a0E?oc=5",
-      "published": "Fri, 04 Dec 2026 02:50:22 GMT",
-      "suggestedTitleEn": "Behind the story: Abu Dhabi exhibition traces 7,000 years of camel heritage",
+      "title": "Tulane archaeologist’s discoveries in Guatemala could reshape Maya history",
+      "source": "Popular Archeology",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdXN4Wl9QbURkajNkMlFiem8zbTRSWDZqaWRiYklnbngxRTdQYnAxZDYtLTZJU21xRXNOUHNNYU1ORlV3X3VNbWhLNkNycnRzbFVwa0h2QmFpUjhITTdWcWNzVHY0QVVBSFo5VVVRRkFIN2VyOVpFcm9OdDJ6SjcySFlVaUQwcTh4cktHZ3cwaDU2VjNOVTlzOHlUUU5JX0JXSGtIUDhrcmUyM2tpRnhKaklwX1Q?oc=5",
+      "published": "Fri, 04 Dec 2026 21:10:54 GMT",
+      "suggestedTitleEn": "Behind the story: Tulane archaeologist’s discoveries in Guatemala could reshape Maya history",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Filling the Accountability Gap in AI Governance Series",
-      "source": "Just Security",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdkRWRl9pUS1DRTVIY0hoYkhyb3VwbzZsdW1fbGFXTV8xZXRSamU0Z1RRU192VWdMaVVFUTBXSXE4aTFVRTM5dTdpRllfal9XWmxIUmMzSWxrRWNHMndUNlBJTTM3VEJqemhTSlJmNjl6clA4U0ljMjFZV2RndTRMSFV4VEZKQQ?oc=5",
-      "published": "Fri, 04 Dec 2026 08:14:15 GMT",
-      "suggestedTitleEn": "Behind the story: Filling the Accountability Gap in AI Governance Series",
+      "title": "Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
+      "source": "Georgetown University",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb3dmSVJtVjluSzVpc1BLTHFFV190WFNXMTR1dktpTGVfMF9BbnZHZTFrNzI0Tno1THgya1ZaeWVnWmFYejVZNDc4MkZMQS1ZOEdiZDBGQi1MVlVqdVl2WFFUOUg2aW5MeEtuSGc4ckdFaGFQUU1pYmd3Zi1GMy1OS3BFaXhOaTYtWDIzZTQzWm5nYWVENXVrN1dfdkZXZEcxWHFpVHE3VjVOdmFsMUdYbGUxVUJYaFgwQ0trak9oZ2Z2TUJFaE9wbFNyUDVsM1I2RmdkSHFhOEFya0VOT0p4UHhUSWhiY2FKVXZSWTJB?oc=5",
+      "published": "Fri, 04 Dec 2026 20:23:21 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial Intelligence, Emerging Technologies, and the Women, Peace and Security Agenda: Mapping Risks, Harms, and Benefits",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Amundi is bullish on China's economy, but wary of its stocks",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
-      "published": "Fri, 04 Dec 2026 08:01:48 GMT",
-      "suggestedTitleEn": "Behind the story: Amundi is bullish on China's economy, but wary of its stocks",
+      "title": "US job market shrinks as economy loses 6,000 jobs",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ1hhLUl0ekpFZzRfR1o3U3RxN0dlQ2tzWm1CdFI5R0xfbVhlcy14SmJrbGNiU1ZiQ2prUEdaTVhLanBUWHZsNjlZbWNHLXJoM0dYVEc2MzZkWExCZHNvUWFLb1BkaGI1Q3lZSGlyTXdEUWFycEJjbGZuWTdLTDdUR2RSVkNLQ0xYX3FxcnZwdkprRHUtanRlSlU2Yk7SAZwBQVVfeXFMTkNYYS1JdHpKRWc0X0daN1N0cTdHZUNrc1ptQnRSOUdMX21YZXMteEpia2xjYlNWYkNqa1BHWk1YS2pwVFh2bDY5WW1jRy1yaDNHWFRHNjM2ZFhMQmRzb1FhS29QZGhiNUN5WUhpck13RFFhcnBCY2xmblk3S0w3VEdkUlZDS0NMWF9xcXJ2cHZKa0R1LWp0ZUpVNmJO?oc=5",
+      "published": "Fri, 04 Dec 2026 15:32:58 GMT",
+      "suggestedTitleEn": "Behind the story: US job market shrinks as economy loses 6,000 jobs",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "European summer weather extremes lowered economic output and raised food prices",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MekhTLUtrYWl4QzVuRUNicGpoTjhyUGk1U005M0RfeG1hSVYtc3ZFQmtWY1doa3NfdzBrcDZ5VWctNXA2ZHE3TjJwS1BZMlNrUG1DaEc5M0pwNWJ0VTdn?oc=5",
-      "published": "Thu, 03 Dec 2026 16:00:24 GMT",
-      "suggestedTitleEn": "Behind the story: European summer weather extremes lowered economic output and raised food prices",
+      "title": "After COP31, what if the most powerful climate action tool is people? (commentary) - news - Mongabay",
+      "source": "news - Mongabay",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDZpS29FYUd1YVR4bVRFSXlFRXM4eWhhZzE0TlhqV2tFS1RrX2IxUUZxY014SGZOTHdiQkZBdEpBUkp0cVUzRk40eXZJaHJlSXVocVZUUnNONEp1bGtXQ0YtVHc1dFpiT08yQjFjeTNTcnFKSUhFVnBOUm9mUUlWZ0Y2U2JsdjBQLW5YbjM4LXZDMVRrWG04bXlSVHpRelZEME1kZkNLUkQ5bnZFbS1IVzU2VdIBuAFBVV95cUxNOVdfOVhUWWRQZmJEanA5TGVpTmJfamRTWkVBVDdPN3VVQ2NQSXA0WFdDWXg2dzRURW5adF9uM0Z1YVowSFVYZ3BNN01OWFFXV2RLSnNiVF9QTmdmRnpFRTFwUTQ0Y2tIQ3JBMGE2UUpZWWxFV1Z4QmlIbmRFSE1hLThJVWpVbXlXMDUyeVltS0dyaVJ2TXNlQ2dSaUN6RUpmaGNhWVUxMElxS2VPT1VlaU02VG1DS0p0?oc=5",
+      "published": "Fri, 04 Dec 2026 19:52:32 GMT",
+      "suggestedTitleEn": "Behind the story: After COP31, what if the most powerful climate action tool is people? (commentary) - news - Mongabay",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Follow your interests with EdUHK's psychology programmes",
-      "source": "Study International",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakZqcE92NFJ1cGFUck82SWx2UU9fWHNPc2pZa2kzY0FhZ3lDd2R5d0k1R0NrT3R5c0dqYnJiR0Q0RXBsdGNaQTNzMkx2Ry1qRkdmbVA3d3oxUUlZQS00Wm10eHhuazUxV0htMzl3N0t0bWQ1SzlIQ1h4aDVVX2tTRGxzRk9MeHl3TWJWbXd6QlJBS1dQcUl0d3BrVQ?oc=5",
-      "published": "Fri, 04 Dec 2026 06:29:00 GMT",
-      "suggestedTitleEn": "Behind the story: Follow your interests with EdUHK's psychology programmes",
+      "title": "How Many Languages Are Spoken in New Jersey? A Rutgers-Newark Program Is Finding Answers",
+      "source": "Rutgers Newark",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdXpiYnlyX1VldmQxbUU4NWZSN1JkX3k0bnUya3YyRGJPNXV4bFpLZjhJdFg2Tm5PWEl4V2dHSEFQTXVDVzUyM2NBUWR0dVIwanlaX01rNFU2N1kxVGhYZEp2UmtZYlA3RTRFUkZ1cUJfTWlnYnhJd0x0eDNqQ1pva0VzcWcxMDV5U180M1RwOGJLUV8weUctVjNRMjlfeVpQQjVRZHo0Z2hZRjgtN3hQR0NnQnIwdw?oc=5",
+      "published": "Fri, 04 Dec 2026 21:59:39 GMT",
+      "suggestedTitleEn": "Behind the story: How Many Languages Are Spoken in New Jersey? A Rutgers-Newark Program Is Finding Answers",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Music on Film: 15 Documentaries on Iconic Musicians That Screened at the Sundance Film Festival",
-      "source": "sundance.org",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmlKaEVjbzBDTFlZQlJheXlQNU5HY2JDcTQzOE9vZk1QZWRCWTlrX2VXNmw1aUZ5cmJTZm1hdzZKbktLWEhoazRmMVJaX0x0XzZBU3NnN19nQVNYQkFkMmNVWV9aREJ4dWdpUExMR1VhckNKamU5LTlJbmVUNWpYdUhpZnJhTmM3aUh3R29JZ1A3TkNMT1hkam55TnNWN3F3WUtDLThFUlZmaE8xMWRfcmJCWV9ub1B4cGpHVjlIa3c3SFhk?oc=5",
-      "published": "Fri, 04 Dec 2026 07:48:16 GMT",
-      "suggestedTitleEn": "Behind the story: Music on Film: 15 Documentaries on Iconic Musicians That Screened at the Sundance Film Festival",
+      "title": "Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
+      "source": "artscanvas.org",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzJ4eThTQkFvNi1HWjJoQ3psbExRcDYwZWYzLXJxNlAzOW5HNFNwOGp0Tmtib0YzLUtyNE16TWFsWXBEcEFheTFUU1hJZ1QwMTI3ekdHZU5SbHlneGdWNTBrZTN4Skg0ZE9seHpGZDZDdEw0c25RY0R1U0lsRGhXcW9Ib0xNUExVeWdrc1dZeDl2Y3g3YjVlUHN5NHZhWUhIWVdCVUJhS2drV1NmZ2gzcVF4SVZFUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 23:30:34 GMT",
+      "suggestedTitleEn": "Behind the story: Ava DuVernay explores the history and meaning of the 14th Amendment in new film",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Katz explores crime, class and visual culture in new book",
-      "source": "Nebraska Today",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUW5PcVpicEpGODF4bDlRVUhNcWtjWWpQcTN1NDlHMDFIT19XZzlCeUZGeDNMNmV2Yno3WUJZcDBDUzhTbTloUE9qTXNEVXgzYjdCeWl1dnF5VzB1ZVZyZnk1NW1GSUZOR01NcnlXby1aUlhwT1hzRm9xUWdQZGxYamxXTlRNX0N3MXNfcGdn?oc=5",
-      "published": "Fri, 04 Dec 2026 06:34:20 GMT",
-      "suggestedTitleEn": "Behind the story: Katz explores crime, class and visual culture in new book",
+      "title": "Top 10 Campus Community Stories of 2026",
+      "source": "University of Colorado Anschutz",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVY3aWRNNUlucUYwdnloWEpocHBiblFscjFWMXpFUU9HbHg2cy0zdWhCaW5XaWk3eE52am1PbGFHdUp3dm9OMXhDV1RPc0h3bXN2V1o4SGs5VHU1RWZEbHdyZ2VyZHVDOTF6eVhPdWxjaEx0RXhFd1lRcVVWenh4dTItR2U1MGNCQzYwaNIBnAFBVV95cUxPSUVPbG91X2NVVHJEYnUxeWRleDk4dW9oeHZob3gzTjJwdzRpdnBVMDByeGZuWlNlOGNyc19FaGFTNFYxU2paU2Ytc1c4dmNUbGZZVjN3S3haTllhbjBRN2l3amtwenlPR3dJbVRES05SWDNGOHdlb3pEcjZDT0tWTUJneHBMenliYk5vNFVoX3N4cjBJVmhOY19YWEI?oc=5",
+      "published": "Fri, 04 Dec 2026 23:47:40 GMT",
+      "suggestedTitleEn": "Behind the story: Top 10 Campus Community Stories of 2026",
       "suggestedTitleAr": ""
     },
     {
