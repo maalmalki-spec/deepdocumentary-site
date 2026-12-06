@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-06T00:04:30.455492+00:00",
+  "updatedAt": "2026-12-06T07:32:41.862142+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -83,12 +83,12 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "أستاذ السياسة بجامعة الملك عبد العزيز: تقاعس المجتمع الدولي عن تنفيذ قرارات مجلس الأمن يشجع الحوثيين على مواصلة اعتداءاتهم",
-      "source": "صحيفة عاجل",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kckdvak9OUG5Zb0JEczFkSnBQcUNBR3lHWjU3d2tWRHh6RWp3OExmMEF3VTFUdEJwdVdGWXlkeVNDc3FERnhLMjFDcFJLUVpG?oc=5",
-      "published": "Thu, 03 Dec 2026 17:03:50 GMT",
+      "title": "ثقافي / \"ثقافة وفنون جدة\".. حراك إبداعي يجمع الأدب والفكر وقضايا المجتمع",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSXA4ck1HWTIwajNBUGpYRVNmWUNiVzZydE1kcUxveHlEWDFCeG9LS1Jub1Q5VFFHU2V6WFlwTldabFdRWVBCaFpR?oc=5",
+      "published": "Wed, 02 Dec 2026 03:49:01 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: أستاذ السياسة بجامعة الملك عبد العزيز: تقاعس المجتمع الدولي عن تنفيذ قرارات مجلس الأمن يشجع الحوثيين على مواصلة اعتداءاتهم"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / \"ثقافة وفنون جدة\".. حراك إبداعي يجمع الأدب والفكر وقضايا المجتمع"
     },
     {
       "category": "culture",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "'Better late than never': Haaser wins Beaver Creek Super G for first World Cup victory",
-      "source": "International Ski and Snowboard Federation (FIS)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRGxNNUcxV3FyMldVZFd2MDBxa21Ja3plNHdRUWhGbjdkWnFIRFFwVmhXYmlEZkkyQWxSSGwxVFROTlZhZ05jc1V2UkVlRy1RXzJ5TzZFOXZRZDM4VkIyQlRIaXBoY2kybEZsYXFrRGFyN1VHM2Q0YlZIWUItWG9URmtuQzZDX09RdDBfTHZtNlNmMzYtU0dma1lyODRuU2RqZExXVC1xRTNtUThFNWZ0VjN0VVBJWmlCUHBpZDJQOUlhNHJMLV92RVh6ZGJFTWlG?oc=5",
-      "published": "Sat, 05 Dec 2026 19:27:38 GMT",
-      "suggestedTitleEn": "Behind the story: 'Better late than never': Haaser wins Beaver Creek Super G for first World Cup victory",
+      "title": "Scheffler and Burns share the World Challenge lead with stars lined up behind them and Woods in last",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUpFajZaR0htTWQ1bmloUVJLLUFPUnhNRHdUVGRtUk1SbEMyNkpsLTc5aUhqakJCV2JFaExfNnQxVklBU0JXUW9FODlodzY0aTBWaFMtaVRFbGJxbmlFUk1yOEdFNlRnZnlQSF9WbENaUEVoR0RNMk12SG9KanctSzZHeW5aa0FscUo3cE9BdzQyNk1Sa1hFMkZzczFzMkZzaTlWVG9CMzFuYmwxWW9N?oc=5",
+      "published": "Sat, 05 Dec 2026 23:13:00 GMT",
+      "suggestedTitleEn": "Behind the story: Scheffler and Burns share the World Challenge lead with stars lined up behind them and Woods in last",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Robust and generalizable AI for drug discovery",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJcXBaTnVuQ3RwdTE1SlczT3hZQkFfbWNtQ3pmcllMSEJSbjRQVG5wVlFYM3NPdWR6WlBiNlVrdlZvM2dSa3ZzQnJXemZ2VW41dzNnWE9MVFc?oc=5",
-      "published": "Sat, 05 Dec 2026 09:46:40 GMT",
-      "suggestedTitleEn": "Behind the story: Robust and generalizable AI for drug discovery",
+      "title": "Scientists discover a hidden world of microbial activity on your skin",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJRzN5ZkU3ZVdqckJ1ZHlXWElEVS1kc05rZzMtZ3lBay1KdGRabm9zX2xqZXYtM250YmxIWXpiNnhNbVpKU29qakJGNkVremxnUnVONVpXVHV0NHZkOXNRRHBuUlZrZXJRRGFaakNhNA?oc=5",
+      "published": "Sat, 05 Dec 2026 23:51:11 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists discover a hidden world of microbial activity on your skin",
       "suggestedTitleAr": ""
     },
     {
@@ -170,7 +170,7 @@
       "title": "My open letter to Congress about AI | Bill Gates",
       "source": "Gates Notes",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-      "published": "Sat, 05 Dec 2026 20:20:46 GMT",
+      "published": "Sun, 06 Dec 2026 02:24:33 GMT",
       "suggestedTitleEn": "Behind the story: My open letter to Congress about AI | Bill Gates",
       "suggestedTitleAr": ""
     },
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA4M1VXUU5QSjBURmczcEQwaUZxMEtkZnc4eS11dzRacngwbDhjUjh2aWdjU1R0X09qVGpLNlBRZlZrR3dhUThkbDl1VGY4SGExamJJOXhxYThkYllPbWVtWThUdnpoNExhWllPMFptdFpUYndSbVZOdndNZGdqQQ?oc=5",
-      "published": "Sat, 05 Dec 2026 20:35:00 GMT",
-      "suggestedTitleEn": "Behind the story: Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+      "title": "State capitalism, American-style: How Trump normalized government involvement in big corporations",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU3NYSjd0b04wYl93Wk55LUdabkJXZlU0Y3AxNnhMeDZjcHBYaTU4cm9DbF9EVXZjY3dCa2FXbEMtZ1lmR1BWbzdQYUZBMzBNazIwLVR0a2VncnQxei1ObjZDcTE3RkNsZ1Z2S19hN1ZESDE5TGphU2x1M2dpQkQwamVUOVVqYnZuVmJnMHJLckFMN21LYVQ3OXpoZU9fVWlHOUxoM2dwS2I1Zlc3TGItVEs2YThVRjRQYlVudmFPbHZ4akVnczEtN1BqTHo1UDBpci1hM3Q2T3cybGtjWTdsRFdtUl9vNUJINXZZS2FTbC3SAYQCQVVfeXFMT0RSV0UwRlRjbkNiMUpEMWR2ZURVNTBiZ09pQVNfU19CYTA3VXJCWTRRMWtyQnZveHNTNFE2YmdSWmRVNXZ0VHFRdG84eWRvaHdIQVE1blZMS3pOMlN6UWFQT0RfTnppXzFfWUdWaWRSUDJnZkJ4TnVIRG5XT0d1TTVORlE5RzR3NjRlUk83bU9mM0RvTVBZV0MxU2NCR0xHWVFHQjNULXYtc2RZeXBsRW10ZFZHRWZ0Q3JMQWpQUVBHTlllc2FGUktVM3NzV1RkR2tsZjlETVBDbzBDa3UyLWtzcGpMelVRSlBOdTZqVnMxbjYyUTRnT3FKdFRPQThZRGhqRmI?oc=5",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: State capitalism, American-style: How Trump normalized government involvement in big corporations",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "The UK land use paradox: demanding more could mean achieving less for climate, nature and food",
-      "source": "Oxford Martin School",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTlqMEFBa1NmZk5STlFjOGF6a1pBZ0tnWFhZVlpxMDNYMHZOMUdtdkxzWnFLaEd3WEdnSHV5Sm9hV2I0R09qY1hVRXFZXzZ6YkVYemU2TzltMzZzbW5fYWZCYXl0RmlNTzZmMDhoOTZLdW8zc1hYMENNTmdMOGJHQzIzeC1PS0k2LXJDbmV4TEwzMXRZdWRDdTMxZnZVNzEyUTZadUdxUmtNLVVjY2pKS3ZJcUdnTlg3STdjdXVPWnM0OEdvQUlFVlpsQQ?oc=5",
-      "published": "Sat, 05 Dec 2026 21:48:24 GMT",
-      "suggestedTitleEn": "Behind the story: The UK land use paradox: demanding more could mean achieving less for climate, nature and food",
+      "title": "California deepens its climate cooperation with Mexico through two new partnerships",
+      "source": "California State Portal | CA.gov",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdVBzS0JaYldFUndWRHRkSkJSTWdvMEh6NHBlSGszWlM4ZFV1c3BhU0lNMVI2UTlTWUNYT21XRTBab21XRFN2ZElfa0RpMVVUcTAtREpzNDZhNlBfVmxsb3QtODBFN2xudHZwbENkbkdfd3J4amZxY0pqcE04NzUwcTBRdFZubWtWeWNoMlJKb3ZxdlhJMktPQk5NaHd3cFc4TkFzOF90MVN0Nm5kRS1vaFh6dnYyTktDNkE?oc=5",
+      "published": "Fri, 04 Dec 2026 22:36:08 GMT",
+      "suggestedTitleEn": "Behind the story: California deepens its climate cooperation with Mexico through two new partnerships",
       "suggestedTitleAr": ""
     },
     {
@@ -206,7 +206,7 @@
       "title": "Psychology says people who chat with strangers after retirement tend to do it for a different reason than people still in their 50s",
       "source": "PsyPost",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaFdIaHZXcDJkMUEtMnBodlVacVdQX2VBalpZb0FROUtVQVlYY3BxbFJIQ2ktX2h1bkhqUmlyZ3RZYnhibF9rdzgwVlM0OUJyN19GZVRxaGZSdUgyTmFZZTZUSnNIQkdJZVBrRDRvbmc1LTg2VXRKeDV5NE1iTW1UZE9xNHB3OEE5TkF1MlU1ZVpUeEVFYTdXMUdSeVZhNUpMRjhJd055U05uVU5KdmpLZU5zMWNCUFNQTGZmeHZJNlZZa2xIRzQ0Z2tYVGVsbGxiYkNMMXZKV0tWREdiM0p2bWF1YTVzYUJRTWhlQQ?oc=5",
-      "published": "Sat, 05 Dec 2026 19:12:45 GMT",
+      "published": "Sun, 06 Dec 2026 00:38:10 GMT",
       "suggestedTitleEn": "Behind the story: Psychology says people who chat with strangers after retirement tend to do it for a different reason than people still in their 50s",
       "suggestedTitleAr": ""
     },
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Malcolm McDowell on the lost art of curiosity",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZndJdWxSY00zcTFLakZLUHlKLVhVZUVzLXFnWW1mdjR3UFAySmVuNFZRaTFjTTVLcUkzbHFPT3FFVDJhWXBGMVpLR21qUzVPYlNTNU9QZlh3XzlEMGRqdU5vMF9jUmxFTHRDRDRPSHZZUk9tbFBaUDJJTU9kNE4ybDZXMmFZRHlGYk5yRmVtWkRMQ1VaLUVHQmlIVWtEdw?oc=5",
-      "published": "Sat, 05 Dec 2026 11:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Malcolm McDowell on the lost art of curiosity",
+      "title": "I, Elisabetta Sirani - Watch the full documentary | ARTE in English",
+      "source": "ARTE.tv",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ09uOWtvZlcxRXdVX3JMenhXTTNkVkFMdEM2YVo2TFE2blZ5RGdYQkVGMi1LVm4yNDk4Y2cyeHdfMF9tVGJUY0R1MnJQbkJvVTl4ay1jbXBQMnRzZkE3U1BGWkFrdVNQb0JKaTZzQjQ?oc=5",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: I, Elisabetta Sirani - Watch the full documentary | ARTE in English",
       "suggestedTitleAr": ""
     },
     {
