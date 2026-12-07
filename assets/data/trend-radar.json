@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 8
+    "global": 9
   },
-  "updatedAt": "2026-12-06T20:31:24.014419+00:00",
+  "updatedAt": "2026-12-07T08:11:25.025357+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,24 +23,24 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "سفن مغمورة وأرصفة متضررة.. صور فضائية تكشف آثار قصف ميناء رأس عيسى بالحديدة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOVTBycjlPR3NtQV9DTEhyb1VCdzlkeFowS3J3TFNDVXpvRHRCR1QzOVNNc2lXdUZZenlobzVNSmo2V0hYNUlld0ZNSGxvOGs5LWE1WkRjY0dSLUJySVY0U2IxZGpGOEFTamxEWU1HbnpsbGNvNDNrRlZIbjFIcW9iVGR2aEJjdTExemtaaEZpUEFLcnNKYS1ESlo1Uk9hTUxVTzF4NGlndVFYWFVJUVQtVzRBUG84VzV3bjRvRVFsZjFoR29kRUVnSm8zVHpyYkd5VGJyT1pnUnZUYUhwaEI3cXh1d1Bzc2hSR3VJeU1KUC1DbkN2dDViMG44Q1Q1NzBHOHNneldSbU1yQ1daUlpWMDRyM0V4a2pUdGp5UUtQZHoxWTNBaGVDYzB1RjlTanVaTFo4TzdRcjJzZWxRcGZTT3hnZEM4ZC1lM2c?oc=5",
-      "published": "Wed, 02 Dec 2026 14:37:55 GMT",
+      "title": "مقابر ملكية ومئات الجماجم.. اكتشاف أثري يعود لحضارة المايا في غواتيمالا | التلفزيون العربي",
+      "source": "التلفزيون العربي",
+      "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxNY3pFUWVibTUyUGd3MHd5dlk2S25xM1dWZk9TSkZwcjZhN3FCMFBFcXE0VW85bjhBUlZfbkFsWmVYYzdOTHZYd2ZhMDY5MFpRLXdwMWxpVVR2S3JyUkE2dVlVQ3JZTHUxcFEzS19wU1d6VHFReGd6MXhNM3doN01ienBPdWJNRFdwcUJOS0lMb3pIaHA1RTVkNUI0ekFKQkJCX1F1LTlMcTh3a1ZfdWQ4WmY0WTE4eWlQZE9OUU50RjFyQTY1WVVuWUxFOVA1SWZueE5OY2w2MFRINkNqbk9UNEFIUlp6SmNRQjNSQ3p2YW1hZ0RhRlQ2QkdZOXBPM2daaGxLRXZKd1ZSNXlQNEFrUmRIZHR2cjFBWFR0eWJFZmYzSjB0Nng2dmRHTEhzcVR4WWpqTjRic3B0c1hYZl85bFpsTnBSRGlHQjU0cEpJRGRsejNQVnRzUElIRzNPQjdxbEt6ZGlDaGhOQmw3NmJPbzRwSlFfd1Zkb1M5emFLVkJqWXRURld1UjdkOUg1QnRaX2JOWHpFa18zcjd1bV82QXpEQXBXd0xGSm5zX3hjWk1VQWhTWktZTmdXak5yTUg1TkVKcFVfWS1LWnNMRTFyOHFWWmNYZFNXS1poZ3c4SV9LdjZZaUpyNldFaGhHZHBJUnlndXRVbUpMcDhTMHpaOEdjZkw1dUhkcWdwclc1XzRiYV9qc2I2VElQTXB6OU1VYk9yajMtaGLSAa4EQVVfeXFMT0d1WTZBc05rbGhob3hCV2hEaUozaTRfN0lvejJ2SWlRV09YTkN3VGxCSnlNNFVnTG1xSi0wbTMyRTBBLTk2VnV0V3pLZEttZUVYajlORjl2R2tMdVk0YjBxUHo1R1FJeGZlX2djNGpkU0h2R3lYOWZPS1RSYTQ4UEltSUI4ek1IbHNfclR6dHB6V0FlNlhoa0RVeGszX1l4R0NNX19rUWlrZ3dpdlZJNDZBYllHLXNaakhhMTJ1REZuLTFxdGZoRGVVWHRZZkV2OFJjTGxOU3RIVjVBWjRYc3EzNWZuWjhJcEpIMlVNRlBrYmF4TGhNZVFCZ2M2ZXRPREFmeE9zdlYxMzNaaV9WcWZtMTktQWxOTnI3XzdHLUpsNEpSZHpQYjQ3Rmc1Qi1QZ3VlMENpUlQ3UERQakY4MUJteWxVVFN6N281bTZOSUg2UFpDcFZ1MTJhQXhtN19SSWQ4ZXkwMW9RNHRvamZiVm13amgxZFZ4d0tEYVc5aGdGMzZvWUJyN0V6eVhGaTRqcFRXLTVqZzVIME9TUGVSTDFvNWpqZVUxRmRyaHpjc09INDlGUFZkUi04QXhPYVBGZFpwaXB0OW5fTDhLRTRNeFNESFZ3NUtObXFvc2lvRzNyenlOam9qTDB6ZjVqMjZPMUZBclFLTXN6TWRIMFIySFBSQkFnX0lhVGJTNjRaWDBwZkE0azFoaVZoOHBOakVZSFRsV09rRFpCTGpyMDh3?oc=5",
+      "published": "Fri, 04 Dec 2026 15:51:04 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: سفن مغمورة وأرصفة متضررة.. صور فضائية تكشف آثار قصف ميناء رأس عيسى بالحديدة"
+      "suggestedTitleAr": "خلف الخبر: مقابر ملكية ومئات الجماجم.. اكتشاف أثري يعود لحضارة المايا في غواتيمالا | التلفزيون العربي"
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\"",
+      "title": "علوم وتقنيات / جامعة طيبة تدشّن منظومة جوائز التميز المؤسسي بأربعة مسارات رئيسة",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1xazJTRy1xdnl3bEJPdW8wZ2VhVG5FcHlVSEduS1pPNThjRHlUanJWVHZlTDdzU0gwck1BbXVJZXowQ2wwRlE?oc=5",
-      "published": "Wed, 02 Dec 2026 10:36:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBsQndyXzRyVzlZNlQ3MWlBMjVpNDJlZm50NUM5YlJrb1BRbnM5cGVKYnJSc3BIeUhSZGl6Q1Y3UHVhQUlXR0E?oc=5",
+      "published": "Sun, 06 Dec 2026 13:30:24 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / أمير المنطقة الشرقية يدشّن مهرجان \"الذكاء الطبيعي يقود الذكاء الاصطناعي\""
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة طيبة تدشّن منظومة جوائز التميز المؤسسي بأربعة مسارات رئيسة"
     },
     {
       "category": "technology",
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "صادرات الرقائق ترفع توقعات نمو اقتصاد كوريا الجنوبية",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNNlUwVU81Q0RuQjQ5S1QzNHlmNHdiMHZCY0t5dE5fWTBvOUY1SHp5UlZJSG5lTHA3bmZXMkpyUE9mOVJNN2xnTFhDeU9zS2FtWTRuQVk1R1RRN0lRRlFUbUN4M2t6bXZreHBYdWlXWjMzLVAyV0dDQkJKWnJuc2dVV2tVaHNDWDhMNWwzekFodkFmeGt6ajRxc3YzU1Y5aXNsY1FUbThyc25zZ1hLSUpON1JSSG1KOV9ITnRFOFlBSXU5YS12ang1b3RNMnpYemo4MzA0OW5HMWpfNjZsS19CdjUzWVVhLTR0b3lPZUVzU2VubDdwU0FBNlNVOUt0OTB3bUp3bThzZ29ybE9rekdqdkV3UVhtdVp4SjdhWkV6Qml6ek9CTmQ0TWo3Z0dLdERkczAyaXFMQUcxZHZLNUhXbkREQjNTWFNOMUs2aXdMUWlaaFhGcDZWYzZmM1FVbGpP?oc=5",
-      "published": "Sun, 06 Dec 2026 10:12:22 GMT",
+      "title": "وزير الاستثمار من بالي: تكامل اقتصاد السعودية وإندونيسيا البالغ 2.8 تريليون دولار يربط آسيا بأوروبا وأفريقيا",
+      "source": "صحيفة مال",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNaWZDZzNrSGlkN3FCODBlU0tmNDVMZ3hvUzh6ajFpcmMzRG02VXgtVFI1VW8yOGxPN2hQbWRkcVhFb2x6bGZEZzZrTm1HUnB0ZlY0X09wNDdpRFZHeXhXQmNhME5PMnpsVlg4NUZGcV9yOXpBT2MyS3VXQlZuT3pqRzNOSUVadk1WclF4a21nRHRTczNubU43bUZjbkhnblRJMm1mcFFuM01ZOS1GTF9zSUhBYk5TNEctb05rVTVXZTl2Z1hTTW1hODRxRHdETlRYbE56blJ1Z0hyenRGUnRJUHpMeGpMU3FWV0JvWDFtQ3ZZbVFxUjRLaWNRUEwxM3R1cDI2TXlKMHMtVHRGdHdYaWNIWlBWWmJPUjVHZUlOUm9XM04yRGQ5bnZSV2d1emFNUnM2UHNETWREZlVIX3BOUkFOWl9fSklucm5vTDREbnBaMkNMU3JJRm9PSFRIRG5HSktKWVBXRHpuM1V4dTZvZlhlSFRTdVpDMTJnbFR0MFBfOXQ2Yi0tVEFzSVN1YWttR1ZhT2JKZmpnaktHMWFRQ0Y4MDNUNFYtRm5rQk83UnJxQlltbnFFSTFhZ0JrdGlyYWxzOWNhZHloMzF6OVFwNw?oc=5",
+      "published": "Fri, 04 Dec 2026 16:18:52 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: صادرات الرقائق ترفع توقعات نمو اقتصاد كوريا الجنوبية"
+      "suggestedTitleAr": "خلف الخبر: وزير الاستثمار من بالي: تكامل اقتصاد السعودية وإندونيسيا البالغ 2.8 تريليون دولار يربط آسيا بأوروبا وأفريقيا"
     },
     {
       "category": "environment",
@@ -119,24 +119,12 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "البنتاغون: الصين اختبرت سلاحاً جديداً في الفضاء",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFNEVmSy12TGNoVXlWczhtc09HZFNCQ2pTeFFUanBZNlg0UGNidERXLTQ3Qnl0NkhmX2g1ZllJSGEwc3NQZXJNUEl3YXIza0tzeFQ3Q0lJc290NUlmNWfSAWNBVV95cUxPY3FaWFJrNXFqQnBCRzhwaXdhQWZjM1BfajJQRWdoSUlXNWpIQmppWmxrU08xQjF2VWkwdDdtaS1TVkd0MWlzaFdycThEU1ozUVMtN3hGaE9US25Vbno2dEhucHc?oc=5",
-      "published": "Thu, 03 Dec 2026 07:43:55 GMT",
+      "title": "الصين تختبر سلاحا لتدمير الأقمار الصناعية من الفضاء",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNc3k5UmYwOEJ1dFg1WUI0NDAzVndoY29IRXh4WEFfVWh1N29nUEdtQjRLaFc0WVR3NHRHdXNERE40czJ6Q0oydlB2c3I2enB0bUZVZVVWeDZ1cl9fU2FxMWd2YmVJZUtaN192MGM0ZXZnUnI3ZmZKSTMtdk9mekxCblg0dGpDRENCUDZJYUhGYkthcUVEQWFqeVlqS3I3VTJzZzl2NVc4SHhxUEJ3ZFJxNkptclRqY1N0UW41cmU5OHI2aU5qdk1hX0lfQ0pwYnVyT1l3UHVRMGdUWURHTEllQ1BiSFlvRkxoblpTN1J3TXRoSENnZ1pJNjVWVEhoYnNtb0VYN0VsbktkZkxXQmtGVnpLT0JUNEpEU25GWW14RmVaZGtfcFUza2ZKU1R4LTJ5QVQ2bldZMXZOVE41?oc=5",
+      "published": "Thu, 03 Dec 2026 22:50:15 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: البنتاغون: الصين اختبرت سلاحاً جديداً في الفضاء"
-    },
-    {
-      "category": "world",
-      "categoryAr": "العالم",
-      "categoryEn": "World",
-      "region": "global",
-      "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHh4RGZYc1J3U0JFb2lMUGkxWE9oZkpCMnBJQ1cxNTV1UWtJc2d3dHIxSDg0cFpoZnhRRVZqUFpmbDg1X2pBRnUtQkhhV2FvTlNMNlBySVM3V3pOMXJQd2czTjNNZklzX2g3N0xWZWVwWHA0NFVzRWczZHY3VTJqZGtsb3EzemlaSDNPZEUxUm15UjAtWlIwdw?oc=5",
-      "published": "Sun, 06 Dec 2026 15:05:08 GMT",
-      "suggestedTitleEn": "Behind the story: Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
-      "suggestedTitleAr": ""
+      "suggestedTitleAr": "خلف الخبر: الصين تختبر سلاحا لتدمير الأقمار الصناعية من الفضاء"
     },
     {
       "category": "history",
@@ -146,7 +134,7 @@
       "title": "Trio of new archaeological finds illuminates Hanukkah’s complex history",
       "source": "The Times of Israel",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczFKLWNPMkQ5dm4yZWVGNHFqRVRrZUNxcXlBNGRhVExvcHpFZjJkeEdWNjRaN3VLNnBheTNrZXNkWTlxMl9TUWNEZGNCem9oX1U0QTBsOVpTYlM0c3lNdmpTTHhWTnFnWjh5dExZVWRtR0FmMzJWYXJTLTg5S2haTkswNzBWWHdqeFI0d3d2X2Z3YTgxU0xiZ3l0ZW5jdEtuN1ZZ0gGoAUFVX3lxTE5JQmF6N0lQTHN1a2REc3ZndXRvNDBBWnZMbjBDS0lQdGF6T1Btb2FUTXBaaHY5UXFHZW5Kc0RyaDdsa0lwZmtmOEw5TUF6eUJSeURqMndVVjN3bVUwU3NjUUpyLW9wMGdtQktsZG5uN2dXTzZ0RVhVM0hYeERRaW1yN180aGFwOXA5Qm5aenFtWlgtZk9hdWhjemlBY3c0YnNPV0xadFhjTw?oc=5",
-      "published": "Sun, 06 Dec 2026 14:41:55 GMT",
+      "published": "Sun, 06 Dec 2026 14:35:00 GMT",
       "suggestedTitleEn": "Behind the story: Trio of new archaeological finds illuminates Hanukkah’s complex history",
       "suggestedTitleAr": ""
     },
@@ -155,11 +143,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Comprehensive clinics simplify care for neurological diseases",
-      "source": "Penn Medicine",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVE5wakFTTERlenhlYm9yNDVrU1A1US1Sd2JkTVczc2RuSjU2T0xvYl9lZ3J1T1MtdExNSENmVUFkbEx6OTNlMUJHYk5OTUtTeXAyZU1hLUtiM2JHX25YZXZESmw2bGJ1RlRzNnNRaE40VnUySzd4UjNoTTU4OTFtYnhtelZjeTZkZWM4amJaNzBqU0hucEIxRmNvRQ?oc=5",
-      "published": "Sun, 06 Dec 2026 13:22:23 GMT",
-      "suggestedTitleEn": "Behind the story: Comprehensive clinics simplify care for neurological diseases",
+      "title": "AI can be new beginning for science, say Nobel medicine laureates",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2TVZuOGtsMzdkckxobTJMbGlXaHp4QXJXcWlTaENqRHBrR0pUQmVlekhXd2o1c05CX0NVaWg4UUxCakRaejNoRzA3V2htakpNaEVTTEJvTlkxdzhRTWlMcHlGNmM3aElNTTRsaHNnX2lJaHk5RF80WWdR?oc=5",
+      "published": "Sun, 06 Dec 2026 20:29:48 GMT",
+      "suggestedTitleEn": "Behind the story: AI can be new beginning for science, say Nobel medicine laureates",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +155,35 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "The Hidden AI Technology Building Pro Sports Schedules",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUzRnRWlmeGVNTXVlMjk1ZnNGVlRUT0M1emg1cUF2VkE2V2xaOGVZMGU5dm0tN3BjbENQWlYwa0dyeHg4NGp1M2NLaF8zY1NQWl9EeW9uQnJQYUVuU2c1bXJzTmN1UWJDcnhQeWthMEVlZG5XVWpFaWRUaVBhblplamk5ellBcThvWkYwR1l6UFN3dw?oc=5",
-      "published": "Sun, 06 Dec 2026 18:33:12 GMT",
-      "suggestedTitleEn": "Behind the story: The Hidden AI Technology Building Pro Sports Schedules",
+      "title": "Cody Miller: What Should We Allow Artificial Intelligence To Do?",
+      "source": "New Jersey Globe",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWJYTDVDNTd3N0QtWWNoTDRrcXgyOGZHampHOThPM0xTQ2tZVWtWcE5VQkFKVnFnS09XcmJUYTdsZnpWalYyQzJOajZ4UjZZT2RNWTFoa0ZLclNnNXdEeGFudmJjb3JQVUJVT3U3cVBnb0lqaWE5cmxqVlBGRFpfbFFObzYyRkZTUTJiSENRMDdCMW8yREU1cG1pU0RhSy01MVNIRA?oc=5",
+      "published": "Mon, 07 Dec 2026 06:24:49 GMT",
+      "suggestedTitleEn": "Behind the story: Cody Miller: What Should We Allow Artificial Intelligence To Do?",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "economy",
+      "categoryAr": "الاقتصاد والأعمال",
+      "categoryEn": "Economy & business",
+      "region": "global",
+      "title": "Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU16cUd4eVF1a3NQZXVhbE9QNV83NTg4NzZHRHRKZW9VTGtjZXdVS0hMbmNISWpndVU0UWRNdHpTem9rcXVLaVdyQzBQaFpCbm1TTU5Wc3FpUF8wTks3eTg2MU1DOHNDVnZpanZaZGNONUFNcmVxVUVTNmVsMVNUeFBNOXh0V0ZlYk9ZNTRwQnZSbEFXX254VGtaUTJibGtoTy01VnJTNnpoWW8?oc=5",
+      "published": "Mon, 07 Dec 2026 05:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Biggest UK employers warn of jobs market slowdown amid concerns over economy",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "environment",
+      "categoryAr": "الطبيعة والبيئة",
+      "categoryEn": "Nature & environment",
+      "region": "global",
+      "title": "Was the heat of this summer really 'normal?'",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zekZMTHdndWZHWVhNbmZBR1FacWI5THdmZkxvQVhXdWpEZlVFMGpka0QzSFk2RXVEUC1nYXljY0NrWVNqTFczYW01RGV3NkxqcllWQi0zYnJQSE1BamJQUU40X1lsWnBaQjBPSV9VUTI0WkZ2ck43SnZNVHdGNDjSAX9BVV95cUxNWWdiUGpVWmxCdkp5TGRhTXNNRlN1Y3d3UlptMDVQMTFKREc0YWpJOVo5dDF2QWJMSHFLWmVvNE5ic2pNQm91QS1qcjZ5cHpUeW9OWWlqTEVLeDUxR3FCbGJuWlNmenlfcEV5Y3Y2c0ZpV1VoQmM4UzlTTVFXQlhZ?oc=5",
+      "published": "Mon, 07 Dec 2026 00:19:55 GMT",
+      "suggestedTitleEn": "Behind the story: Was the heat of this summer really 'normal?'",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +191,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Men's faces carry a hidden signal about an ancient physical skill, new psychology research suggests",
+      "title": "Psychology says how close you cuddle at lights-out isn't about your solo sleep style — it's tied to something quieter you carry into bed",
       "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUxRTjJDVGozYVZHTTZSUDBzUUZTaURxQmR1LTlSeFFpTlhkZzhFM0J5a0llbjd2WmhCS05UemJsNnJ6MEFXUTVQTU5Fb2syMFZ4X2dyVjJlWnAyR3BQTklkU2RVOHdKaDV1Yk5YMUFKVExRQlIwU2p2cVlOUVZLVG5VWjY4dmJQdmhLRWFXT0lHanJSQTJZakExUEVqQTA3Q2I5Zm1hZDNHamYtTW9aN3ZleTc4MW14THByLVRJZw?oc=5",
-      "published": "Sun, 06 Dec 2026 11:21:16 GMT",
-      "suggestedTitleEn": "Behind the story: Men's faces carry a hidden signal about an ancient physical skill, new psychology research suggests",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbmJXMVRMclBOczVuWE9VMzJJTUc5UXZ6V1lyNjZEU19KX3VoS2JWRHZ0MGdyNzBRYms3RW1vb0d5bW40TEZUY2pjNkRPNG5Lc0I2Tld1Ykd1YUIydFlNNEhKZTQyN3Bzb1hTc1l2a2F5WGtCZVkzdUlqc01rLXBqWmstaVZjYjJCTjlneklLcU5YWjhVckh5X1ozRjB1SEJVWGtSQnpkOV83NHZtSUhJdGZzSUkzaENwLTFlcklqLUJKaFlIUURaV2RqOEt4WE1qelVPM2NTWmRXLUg0eE9yM0pZcWhPeDBpYkRYbnR3?oc=5",
+      "published": "Mon, 07 Dec 2026 00:33:11 GMT",
+      "suggestedTitleEn": "Behind the story: Psychology says how close you cuddle at lights-out isn't about your solo sleep style — it's tied to something quieter you carry into bed",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +203,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "I, Elisabetta Sirani - Watch the full documentary | ARTE in English",
-      "source": "ARTE.tv",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ09uOWtvZlcxRXdVX3JMenhXTTNkVkFMdEM2YVo2TFE2blZ5RGdYQkVGMi1LVm4yNDk4Y2cyeHdfMF9tVGJUY0R1MnJQbkJvVTl4ay1jbXBQMnRzZkE3U1BGWkFrdVNQb0JKaTZzQjQ?oc=5",
-      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: I, Elisabetta Sirani - Watch the full documentary | ARTE in English",
+      "title": "The Perfect Fall Movie Rotation",
+      "source": "The Nevada Sagebrush",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VeUtuTGU3NjhsaG5TWkJrYXliSnBtc04zS29hWmpLUF9zbzhWYzUyM01YNllrdzZ5S3Z0UDgwWVVOMC1RV2lYaGp1NEJTSGlEOC0ySjRfUnRkbWQzQjBxUjVicU1tbnIzV0JycWZJVnJHRHlCNlYwT2VITQ?oc=5",
+      "published": "Sun, 06 Dec 2026 23:49:08 GMT",
+      "suggestedTitleEn": "Behind the story: The Perfect Fall Movie Rotation",
       "suggestedTitleAr": ""
     },
     {
@@ -215,16 +227,17 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Do black holes destroy information?",
-      "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmNIM1Npc1ZUOVFheGJEYTRBV1lvM2QyZDI3S1NkS25CRW11MWFjWEN0Sk9HWGFST0dsZDFCNEhLd1d6NF8zWmFjb1FFb3dNak1hQzdzY3gxWThoYlFJMFpTclZmZEdxcURFR2J6YnMyX21fOWVVQzNMWmhhOW9pTUg1OS0?oc=5",
-      "published": "Sun, 06 Dec 2026 11:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Do black holes destroy information?",
+      "title": "Astronomers are running out of time to study a bizarre giant planet",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50dkhibVU4X0FGS1JIMFN4ZlRBYVdJLVlrcW5GQmxCa0pkQ05sY2xJeDh5UWhDbEpkS0JYLVg4cDhaM0hCWlVUSk9IWVpxUmlIekEwNmNkWW5mMmFuT055T3UtWU5pUHlELUJ5WmVEQQ?oc=5",
+      "published": "Mon, 07 Dec 2026 00:42:58 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers are running out of time to study a bizarre giant planet",
       "suggestedTitleAr": ""
     }
   ],
   "errors": [
-    "en/economy: HTTP Error 429: Too Many Requests",
-    "en/environment: HTTP Error 429: Too Many Requests"
+    "ar/history: HTTP Error 429: Too Many Requests",
+    "ar/economy: HTTP Error 429: Too Many Requests",
+    "en/world: HTTP Error 429: Too Many Requests"
   ]
 }
