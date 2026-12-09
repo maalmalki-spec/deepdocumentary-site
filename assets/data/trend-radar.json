@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-08T18:26:21.839792+00:00",
+  "updatedAt": "2026-12-09T11:22:29.285665+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "بلاغ مواطن يقود إلى كشف أثري بارز في مصر",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcnlVamhDenh5ZkNHbW56TWZ2aVJreHVvaDVKOHhEZXcwS3RmMU5EcGRlOENwS1diR1FFUUNkVmdtam9tNm5ld3RncTVyOWxHU1djSFZqRXhZOWcxZnpWVlhZMG0wd29HMlJESXNreXlnM0wzTnVtSEYyWFFPcGZlRUh0dlRUWjBObTJOWG9pcE5JUUtyaWF0bm1RMFpJbFVrMzIxRkJRRXJfZUp4NDR0dFhjQ09qam80YXpFVjB1SzRwcDBybkYtci1falVxNGFVeVByaWxpdjV4cE9jUlhzejByV2p1d25ObzJEMW80WFF3SEVxQ0NPbTRJbUFuX09PZWt3dTh1NXlyMkx2MDV4ZS0wQ29QUkstRHNVZEFqRGdyckZNbndvY0pHU3QwaWxaV3NsOGs5Z1ZlcGhFa2ludWUwSFA4bTNFTlozRHpvM3BIaXRjMUJTQnB1MWF2OXlPVlVGOHhndGJocnZGeEZ4WXVsb0JMT0RwTFdaZFBRMWxqemtoUXRYa0xmbGgyZ2hqWWRCQXFsVGo4NmdBaDhib2VlRE1ldw?oc=5",
-      "published": "Mon, 07 Dec 2026 21:42:30 GMT",
+      "title": "قوات الاحتلال تسعى لإخفاء آثار جرائم الإبادة في غزة —- الضفة الغربية: تصاعد عمليات الاستيلاء على الأراضي والهجمات على الخدمات",
+      "source": "Organisation of Islamic Cooperation — OIC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YOFBBSWU3UmFTX1pQQ25RNkUwZzRDU0VsU29zbktGbEdERDZobzRhNThwVjRUMjFYQTVyYzE1RUJDblBiRUQtZjliMmI?oc=5",
+      "published": "Mon, 07 Dec 2026 13:12:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بلاغ مواطن يقود إلى كشف أثري بارز في مصر"
+      "suggestedTitleAr": "خلف الخبر: قوات الاحتلال تسعى لإخفاء آثار جرائم الإبادة في غزة —- الضفة الغربية: تصاعد عمليات الاستيلاء على الأراضي والهجمات على الخدمات"
     },
     {
       "category": "science",
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "الذكاء الاصطناعي: من يستحق جائزة المليون دولار بعد مساعدة الآلة في حل أحد أعظم ألغاز الرياضيات؟",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYOEdZeEdtZS1XQVMwVmM5dUM0TUlYWTdnTWxmS0pGR1dzZHl0bVJSOXdGWEFyeXplT0duVG8xOGQwaWl2Ul9pLUR5R3AtUUxqR003NnlubmViMHg4V0HSAWNBVV95cUxNR2M2aUZXdnlQc2RyWVpSb2NMdlpJdXBtMHhmUlZVSDY0NWtxVjhQUlI4TU5GUWJmbHVoLUo1dENwdlIteDlWa3BoYkVTSkh5TU1WNHdWanVObVZ3TlZtSmJVS28?oc=5",
-      "published": "Wed, 02 Dec 2026 09:36:31 GMT",
+      "title": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQV0pHb0FpTkt2QW1ySlVOTHNBNWNBcTNySDIwUlRnc09ZOTU2RzNScWY1ZlA0RlIwMEVfNmFEQmpCSG9mMXFRLXpoQmxORmZIY2JUNmdsNmhJSTVaVThSR3NaUkhNUWJuSFJNbW9jWFZKa0tkNVhBMHVIZVdnTXlNZU5raFdSYkRncGI4UzZJY1loQXhzYlhnM2k3Uk1qNmRUTTRZMzU2VFB3LWN4LWZSZzZ5dDV1WGR0SExBak1BRmtDRmhNV0JzMDU3eGtKcURkTHRaV3k3dVYwMkNqQ1NYcFF3Tk1yVFVwdXA4aUtjQWI2bmFQN3NSMUx2VlZlY2lMWXBMejdZazNwR1pCQUx0d29CYmgzMXU4NDJPMlhhTHVEMC0wYktLT0pEWXpNRW9xM3BLUDBPbkZ1YjRRVmU2d1RCQ1FpYnJLUUMzSFc4cktZQQ?oc=5",
+      "published": "Thu, 03 Dec 2026 15:18:56 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي: من يستحق جائزة المليون دولار بعد مساعدة الآلة في حل أحد أعظم ألغاز الرياضيات؟"
+      "suggestedTitleAr": "خلف الخبر: شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟"
     },
     {
       "category": "economy",
@@ -85,8 +85,8 @@
       "region": "arab",
       "title": "اجتماعي / في اليوم العالمي للتطوع.. متطوعو العلا يسهمون في خدمة المجتمع وتنميته في مجالات متعددة",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1sQ1g5d2xQazA3RGRuUmJOTzJiSm5iVm13aG4xemVyQXo2dlhQbGMwbVVTT1YwWG5fRnNPWkNrTXdaZm4yNTVLaUN3?oc=5",
-      "published": "Sat, 05 Dec 2026 10:11:07 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ISURjd1NLc1Z5SzVKM1JLQXdHUTJTdTZqSzBOTHV6Q004WWpFOGJKaUlHX0ZRdzZBMG10ZXZweURRY1JIMXc?oc=5",
+      "published": "Sat, 05 Dec 2026 09:54:56 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: اجتماعي / في اليوم العالمي للتطوع.. متطوعو العلا يسهمون في خدمة المجتمع وتنميته في مجالات متعددة"
     },
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "11 ألف قمر صناعي في الفضاء.. ماسك يكشف ما إذا كان رصد كائنات فضائية",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5Y1FWbTZkVS1XWGtMeUxqUWVxVXAwZ0VscXg3dmtBR2cyNEhCUXNNUi16NFFDZkRQbG5YZHowRnFIUVZUOHJZYzhJSEZKWGN3RFJCVdIBVEFVX3lxTE10bi04MGRlb2szQzJPMmRlTExrSDZCXy1wRUFpdWkyX2Jmb1JRenY4OEFETGlkMXUwa2xERWhHcEJ3VGRCOERqS0tJNDJubmhVTEgxNQ?oc=5",
-      "published": "Wed, 02 Dec 2026 01:40:00 GMT",
+      "title": "الصين تختبر سلاحا لتدمير الأقمار الصناعية من الفضاء",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNc3k5UmYwOEJ1dFg1WUI0NDAzVndoY29IRXh4WEFfVWh1N29nUEdtQjRLaFc0WVR3NHRHdXNERE40czJ6Q0oydlB2c3I2enB0bUZVZVVWeDZ1cl9fU2FxMWd2YmVJZUtaN192MGM0ZXZnUnI3ZmZKSTMtdk9mekxCblg0dGpDRENCUDZJYUhGYkthcUVEQWFqeVlqS3I3VTJzZzl2NVc4SHhxUEJ3ZFJxNkptclRqY1N0UW41cmU5OHI2aU5qdk1hX0lfQ0pwYnVyT1l3UHVRMGdUWURHTEllQ1BiSFlvRkxoblpTN1J3TXRoSENnZ1pJNjVWVEhoYnNtb0VYN0VsbktkZkxXQmtGVnpLT0JUNEpEU25GWW14RmVaZGtfcFUza2ZKU1R4LTJ5QVQ2bldZMXZOVE41?oc=5",
+      "published": "Thu, 03 Dec 2026 22:50:15 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 11 ألف قمر صناعي في الفضاء.. ماسك يكشف ما إذا كان رصد كائنات فضائية"
+      "suggestedTitleAr": "خلف الخبر: الصين تختبر سلاحا لتدمير الأقمار الصناعية من الفضاء"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
-      "source": "LancasterOnline",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNUXNRMDJzVTNzY2M2UHhUcTlZV2VZTzM1TFhQblA2RVN6bVBmS0tUU0E5YmNEY2JWd013TjY5TTE2dGZZYmYydnVvY3JxRUJSUFVCMzJDVGNaUTVsUlBVR1NqN3RNWkJ0SUNJSmViWTZ3cGlPbU5nQlg5OFVXYmIxbUp1TkNRVHBxOTZ5Y1FORG5qOXVaSENITmRrRV9oRm1ILXFBdGE1R0tJcFdVSHphYmJOUC1DVTYwb2NES0hTR0FUOEFxV2lxcU9VRDQ4MS1aV0lOYWR3N3JELWN0VXpEaWpkNl9oR0l4T2RLbVNzZzJxeVhzOXlRUVpiVmxsMHVxTlN6UWxtNFhUUTluQk9iQWtKWHhDaUQzZzNZ?oc=5",
-      "published": "Tue, 08 Dec 2026 15:54:03 GMT",
-      "suggestedTitleEn": "Behind the story: US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+      "title": "Australia latest victim in global surge of AI-fuelled hacks",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
+      "published": "Wed, 09 Dec 2026 09:50:08 GMT",
+      "suggestedTitleEn": "Behind the story: Australia latest victim in global surge of AI-fuelled hacks",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "A market strategist warns a 'K-shaped squeeze' from AI could hit workers but keep the economy intact",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnVBUHlXdEYxTHBSMmhPc2s4RG1vdmR4SVkzSU9fcU9vQ1FHUE5USDdSY0xXOXdiQjJlV0cwaVkwNzBJZmxQX0hnenRRWF9qcXh1VlBoZEtJQjg3dmVNQlVzQm9NQ25hajZhQncyd1BpRVFySEU2b2taQzV3Q1RxeVI2a1NIaDRyZDkwcw?oc=5",
-      "published": "Tue, 08 Dec 2026 15:24:00 GMT",
-      "suggestedTitleEn": "Behind the story: A market strategist warns a 'K-shaped squeeze' from AI could hit workers but keep the economy intact",
+      "title": "\"It's scary not to know the answer:\" running a small business in the AI era",
+      "source": "Marketplace.org",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkU4d2lDZXBEaXN1Z1ZwNlEyUXZWTzJ4MWN2Q1hDNjl4SERST3BSbWFuSEo5MUhGSzFLcVN4ZWk5SXVEbFhIcUgybzl5RU5oNmdfVGM4R3BoeUtSbm1PaTUzRndzOEUzQ2dWWHF0QlhQcGVvTTZCSWlDN19Uc2x2dTNKUjdBbWNGSXRKcHVHOEx1dmFLWGVMd19JM1hKN1FGWGc?oc=5",
+      "published": "Tue, 08 Dec 2026 22:30:00 GMT",
+      "suggestedTitleEn": "Behind the story: \"It's scary not to know the answer:\" running a small business in the AI era",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Faculty 100 Q&A: Kristina Lerman on digital technology’s impact on society: Offices of the Chancellor and Provost",
-      "source": "News at IU",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2dVaFZIUXRITXlXTlBGakJtaUlqejZWeEpVMnFhc2loZFVNNEhHOU9yYXBVRVZndkdsZWhCeGhEbW1kMjhtazN2dWp0VWJIQVJGbnAzNG1BbEF1UGZoVlRhRVRKeC1jNHVSOXFuMm9TSndycWoyZGVyMXlwOG1yOFN1QWE0ekVHekVzSE5lYURtTDl1bzhvNjl0MA?oc=5",
-      "published": "Tue, 08 Dec 2026 03:43:08 GMT",
-      "suggestedTitleEn": "Behind the story: Faculty 100 Q&A: Kristina Lerman on digital technology’s impact on society: Offices of the Chancellor and Provost",
+      "title": "The College honors outstanding graduates with fall 2026 Dean’s Medals",
+      "source": "ASU News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0FTTWNOQVdXVC1ndFhMWGp3SDU5aGtuellxeTZzajNtQmY2TWpQNUE5ZWN5RFdyZm54X1EtZTFMNE1XbjczSDFTR0gxWXdnRUxhVGR0OC1XQnBycFNvdFd0dDB6bGlETFRhcEEwZDBiVjM5blNfMjR0OWZBcUxsTlR4MFVEYU8wTnRoczVCSExCLW40bXZvbE9jUkRkT0R2ZEswRkktcjF6b3ktclE?oc=5",
+      "published": "Tue, 08 Dec 2026 22:42:14 GMT",
+      "suggestedTitleEn": "Behind the story: The College honors outstanding graduates with fall 2026 Dean’s Medals",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Film reviews: Once Upon a Time in Harlem | Jean-Michel Basquiat | Santiago: The Camino Therapy",
-      "source": "The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU3ZtdzJ4dTh4aEJ2bFMySERmaGhJeVNzZjR0VHozZTcydVVjd3dRS2VEdkJRZ1hheFN2Z3BpTTdURmJVTldtTzl6aEU2Y1J3RDhwUXo3aTVyaDRDRlIwY2wzandaYWVqcUw1SDZUU2VzdTRHbGpsc3lQN0JIcVJzYlBKM19wQk5BWWI2Zm1Eb2NadVJqalVCUUJTN09qQVlkQWRxcHpOZ3RYM2xDWVVPQkx0dEVIS19WWktLRVY0REpDT1BEcVJDdVNZd3RVRnVON19QTEVVUUlzemQ5ZklfYlZRd1M?oc=5",
-      "published": "Tue, 08 Dec 2026 17:42:00 GMT",
-      "suggestedTitleEn": "Behind the story: Film reviews: Once Upon a Time in Harlem | Jean-Michel Basquiat | Santiago: The Camino Therapy",
+      "title": "Indigenous Movie Night expands into Eugene’s Hult Center",
+      "source": "NPR for Oregonians",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1habTh1TF9tWnU5UVVVY2UtbTlhRWNuT0o5UHZsd0xUMVo3MFMtZXZWSmx2Q25XWEtmVzU3UzJEZy15RzlaYS1URjFkd0RtbERpdmRtMk5oczQ4VnMyTjZnVXVIa0pxcGUzeEhkYVg1S19DSHJqejB4aEk2TlpsdDhwY043dGpjWTJFNm1EMjZDS3JnZjEtRC13VWVmTllX?oc=5",
+      "published": "Wed, 09 Dec 2026 01:57:00 GMT",
+      "suggestedTitleEn": "Behind the story: Indigenous Movie Night expands into Eugene’s Hult Center",
       "suggestedTitleAr": ""
     },
     {
@@ -242,7 +242,7 @@
       "title": "The woman behind the telescope: Nancy Grace Roman",
       "source": "Max-Planck-Gesellschaft",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1pER0ctMmE0bzNhNHROMTdUNXJXLXdIYU1uUVllNXBOa0ZWV0hxNTVHYlZIVVFpX2V5djBqYy1yZ3hVdW1FelppZmFyRmVnM2hfcjg1dk45MzBCeEtEYXBMTGxsTHU3bkU5eEpfTFExem9xMnR0YlR6SGE3UEpDU2N3?oc=5",
-      "published": "Tue, 08 Dec 2026 16:47:44 GMT",
+      "published": "Wed, 09 Dec 2026 02:29:04 GMT",
       "suggestedTitleEn": "Behind the story: The woman behind the telescope: Nancy Grace Roman",
       "suggestedTitleAr": ""
     }
