@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 10
+    "global": 6
   },
-  "updatedAt": "2026-12-09T11:22:29.285665+00:00",
+  "updatedAt": "2026-12-10T03:01:32.993574+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "السعودية.. الإعلان عن حصيلة المصابين بسبب سقوط الشظايا",
-      "source": "سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQdHB2WjZpTGFUNkEzaVJoc1RBNVJ1Mllwb2RhMnN5MndKLVAxU19zOGxKN2RIY3ZjVmJMNEFJNS0tN0t5c1dqbGRfT2NOQVUtLTJBYzRvaG1WWHF0a1dvY0xwRXpIdnpyV3dhSkRXdjQ4ZHk4OWNPY19RR1RhMnQxczBIVHducC1BZmcxR00xS3F1Z3VaQzVlbXAxTzlMOWJWa1F1WXgtN3U0ZGVnT2V5TkxUOEJyRXJ6MWNYMlVqRl9jcDV6dGtyT3lIak1NeFVaWmZSNWhVaXpIeDlKVzI2c0kzMVl3cEM4VkVvWWNaSzRuYnlvb3Z2VzhqMktOR254UjNWbkZERnZxejU2amFCc1lKMXhlbjhGTWlXZ0VqYm5QbTRNWUgxZGtXbnNyWVdMMHhnN0V3TGFEeW5ZOUJuSlpPcGVNaEFEbWRlQlc1WkNVWXZpM3lrcUsxSTJ4RVNLcWhCQ1NrUUdzT3pGc25JdWlwOXdZY2JrWjBDU3FzLVk1Yms2ZGtySFdWN2F0X1Zodkw2c21RRUJXbFlid21LX09mbnUyVkxsY3hiYVdyQjA3a09hUFEwWEhKYVNHTnPSAcQDQVVfeXFMTXB2WUR4YXA5aU9IRThvV3BTVHVfcFBNaEhHcVFCdUlfejF6SHRhejFaVEFkNDIzNWJUMkJSZlE5dDNEcFpXYnRUM0NzTVRYTkpfeUNHNUlhUHNpeTdoSmJHSlV1ckFqWHBZTmY5UEc3bHprdDhsYTAyQVRGYlRYUnRHbHhRY2xTVDE5RUxZaHNOREsyYnR4SVFINGVCSjRQU3c2X1JYSTVZbkNubVdrWnE5QVg4Yl9QdjByWi1sUEJJNHBManI3TmtFYS1rMjBKQXdTQjNjS1hvNHR4X0l4elZSQXJESHdnREpDck1FZE9QVXBYdXhnMXlOTmwtX29xVzBOdDQxYlVUX3VvVFlKV0pxMkNKeHFYMEZOc09Dd2owVkUzMUd2el9KZVhpR3N2M3pzUW96bENBdUdYeWdQNEpPOEpXazVEb1BIWlo1SU5fY09rY3RkSjNyc1ZDRVpyaW1vWHBQaG40REwxMFMtZjI3UVVlMVp1eTVVMkJHRmlValMxbEM0NTVKMkRzMW5qR0xzaHE1S2ZtY0R4SzdDX2dUa1hNaDlEWWxYSVB2endkMmQ2b3VaNEFSSmdYd29WV1k3QkQ?oc=5",
-      "published": "Thu, 03 Dec 2026 01:59:00 GMT",
+      "title": "بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFpYSTZfOVBBTnptUVpNcHk3bzJPbXoxenJabWtTMjlYZk1Ha3RCcXduRVlNSDF5U2JTRHRpRUpUbi1OVlAwaHBQdHU2YmM4NHVEcXQxajY5R3diQ0JJM2tsOTd5dDg0eVFhN3h1ZUVwTWhjaWF2dEtta0M3UEJibXVuZjZ2RkR5Mlg1NzFuMEw2V3RieHRtSG0zNG1DQndSZVF1TTA3NzhPN0I4RE9KOGJsZjNNeXVLZDh0ekVIeWk5cjIySFZ2TA?oc=5",
+      "published": "Wed, 09 Dec 2026 02:09:50 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية.. الإعلان عن حصيلة المصابين بسبب سقوط الشظايا"
+      "suggestedTitleAr": "خلف الخبر: بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم"
     },
     {
       "category": "history",
@@ -35,12 +35,12 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علماء بولنديون يجمعون الضوء والمادة في \"حالة\" واحدة مدهشة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNcS1pSWpTeFlMN2tQcVFqWHJkMUdsNWk0UDQ0WVA5dWtQTm52NFkwYjZTZGpJTUxSM3BPT1E0OG1rTUNYWkpDNGl3MEk0bDVWYnZlSWJpWk9nN2VSbnk4bTRlb2Y1amd6cTNiaTVYd2pza2ktdVRsblNoZUxkWFRlY0RiNTdFNl84NkJwdDZTa29zdlVCRmRuYWk2YUZFWnBPdVVPYkFVRmgzWWtmczlqeEZuOUtkZHJYbzR3M0xOR1ZwYWc1a1lGUjlXRjlneXlWZlNYLTlOXzJoZjNtZ1hRblNDSDNMZDlBbExrd0s4TU8xcEl6YmlrQ0RwaHF6bExWQm5HUENFNFo3ZGdQVWVSb3lDazFQaHpxOFRudUp2MDZkUGdjTmt5UVpycmEtbHd0R2xLR01fRGh3dGgtMHJPeGxTZ21jS3dNcVZlVDRCZEJUMVdl?oc=5",
-      "published": "Wed, 02 Dec 2026 19:12:58 GMT",
+      "title": "علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKV0JPTm1jQjZ0TTZDS2xDRmRpMm5oY2QwMHlBeDhRalpaeHV4X2FHNHJXcW5aaVFtRmpIaVYyQTY5dDFNQWc?oc=5",
+      "published": "Wed, 09 Dec 2026 04:07:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علماء بولنديون يجمعون الضوء والمادة في \"حالة\" واحدة مدهشة"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا"
     },
     {
       "category": "technology",
@@ -83,24 +83,24 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "اجتماعي / في اليوم العالمي للتطوع.. متطوعو العلا يسهمون في خدمة المجتمع وتنميته في مجالات متعددة",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ISURjd1NLc1Z5SzVKM1JLQXdHUTJTdTZqSzBOTHV6Q004WWpFOGJKaUlHX0ZRdzZBMG10ZXZweURRY1JIMXc?oc=5",
-      "published": "Sat, 05 Dec 2026 09:54:56 GMT",
+      "title": "رفع براءة الاختراع إلى 30%.. «الصحة»: استبعاد التطوع وخدمة المجتمع من «بدل التميز»",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WdTBfM3AzcWl0b2lUSndQRGdYaXZlMllQWVhqcTJoZzdQNGFscnlxem5qN1BJLUprWWZJYUlfNlM3d3NTclhiaXdwSnhacDk0MEHSAVRBVV95cUxNa3NsQ3dreUx0Y002dE1qRFVjQUkweGo2aGF3WG9FYmFjRlB1TlJkdkNJN1dFRXBQb01FMFF6QkljYmpOZTlnd1Z2TjJCcGRwQ1NDeG4?oc=5",
+      "published": "Tue, 08 Dec 2026 11:46:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اجتماعي / في اليوم العالمي للتطوع.. متطوعو العلا يسهمون في خدمة المجتمع وتنميته في مجالات متعددة"
+      "suggestedTitleAr": "خلف الخبر: رفع براءة الاختراع إلى 30%.. «الصحة»: استبعاد التطوع وخدمة المجتمع من «بدل التميز»"
     },
     {
       "category": "culture",
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "الثقافة العامة التي نحتاج إليها اليوم",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOaG5RWGpFbERSRjhKSTFlNExIelZNRlBHeVQzaHFXTTA5bW5iOGgzc0ZZQTFLNTdMY183VnJldWtJNXg4Si1vVld0YklOVExESldveEdUMXNMX0tVeW1SYWg2YnJPa3Z3aDdxcEhhN19mNU5md1NhLU5XVGpad2hGSUNOa1h2bkVVbnpPdXh5dDRDUzFMNGZob3c5SFJiTExZMGEwQmthbWtPZWU3R2NvRHhMWlpxMTRRXzlVZzAwa0EtVFI4WkR0bmFFOWh1eXRyaDUzbEtvUXAzU0N1UEJoTXVMTVI2ZXJZUlM3MEw3WkJDTTNBdzdYbklwTHlnT1BWYTlKbE5iQm5KTnZSbWRwM0Rqek9ieHVlRUI4VXBCTzBjel82VFg1bl9UeWhpVVBoUkFzNEM2aFpHZW01NXJ4MTNTbXBsNk1weHIwSVUxQy1SS28zZEJVYmRUSlliUFE1Um1mcFp3MnljUDRKSE9qMg?oc=5",
-      "published": "Tue, 08 Dec 2026 10:26:36 GMT",
+      "title": "وزير الثقافة يزور جامعة الرياض للفنون ويلتقي أعضاء هيئة تدريسها وطلابها",
+      "source": "جريدة المدينة",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jX0pxRmtZMkViYTJPdGR5RFRKOUZPNGxiM0x2dk5zTlB2b2NEWk5hbFhId1RPZ3hJQlJGN3RMWURIM05IU244ZGg2Z3lRTE9kbnNBYzhyRdIBV0FVX3lxTE9jX0pxRmtZMkViYTJPdGR5RFRKOUZPNGxiM0x2dk5zTlB2b2NEWk5hbFhId1RPZ3hJQlJGN3RMWURIM05IU244ZGg2Z3lRTE9kbnNBYzhyRQ?oc=5",
+      "published": "Tue, 08 Dec 2026 11:03:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الثقافة العامة التي نحتاج إليها اليوم"
+      "suggestedTitleAr": "خلف الخبر: وزير الثقافة يزور جامعة الرياض للفنون ويلتقي أعضاء هيئة تدريسها وطلابها"
     },
     {
       "category": "mystery",
@@ -131,23 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Australia latest victim in global surge of AI-fuelled hacks",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSWNhOVhpV0stNl9MaHF6S2MtRW9nVDY5QVBweW1CdHp5NVBwS0dJektiM25NSkt1UC1tdHhyS2ZjZFUtYjdSOEpycDh6dHByZ1pCWVdnY29JUWRTaC1pOHFoeURNREVmZ3VZNjZhcHhMZjZVb2NuVzgzTlY1VU93bDlyM1Z1WW1OQkFaNnB1TFprSjZKYTVJbnFOa192ekJ1RDVsdzYxU0RuUW54dVNzVlVR?oc=5",
-      "published": "Wed, 09 Dec 2026 09:50:08 GMT",
-      "suggestedTitleEn": "Behind the story: Australia latest victim in global surge of AI-fuelled hacks",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "history",
-      "categoryAr": "التاريخ والآثار",
-      "categoryEn": "History & archaeology",
-      "region": "global",
-      "title": "Archaeologist's discoveries in Guatemala could reshape Maya history",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0R3OURRczN2aGpBX05kdWlNeWNReGh1RHVfN0J3REdDRnlLOTg3aFNmZUJRal9YaFV4QjJubmh4RDg4bjJsajZFQkVsR3lrdi1UUHBuQm1fQ3k3NXMwR0JGOFQ4TV9nTHFuSzh3aGRkaEwweWptRmQtT3lEb0diVmlMVk1fbTVVMzlN?oc=5",
-      "published": "Mon, 07 Dec 2026 11:40:02 GMT",
-      "suggestedTitleEn": "Behind the story: Archaeologist's discoveries in Guatemala could reshape Maya history",
+      "title": "WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1hoZ3I2Y1RTUkdlWkQtLUlBN2p6QmJvTzhJWjdtNVlQRXBfR0dZZ1hZSE91akg3TVlnekRjUEszb3RRY0tqcGFvSFJxRW5iSWJQN2IzcWh5cW1GVXVyeE5vWE1CRHJuVzdCQWk0YW5GaHNQdUVDTTNUOG1uaC1hY3RYMnlZOXpmSVdSay01LVg3bGdDaW5Wbk90R2dET2FvYTNRY3hBWEJXX1YwWkZSclpHd29ZbVhHOU5j?oc=5",
+      "published": "Wed, 09 Dec 2026 14:23:43 GMT",
+      "suggestedTitleEn": "Behind the story: WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises",
       "suggestedTitleAr": ""
     },
     {
@@ -155,23 +143,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Bridging the gap between medical discovery and patient care",
-      "source": "Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYnBGekltbVdNZy1TaFo5X1dmT20zOVZyMDhSVE5WaUlkb0pmbzMxcXhvRXpzNkpvNUdzb0hkODhRZklOX21SODRHQ3RPdy1FSGRDQXJnY3JWenpzVTJmRzBjc3lGN2l0dVozU3hacTRnbmp4SkdiUVdSbUZ6ZC1jdzVhTVFWQlZXRlo4MkhxdWplbUNCcDJwMVJyRGlSNFJ4STBLZHJpZlVIMnlvTmNMZFg4T19IQQ?oc=5",
-      "published": "Tue, 08 Dec 2026 01:25:20 GMT",
-      "suggestedTitleEn": "Behind the story: Bridging the gap between medical discovery and patient care",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "technology",
-      "categoryAr": "التقنية والذكاء الاصطناعي",
-      "categoryEn": "Technology & AI",
-      "region": "global",
-      "title": "AI safety can't wait—We need bold action now to protect the public",
-      "source": "The Official Microsoft Blog",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5",
-      "published": "Tue, 08 Dec 2026 12:07:34 GMT",
-      "suggestedTitleEn": "Behind the story: AI safety can't wait—We need bold action now to protect the public",
+      "title": "New AI tool could accelerate discovery of treatments for complex diseases",
+      "source": "News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHVIUmJlRlhYR3JRclg5OUp3RGNNcGhFd0FBTW13UHVkbmFtRzVFMWRDZGVyOGdBYm93cDFVX0ZtVVlSR3dDNVBRcjBCWnlPT2V1azRyTTV5Szg4VThPaGxXLXluR0NPVzdrTTlaSHpNY0xRMjNROXY0OTlPZlp6eVFTYUJ5d2xXTGkzVFJneU5ONzJzMVlyVkJJT0Z1dTJnUmZGNmVjMGZOT0J2QmJqMDRnV1NsaEItakJhWHlB?oc=5",
+      "published": "Thu, 10 Dec 2026 02:29:00 GMT",
+      "suggestedTitleEn": "Behind the story: New AI tool could accelerate discovery of treatments for complex diseases",
       "suggestedTitleAr": ""
     },
     {
@@ -179,23 +155,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "\"It's scary not to know the answer:\" running a small business in the AI era",
-      "source": "Marketplace.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkU4d2lDZXBEaXN1Z1ZwNlEyUXZWTzJ4MWN2Q1hDNjl4SERST3BSbWFuSEo5MUhGSzFLcVN4ZWk5SXVEbFhIcUgybzl5RU5oNmdfVGM4R3BoeUtSbm1PaTUzRndzOEUzQ2dWWHF0QlhQcGVvTTZCSWlDN19Uc2x2dTNKUjdBbWNGSXRKcHVHOEx1dmFLWGVMd19JM1hKN1FGWGc?oc=5",
-      "published": "Tue, 08 Dec 2026 22:30:00 GMT",
-      "suggestedTitleEn": "Behind the story: \"It's scary not to know the answer:\" running a small business in the AI era",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "environment",
-      "categoryAr": "الطبيعة والبيئة",
-      "categoryEn": "Nature & environment",
-      "region": "global",
-      "title": "Impacts of climate change on urban trees and forests",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aUUdCVE44UXdTYWdYVDhMdjVQNEVkY1E3dDRNbVFBZWdsZThKcUtDb3JvbmI0RDVtSGNHYWxxdEQ3bG9KRFlJSXRRbEtMZllkUUtiWGNOOG9uMThxNktv?oc=5",
-      "published": "Mon, 07 Dec 2026 12:08:55 GMT",
-      "suggestedTitleEn": "Behind the story: Impacts of climate change on urban trees and forests",
+      "title": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RM19SUkw0YXNpZ0hzSVlBaVRRUW1mbGFfOHBqakpxMUYzcW5yMDNmWmg1OThsQmZHYUVCZXhCdkRvU3hvS3RJdDM1b2RYUWdVN3RBQW5FdmhJM0k5LWxjQWk1aTg?oc=5",
+      "published": "Wed, 09 Dec 2026 22:26:52 GMT",
+      "suggestedTitleEn": "Behind the story: Hey, Kevin Warsh: Welcome to the tightrope economy!",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +167,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "The College honors outstanding graduates with fall 2026 Dean’s Medals",
-      "source": "ASU News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ0FTTWNOQVdXVC1ndFhMWGp3SDU5aGtuellxeTZzajNtQmY2TWpQNUE5ZWN5RFdyZm54X1EtZTFMNE1XbjczSDFTR0gxWXdnRUxhVGR0OC1XQnBycFNvdFd0dDB6bGlETFRhcEEwZDBiVjM5blNfMjR0OWZBcUxsTlR4MFVEYU8wTnRoczVCSExCLW40bXZvbE9jUkRkT0R2ZEswRkktcjF6b3ktclE?oc=5",
-      "published": "Tue, 08 Dec 2026 22:42:14 GMT",
-      "suggestedTitleEn": "Behind the story: The College honors outstanding graduates with fall 2026 Dean’s Medals",
+      "title": "How psychology research is helping us evaluate unprecedented threats",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MnN5eXBLTzh2T1VDYWlaWWFGWjdRMXM2aTU2RU1aY29qcm5YeHpPaDBGV1I5LVAwQ1RqZ3ZoS0hEbnZhaHhOekt0Sk5waXN5Q2lCZkx0TWRFSjVkTjZ4TUU4eVZCdDBhMlNMazNranBYeG5LX2c?oc=5",
+      "published": "Wed, 09 Dec 2026 18:20:04 GMT",
+      "suggestedTitleEn": "Behind the story: How psychology research is helping us evaluate unprecedented threats",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +179,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Indigenous Movie Night expands into Eugene’s Hult Center",
-      "source": "NPR for Oregonians",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1habTh1TF9tWnU5UVVVY2UtbTlhRWNuT0o5UHZsd0xUMVo3MFMtZXZWSmx2Q25XWEtmVzU3UzJEZy15RzlaYS1URjFkd0RtbERpdmRtMk5oczQ4VnMyTjZnVXVIa0pxcGUzeEhkYVg1S19DSHJqejB4aEk2TlpsdDhwY043dGpjWTJFNm1EMjZDS3JnZjEtRC13VWVmTllX?oc=5",
-      "published": "Wed, 09 Dec 2026 01:57:00 GMT",
-      "suggestedTitleEn": "Behind the story: Indigenous Movie Night expands into Eugene’s Hult Center",
+      "title": "And the Emmy goes to: A documentary about Flagler College",
+      "source": "Jacksonville Today",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dmQ3emVWUk1KM3Vhc2VsT2V2VlNqanZZUk5NR3lSdGpSOERBMFQwSEtGdHJmcW1DT3lVeVl6eXNBa1cwajBWN09Oc2JxLVlUc3gtZnlBTW5hb3laMmI0RW5ZMA?oc=5",
+      "published": "Wed, 09 Dec 2026 19:48:29 GMT",
+      "suggestedTitleEn": "Behind the story: And the Emmy goes to: A documentary about Flagler College",
       "suggestedTitleAr": ""
     },
     {
@@ -227,25 +191,19 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "History meets mystery in Coughlan’s ‘Among the Ruins’",
-      "source": "Boston Herald",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTFYQkR3R2NHdDNXZmdhQVp4MGx5eXQwbFFwdUdkd01LMXIyNVFGRTlCLTBOVXB6c3pLUklPM3pCaHJyZWNnT0dpRmlJYTJwQUU1TlNHZzNmRGZPMXNGdHNzUUlqOWF3YUt0QzlBZlRUQzNsTktVUGJjRDR2TGw2OUxfNk5OYnNZQW9qQTFqeGlhM0FncHc?oc=5",
-      "published": "Tue, 08 Dec 2026 08:39:42 GMT",
-      "suggestedTitleEn": "Behind the story: History meets mystery in Coughlan’s ‘Among the Ruins’",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "space",
-      "categoryAr": "الفضاء",
-      "categoryEn": "Space",
-      "region": "global",
-      "title": "The woman behind the telescope: Nancy Grace Roman",
-      "source": "Max-Planck-Gesellschaft",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1pER0ctMmE0bzNhNHROMTdUNXJXLXdIYU1uUVllNXBOa0ZWV0hxNTVHYlZIVVFpX2V5djBqYy1yZ3hVdW1FelppZmFyRmVnM2hfcjg1dk45MzBCeEtEYXBMTGxsTHU3bkU5eEpfTFExem9xMnR0YlR6SGE3UEpDU2N3?oc=5",
-      "published": "Wed, 09 Dec 2026 02:29:04 GMT",
-      "suggestedTitleEn": "Behind the story: The woman behind the telescope: Nancy Grace Roman",
+      "title": "The best mystery novels of 2026",
+      "source": "Sun Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuRU5fQ0FqUEZlZXBxbXdqeWFSdzBqNkZla1pjeEkwVTJ2ano5cFpfcE9SZzA1dVVCTkRVQVR2X2NKR2pHS0tMZ29JaGFRX2dybXZrR2JfaUo5TVN5VFNDaTlZdnJGZnZzVzF4RjdYSTMtS0NIZHlteGxVS0M?oc=5",
+      "published": "Wed, 09 Dec 2026 19:49:30 GMT",
+      "suggestedTitleEn": "Behind the story: The best mystery novels of 2026",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/technology: HTTP Error 429: Too Many Requests",
+    "en/history: HTTP Error 429: Too Many Requests",
+    "en/technology: HTTP Error 429: Too Many Requests",
+    "en/environment: HTTP Error 429: Too Many Requests",
+    "en/space: HTTP Error 429: Too Many Requests"
+  ]
 }
