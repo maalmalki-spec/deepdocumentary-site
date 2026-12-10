@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 6
+    "global": 10
   },
-  "updatedAt": "2026-12-10T03:01:32.993574+00:00",
+  "updatedAt": "2026-12-10T22:43:30.779454+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -35,48 +35,48 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا",
+      "title": "علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKV0JPTm1jQjZ0TTZDS2xDRmRpMm5oY2QwMHlBeDhRalpaeHV4X2FHNHJXcW5aaVFtRmpIaVYyQTY5dDFNQWc?oc=5",
-      "published": "Wed, 09 Dec 2026 04:07:30 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1mUmhuYU9LYU9NZEtLbU9jNUpiSGM5dEJfa0RJTHRsRUFacjJ2VE1MWk56QmliSUpUb2lYN041Y0k?oc=5",
+      "published": "Thu, 10 Dec 2026 11:35:34 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا"
     },
     {
       "category": "technology",
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟",
+      "title": "في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQV0pHb0FpTkt2QW1ySlVOTHNBNWNBcTNySDIwUlRnc09ZOTU2RzNScWY1ZlA0RlIwMEVfNmFEQmpCSG9mMXFRLXpoQmxORmZIY2JUNmdsNmhJSTVaVThSR3NaUkhNUWJuSFJNbW9jWFZKa0tkNVhBMHVIZVdnTXlNZU5raFdSYkRncGI4UzZJY1loQXhzYlhnM2k3Uk1qNmRUTTRZMzU2VFB3LWN4LWZSZzZ5dDV1WGR0SExBak1BRmtDRmhNV0JzMDU3eGtKcURkTHRaV3k3dVYwMkNqQ1NYcFF3Tk1yVFVwdXA4aUtjQWI2bmFQN3NSMUx2VlZlY2lMWXBMejdZazNwR1pCQUx0d29CYmgzMXU4NDJPMlhhTHVEMC0wYktLT0pEWXpNRW9xM3BLUDBPbkZ1YjRRVmU2d1RCQ1FpYnJLUUMzSFc4cktZQQ?oc=5",
-      "published": "Thu, 03 Dec 2026 15:18:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOeHlMVHEyYVZHTnUyNXAzVEtWYVN5REdaYzNzTEZmU1E3WHp1MkF3ZXg4bXdMeWQ1MFpUUE02UGRJZ2JzRTJmNmlvVXV2bnlGMVYwWnBNRWZQRnlYOGd0M0prLTVwVlpFUTFpM1NJdVRDWFRrNW15OUpLOFZuWUF3SUZZdUQybVJib1NtY0ZUdVA4eG9HZkNoU2ZuMG1sQWVaRHlER3NCRGF1MnFsYjBHRkZyamVCRDFaQUtPYmxmT0VISFNIUHRCdlFjSmtkaXAyUHFlMkd0bzM4S0Fmam1KaF9rVHRrVk5xcnV1al9YVkZPeEdPV2JpZUVFU1VYOE43UW1zSWhzZXAxNU1EUzJaVzhpWVZVelJsMkItSEFvSDFvX3BtUngzLTRHTnJFMmFOQzJfRThxSDE2ajhjb0ZnSzl6bjJfSE5fRk4xS0MzWkthUU9JUDNCYQ?oc=5",
+      "published": "Wed, 09 Dec 2026 13:45:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: شركات الذكاء الاصطناعي تحذر من مخاطر تهدد التشفير.. لماذا يجب على العرب القلق؟"
+      "suggestedTitleAr": "خلف الخبر: في 5 ساعات.. الذكاء الاصطناعي يكشف عالما خفيا وراء نبتون"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "الاقتصاد المصري يستعد لمرحلة جديدة مع انتهاء برنامج صندوق النقد الدولي",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlU1STVFRlpPNDhYaGVVcHpOaVVZNS1IT3FndUhJMzk4UlVHR0NaR0RrcEJvZzZUWm1qb1E4ZktyNjRmYWJ1cmFDQTh4bDBFdmVSN0xXeDBQbkF1Ul9ETmJYQ0pTVDlNSnVaTEdLU1FkZjJFaTF5aVZ4V0ZjY3BCNjJFbll2aVhXUWNKcldMejJkWlhG?oc=5",
-      "published": "Sun, 06 Dec 2026 21:07:47 GMT",
+      "title": "صادرات الرقائق ترفع توقعات نمو اقتصاد كوريا الجنوبية",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNNlUwVU81Q0RuQjQ5S1QzNHlmNHdiMHZCY0t5dE5fWTBvOUY1SHp5UlZJSG5lTHA3bmZXMkpyUE9mOVJNN2xnTFhDeU9zS2FtWTRuQVk1R1RRN0lRRlFUbUN4M2t6bXZreHBYdWlXWjMzLVAyV0dDQkJKWnJuc2dVV2tVaHNDWDhMNWwzekFodkFmeGt6ajRxc3YzU1Y5aXNsY1FUbThyc25zZ1hLSUpON1JSSG1KOV9ITnRFOFlBSXU5YS12ang1b3RNMnpYemo4MzA0OW5HMWpfNjZsS19CdjUzWVVhLTR0b3lPZUVzU2VubDdwU0FBNlNVOUt0OTB3bUp3bThzZ29ybE9rekdqdkV3UVhtdVp4SjdhWkV6Qml6ek9CTmQ0TWo3Z0dLdERkczAyaXFMQUcxZHZLNUhXbkREQjNTWFNOMUs2aXdMUWlaaFhGcDZWYzZmM1FVbGpP?oc=5",
+      "published": "Sun, 06 Dec 2026 10:12:22 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الاقتصاد المصري يستعد لمرحلة جديدة مع انتهاء برنامج صندوق النقد الدولي"
+      "suggestedTitleAr": "خلف الخبر: صادرات الرقائق ترفع توقعات نمو اقتصاد كوريا الجنوبية"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "القوة الخاصة لأمن الطرق بمنطقة حائل تضبط مخالفاً لنظام البيئة",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2cGU4NmdEVHJYRkNvMVlSbkNDQm54Zi1HLUNPME1iY19ZMERXcVdsMDlLaTNab3pYMnVnQk1XMWJjWWJibDdwUmd3el96ZWthb05pRHZPNnFaSEZBUUF30gFUQVVfeXFMUFNhVU54OVB4S0hkZVFDUWZjbmRYNDBCWEU4MHhvOGUyR0R6QzVjVXU3YWJocHVXWThIM2t1WXZFY201dFhSekY4Tm9LQUhHbmo2dXJF?oc=5",
-      "published": "Tue, 08 Dec 2026 15:10:00 GMT",
+      "title": "بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ZEloOVBxbDJVSmpncWduX0xraEFaUFdINmhvYmNST091T0l4QlpOajk3dXJWYkYzbkUyb2tZWndETkxuT0E?oc=5",
+      "published": "Thu, 10 Dec 2026 14:09:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: القوة الخاصة لأمن الطرق بمنطقة حائل تضبط مخالفاً لنظام البيئة"
+      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء"
     },
     {
       "category": "society",
@@ -95,24 +95,24 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "وزير الثقافة يزور جامعة الرياض للفنون ويلتقي أعضاء هيئة تدريسها وطلابها",
-      "source": "جريدة المدينة",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jX0pxRmtZMkViYTJPdGR5RFRKOUZPNGxiM0x2dk5zTlB2b2NEWk5hbFhId1RPZ3hJQlJGN3RMWURIM05IU244ZGg2Z3lRTE9kbnNBYzhyRdIBV0FVX3lxTE9jX0pxRmtZMkViYTJPdGR5RFRKOUZPNGxiM0x2dk5zTlB2b2NEWk5hbFhId1RPZ3hJQlJGN3RMWURIM05IU244ZGg2Z3lRTE9kbnNBYzhyRQ?oc=5",
-      "published": "Tue, 08 Dec 2026 11:03:00 GMT",
+      "title": "ثقافي / سمو وزير الثقافة يلتقي نظيره السوري في الرياض",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oZDducTByU3Zidkl4NnZwdVpoeVN6YVFMTEp2VmNIZmNkQVBFQk9jRWpRRnFmZlZmY2x5X1NicDJtUUdKMlE?oc=5",
+      "published": "Thu, 10 Dec 2026 12:26:03 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزير الثقافة يزور جامعة الرياض للفنون ويلتقي أعضاء هيئة تدريسها وطلابها"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / سمو وزير الثقافة يلتقي نظيره السوري في الرياض"
     },
     {
       "category": "mystery",
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز الطائرة الماليزية يعود للواجهة.. بحث جديد في أعماق المحيط بعد 12 عاماً",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOUFZFMFBGSEJCeVY5SFlzZUlJM3hQaUlBVzlwcDI2YjRib1lRQ1ZVRG93SzhTVUVCaHlrSEtJVTZCajFwdlJtMHF6MFJjanYxOXZrVlFqRDdYWWppX2toTTRtOFRSbGtQZlZ2VTJWdXRvN05JM1FIUHpweGdiWUtrLWJueFNaMlFyaWtZeHM5RnU2Zk1YSFQ5T2JXT2FzV3Rob3hwQnFBU2xnaXlTVVlLaDdOdHdTNmxITU41ZlZtNkRRVlp2d2NyWHM0YmdJdWR4cExSTFh2VjI5M3pvSjdCdUxkbFRuVmppTTJoWVhhU09QMHJGMENXUzFwbS1IR09Ca2NNczFIOVNFRVlXeWRELWNDVHRmSUFMSUhLMW16RmpBR1JKaXIwbFVqRVRHYUxWZllfVGJCOVExc2NwZ3VMWXQ0bWJlMzNiRmNWUEFVQVIyc3RrVG1HMkNQclU5cEpmT3NjazBjZTFmOE5vTTJBcUFtMnZyR0pnUjRpWDhMM2d3emtrUjhMcHVkN0Q1WVhuTTN4a2JmWGREWHpZdmhGUHpPQmJjdHZRYWI2Vm1QSlNNa2I3ZDM5UEJLVXZPdGo1N3dYUUFwN3hjdmtMOWNiQVlsaDRyY096RnBuUjhSeWRRbUxUZXdqcS1LLVphVDRybUVOc3JBVjV0UjdSWm5VNzgzeWdwbTU5S2V1ZXp1ZF84NmlvMTRjUUNzSVBBX0hlWWhPZkh1RDJ0QlNmek5lMmo3MUJjcFgwTEg2cUVzR2szelV2SVM4LUFyMTRTQ0MtYnB1SzVDN0NVUXRPVFRwclZBemRzTi1BMEU3VHJ0ZlNBbW1RRk85YVltNHRwREI1UlNJMEtlZGQ0NFVjS0HSAY4FQVVfeXFMTlBWRTBQRkhCQnlWOUhZc2VJSTN4UGlJQVc5cHAyNmI0Ym9ZUUNWVURvd0s4U1VFQmh5a0hLSVU2QmoxcHZSbTBxejBSY2p2MTl2a1ZRakQ3WFlqaV9raE00bThUUmxrUGZWdlUyVnV0bzdOSTNRSFB6cHhnYllLay1ibnhTWjJRcmlrWXhzOUZ1NmZNWEhUOU9iV09hc1d0aG94cEJxQVNsZ2l5U1VZS2g3TnR3UzZsSE1ONWZWbTZEUVZadndjclhzNGJnSXVkeHBMUkxYdlYyOTN6b0o3QnVMZGxUblZqaU0yaFlYYVNPUDByRjBDV1MxcG0tSEdPQmtjTXMxSDlTRUVZV3lkRC1jQ1R0ZklBTElISzFtekZqQUdSSmlyMGxVakVUR2FMVmZZX1RiQjlRMXNjcGd1TFl0NG1iZTMzYkZjVlBBVUFSMnN0a1RtRzJDUHJVOXBKZk9zY2swY2UxZjhOb00yQXFBbTJ2ckdKZ1I0aVg4TDNnd3pra1I4THB1ZDdENVlYbk0zeGtiZlhkRFh6WXZoRlB6T0JiY3R2UWFiNlZtUEpTTWtiN2QzOVBCS1V2T3RqNTd3WFFBcDd4Y3ZrTDljYkFZbGg0cmNPekZwblI4UnlkUW1MVGV3anEtSy1aYVQ0cm1FTnNyQVY1dFI3UlpuVTc4M3lncG01OUtldWV6dWRfODZpbzE0Y1FDc0lQQV9IZVloT2ZIdUQydEJTZnpOZTJqNzFCY3BYMExINnFFc0drM3pVdklTOC1BcjE0U0NDLWJwdUs1QzdDVVF0T1RUcHJWQXpkc04tQTBFN1RydGZTQW1tUUZPOWFZbTR0cERCNVJTSTBLZWRkNDRVY0tB?oc=5",
-      "published": "Mon, 07 Dec 2026 19:20:00 GMT",
+      "title": "هل تدمر الثقوب السوداء المعلومات؟ لغز حير الفيزيائيين عقودا",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZXZzSFdCTFdnWXBsejUtZUlXbUszcjZGc2RrZjUyNDZhSGR2UlJnMEZXQk9Sbi04NjJSWDRwQ1h3Nm5lNGRyWDBZamV5MmQzMHZxdF9ES0lCazBzUHZnWWxYeGpmejNLd01tYUdNenI3bG9QUXdqTjdXMHpSMUNreDMyOGQ4SjAzaldSRVk1VnBhN1AtRVJfdjkxZFJkSHUyQjVlZy14Y2NLbTg2dWVqUnJnUFdueGZBdVpkcUhWd3ZTVFV0ekNkMFVtcG5NZTU4cTV0ZEdvai0yZFNPTURYQTJ4UTgtZlM4MnVzUFpYMDhlRHFvZVAxR2laMkptTVlFYXdORUxjRjNxVzBmdFRONi13eVhuaEhiejBBaXE0T1BBYWhYSUZ6Q0pXS09pRFNTV0drakdUUG5hcHNHV0UwWUk3UWRUWTRYMlNHdEQwdzV1WG1OZHc?oc=5",
+      "published": "Mon, 07 Dec 2026 18:59:41 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز الطائرة الماليزية يعود للواجهة.. بحث جديد في أعماق المحيط بعد 12 عاماً"
+      "suggestedTitleAr": "خلف الخبر: هل تدمر الثقوب السوداء المعلومات؟ لغز حير الفيزيائيين عقودا"
     },
     {
       "category": "space",
@@ -131,11 +131,23 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS1hoZ3I2Y1RTUkdlWkQtLUlBN2p6QmJvTzhJWjdtNVlQRXBfR0dZZ1hZSE91akg3TVlnekRjUEszb3RRY0tqcGFvSFJxRW5iSWJQN2IzcWh5cW1GVXVyeE5vWE1CRHJuVzdCQWk0YW5GaHNQdUVDTTNUOG1uaC1hY3RYMnlZOXpmSVdSay01LVg3bGdDaW5Wbk90R2dET2FvYTNRY3hBWEJXX1YwWkZSclpHd29ZbVhHOU5j?oc=5",
-      "published": "Wed, 09 Dec 2026 14:23:43 GMT",
-      "suggestedTitleEn": "Behind the story: WATCH: Rubio holds year-end news conference as U.S. tackles ongoing global crises",
+      "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ?oc=5",
+      "published": "Thu, 10 Dec 2026 22:19:36 GMT",
+      "suggestedTitleEn": "Behind the story: Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "history",
+      "categoryAr": "التاريخ والآثار",
+      "categoryEn": "History & archaeology",
+      "region": "global",
+      "title": "7 Incredible Archaeological Finds Unearthed in 2026",
+      "source": "History.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16QlloVGpCRmtYTWFoNDZtZGlaQTlYREZGTGFucUZPSWNzcXlpZnlTaUFDRDBNTl82M3JnWG1TQzdxcTJoZk5xQkc5em1vU0szbmxjZDNEcllpRHZGdzRmS1c0c2tSQ2xwcjl2akVR?oc=5",
+      "published": "Wed, 09 Dec 2026 16:28:41 GMT",
+      "suggestedTitleEn": "Behind the story: 7 Incredible Archaeological Finds Unearthed in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +155,23 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "New AI tool could accelerate discovery of treatments for complex diseases",
-      "source": "News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHVIUmJlRlhYR3JRclg5OUp3RGNNcGhFd0FBTW13UHVkbmFtRzVFMWRDZGVyOGdBYm93cDFVX0ZtVVlSR3dDNVBRcjBCWnlPT2V1azRyTTV5Szg4VThPaGxXLXluR0NPVzdrTTlaSHpNY0xRMjNROXY0OTlPZlp6eVFTYUJ5d2xXTGkzVFJneU5ONzJzMVlyVkJJT0Z1dTJnUmZGNmVjMGZOT0J2QmJqMDRnV1NsaEItakJhWHlB?oc=5",
-      "published": "Thu, 10 Dec 2026 02:29:00 GMT",
-      "suggestedTitleEn": "Behind the story: New AI tool could accelerate discovery of treatments for complex diseases",
+      "title": "The people behind the breakthroughs: Bringing biopharmaceutical innovation to life for state policymakers",
+      "source": "PhRMA",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOczh4Sy1MMEJHV2hHSUpGWm5tbkZMN0VrWXk3RENpcnJWN2JYN2hoOWU2SGlqbkNSbFlfYlpaaWR0RnNyT09McHhUX3lfSTNGQmVTNkstcllrX2g5NzAzQ1lISThOU2Zhc245OThZVjQ3MEo5SENwT2pIVE0tT1NHWGVnUGNtUXZSTE9pdG15Nm85NGVpa0N1RFFOejcyYjFqX29NTTE0alo0SXNMemxFTkZMUmQ4YklCakYzZ1lwTmlnZXR2bWc?oc=5",
+      "published": "Thu, 10 Dec 2026 17:05:41 GMT",
+      "suggestedTitleEn": "Behind the story: The people behind the breakthroughs: Bringing biopharmaceutical innovation to life for state policymakers",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "technology",
+      "categoryAr": "التقنية والذكاء الاصطناعي",
+      "categoryEn": "Technology & AI",
+      "region": "global",
+      "title": "Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnYyb3paeDNlcjF2ZDkzdFRrZjV0clNrRU1ZelAyMm5EZ3RrUUp6amhhYTczZTRxMzhoMG1pMnlxYkFHNmw1VHAwLUZpc1JDWFlyT0R1Wk80Zmk2c3FSaTlUNlQ0YXVuUjRyNkhTTGdOeEN5WVhUbDNES2JUVkF2cnNJVURaSEk?oc=5",
+      "published": "Thu, 10 Dec 2026 21:08:47 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial Intelligence In Fintech: US Legal And Regulatory Perspectives",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +179,23 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RM19SUkw0YXNpZ0hzSVlBaVRRUW1mbGFfOHBqakpxMUYzcW5yMDNmWmg1OThsQmZHYUVCZXhCdkRvU3hvS3RJdDM1b2RYUWdVN3RBQW5FdmhJM0k5LWxjQWk1aTg?oc=5",
-      "published": "Wed, 09 Dec 2026 22:26:52 GMT",
-      "suggestedTitleEn": "Behind the story: Hey, Kevin Warsh: Welcome to the tightrope economy!",
+      "title": "CNY Economy Poised for Uptick",
+      "source": "Oswego County Business Magazine",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kQ3c5dGFzVTRQTG93dDU2aFQyRHRyWlJWT3dBMlNOMk5KSmczMGppS204Tk5MeUZxU2pXNTk3cW5oWkhwTjgxSk4tM2pfamVWdVZVWXJiTFZ2bUYzVEVDdVNOT3NJbUl3WDI2Y3UxUXU?oc=5",
+      "published": "Thu, 10 Dec 2026 17:47:00 GMT",
+      "suggestedTitleEn": "Behind the story: CNY Economy Poised for Uptick",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "environment",
+      "categoryAr": "الطبيعة والبيئة",
+      "categoryEn": "Nature & environment",
+      "region": "global",
+      "title": "Environment & Resilience Summit North America explores how to design and deliver resilient infrastructure",
+      "source": "Environment Analyst",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVnMwSGdxaXBSRHU2T2FMdDJDM09LQ0VCd29SN043c1RDNWJkYkdMdGN2V2J4N2JwbE1mLUQyVkdUX05rZkJESV9SenhqYjNXVVd0U0tLS1JxUUVUQ1JkSmpZdW5VTVVvVkU4Zk9RbmpENTVCWXpsQXNzSTFIV3BfeWVJeWJWWjluOFFMdjRlRjBwM0RtaFRSZ2ltN2tSbmdGWmtRTVVlel9lMWp1eXFyNWxGWV9aZ0RfNlJNWFBIVGo5a2N4S0NXZjRVUTl4aWZwOHN3ampkbE1VVEFkRHFrZDk1cw?oc=5",
+      "published": "Thu, 10 Dec 2026 16:21:00 GMT",
+      "suggestedTitleEn": "Behind the story: Environment & Resilience Summit North America explores how to design and deliver resilient infrastructure",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "How psychology research is helping us evaluate unprecedented threats",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90MnN5eXBLTzh2T1VDYWlaWWFGWjdRMXM2aTU2RU1aY29qcm5YeHpPaDBGV1I5LVAwQ1RqZ3ZoS0hEbnZhaHhOekt0Sk5waXN5Q2lCZkx0TWRFSjVkTjZ4TUU4eVZCdDBhMlNMazNranBYeG5LX2c?oc=5",
-      "published": "Wed, 09 Dec 2026 18:20:04 GMT",
-      "suggestedTitleEn": "Behind the story: How psychology research is helping us evaluate unprecedented threats",
+      "title": "Renowned political scientist James L. Gibson joins Florida State University as Provost’s Research Professor of Political Science",
+      "source": "Florida State University News",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdU5fWkVfVWxKWEN3Z1VWY1FQd0lDejRZdXZQYV9wbFA2aTB0djhHMkRtclVuQmJjVU05SjYwcFlPQTVGaF9CVzRfSjZrQ0N2VnpvTTk0TVdQdHJlbC1BTGdXV1kycjllOXIwNlk3QklfV3VsYjNCNndrVUVaUHBEWEczZ1o2U2Zrd1c4eU5xemNtSW5jRlpqTUlOaFd6aVM5dWVYUDAyZTVqeXA5aGVhNVh6YjRjS09wd3lwRWtYalY4a2dXX2UwNkRxeW9OMzlvUXFHNmJXZEtQaDNPTzdyT1NsV0V2NjhGLS1uQkhrT1NUOTNaTFhsdVpObTJHUDI4QzJ1UExpTGlGeWw0?oc=5",
+      "published": "Thu, 10 Dec 2026 20:32:57 GMT",
+      "suggestedTitleEn": "Behind the story: Renowned political scientist James L. Gibson joins Florida State University as Provost’s Research Professor of Political Science",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "And the Emmy goes to: A documentary about Flagler College",
-      "source": "Jacksonville Today",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84dmQ3emVWUk1KM3Vhc2VsT2V2VlNqanZZUk5NR3lSdGpSOERBMFQwSEtGdHJmcW1DT3lVeVl6eXNBa1cwajBWN09Oc2JxLVlUc3gtZnlBTW5hb3laMmI0RW5ZMA?oc=5",
-      "published": "Wed, 09 Dec 2026 19:48:29 GMT",
-      "suggestedTitleEn": "Behind the story: And the Emmy goes to: A documentary about Flagler College",
+      "title": "Can a Jean-Michel Basquiat film make me rethink the artist?",
+      "source": "The Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd2hKSkR4SHNZTjZuMU5IenBoVk84SDVZdE5QaFBQdmgxeDBsVENwZ1hrc1ZWX25OZnR3blJzbmZudHJvWFBEaEJBWV91ZkpRMk50QlZiTnc3WC1TOGdFYWlXMGZpU2JiTHp2eHlfdjdTWHVHUERERkhMZXJMMkE4Z3hFWUFlaHQ1V2d0UW9pN3NHX3hKb0xlRE5xOE5wVlpZSGluVFdkV1JQaExhU251djYwVkZmUQ?oc=5",
+      "published": "Thu, 10 Dec 2026 22:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Can a Jean-Michel Basquiat film make me rethink the artist?",
       "suggestedTitleAr": ""
     },
     {
@@ -191,19 +227,25 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The best mystery novels of 2026",
-      "source": "Sun Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuRU5fQ0FqUEZlZXBxbXdqeWFSdzBqNkZla1pjeEkwVTJ2ano5cFpfcE9SZzA1dVVCTkRVQVR2X2NKR2pHS0tMZ29JaGFRX2dybXZrR2JfaUo5TVN5VFNDaTlZdnJGZnZzVzF4RjdYSTMtS0NIZHlteGxVS0M?oc=5",
-      "published": "Wed, 09 Dec 2026 19:49:30 GMT",
-      "suggestedTitleEn": "Behind the story: The best mystery novels of 2026",
+      "title": "DNA test unearths centuries-old family mystery",
+      "source": "Wylie News",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQm1PUDJ5dDNXdjFDN014ejJzOEhaZEJCUlBYMVNkRjNTQ3llUmhtN3FuWllfWDk2eVdZUU5EMTYyVGcyVXo1RUhWMXZ3VUpyNEFtTUxjREIzTExacUFIcGdJX3JfV2NJeFZKM3Z4UGRjOFhCSF9kUGlMUlp5ZHlLU1ZoMkpFWFU?oc=5",
+      "published": "Thu, 10 Dec 2026 14:58:39 GMT",
+      "suggestedTitleEn": "Behind the story: DNA test unearths centuries-old family mystery",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "space",
+      "categoryAr": "الفضاء",
+      "categoryEn": "Space",
+      "region": "global",
+      "title": "James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQanAyQlFNNnNjSk5RdE9tLTJiVGlMLTlaWVRCUXJNT19ncndBMkR4QkpiOThZZ0RTbGpTUGV6dDdMTHo4Q3BmOTJKN3lKMEZjZW4xNjduSjBTenVWLW83UkRDVHFWWXhTYkVuNnlrVUF6aUROZVdjQ0dINnFrRVdSekJqbjNvck5jTGx6RXdaTUxEaGRXVFFEZ0d3dk1DaFZHOWhCaHg0RDd5V2hBNnF6ODl2c1BjeDkwUC1jSlgyUFRUa19pRzNyVDFHTWVVY2RhSzZLUXJzUFBrMGwzQkJXZGtTT0l6cFJGNDIyVy16LXFIS3ZSWmhxT2RrMDVGb1RG?oc=5",
+      "published": "Thu, 10 Dec 2026 17:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: James Webb Space Telescope discovers some planets might flare like stars: 'We're seeing a lot of things that we've never seen before'",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/technology: HTTP Error 429: Too Many Requests",
-    "en/history: HTTP Error 429: Too Many Requests",
-    "en/technology: HTTP Error 429: Too Many Requests",
-    "en/environment: HTTP Error 429: Too Many Requests",
-    "en/space: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
