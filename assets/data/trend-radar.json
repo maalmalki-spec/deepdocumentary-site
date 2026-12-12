@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-11T15:06:21.811348+00:00",
+  "updatedAt": "2026-12-12T09:34:53.269688+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,36 +23,36 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "اكتشاف أثري.. أقدم استخدام معروف للبخور في العالم قبل 7 آلاف عام بالسعودية",
-      "source": "جريدة الوطن السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pVksyOHBFSFNSbmYwRExzZzNiam5LVm1BdDdHaXBjajE5TDhWaTR3OUZTejdHU0RWTFVLM0Q1SFJSTEc1MF9CaHRRNmlmb3NtOEtmNNIBWEFVX3lxTE9YajhnZUpMSzBUNUE1VzFzTXpWanlVZVVyOFVLMkpKM05iZnktVHlZNFh0V2stMGJBa1ctSjUxVHlqdExIN2hDRUJVcnlsZjctbWFsblRjbjI?oc=5",
-      "published": "Tue, 08 Dec 2026 07:41:00 GMT",
+      "title": "قوات الاحتلال تسعى لإخفاء آثار جرائم الإبادة في غزة —- الضفة الغربية: تصاعد عمليات الاستيلاء على الأراضي والهجمات على الخدمات",
+      "source": "Organisation of Islamic Cooperation — OIC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YOFBBSWU3UmFTX1pQQ25RNkUwZzRDU0VsU29zbktGbEdERDZobzRhNThwVjRUMjFYQTVyYzE1RUJDblBiRUQtZjliMmI?oc=5",
+      "published": "Mon, 07 Dec 2026 13:12:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اكتشاف أثري.. أقدم استخدام معروف للبخور في العالم قبل 7 آلاف عام بالسعودية"
+      "suggestedTitleAr": "خلف الخبر: قوات الاحتلال تسعى لإخفاء آثار جرائم الإبادة في غزة —- الضفة الغربية: تصاعد عمليات الاستيلاء على الأراضي والهجمات على الخدمات"
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا",
+      "title": "علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1mUmhuYU9LYU9NZEtLbU9jNUpiSGM5dEJfa0RJTHRsRUFacjJ2VE1MWk56QmliSUpUb2lYN041Y0k?oc=5",
-      "published": "Thu, 10 Dec 2026 11:35:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKV0JPTm1jQjZ0TTZDS2xDRmRpMm5oY2QwMHlBeDhRalpaeHV4X2FHNHJXcW5aaVFtRmpIaVYyQTY5dDFNQWc?oc=5",
+      "published": "Wed, 09 Dec 2026 04:07:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / المنتخب السعودي للعلوم يحصد ثلاث ميداليات برونزية في أولمبياد العلوم الدولي للناشئين ببلغاريا"
     },
     {
       "category": "technology",
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sdHhtMEtqNzFoSy1ZQWxXQjlTVlVpWkpzSjYtWHlabUVZN1lXdmdndndHdDdLUjU3eTlSVFk4RU54MkN6eUVrQ3dKWUFYWjZGalNTUHNSemZoNDhZR3c?oc=5",
-      "published": "Sun, 06 Dec 2026 08:19:44 GMT",
+      "title": "هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVEY4WW1uWWpMVHZ2SnQwUVJCOTdjWVFwVmxKS3dId19fZHlodzNPTXBnTWstQ3d5M0tmMDg4MldIakV2SzZ5aThmOEhYNjllY2ZLc2JILVNuZ1VhNkRMMnBUcGhDdzZOMEZrUUJqTkp3LWNZdFVQaTdjemx3bURmOXh4WVF1a2RDZlZCck9YSXF1NklLRXp1ZVJPVTNhLTNzd1FPTzZ1ZVE3elc0R2IySjhiSjh4c1dWMnFaUHpUakN3TU1iZ3gxUEt0T2Z3NkllT056dzlJNUlrbzAzanUxWEp0aXZVcnVkcW9SV1lOSERkd2hvd2tZWm9UaldNSnRydFJ1aE1FeU1EamUzeW1VaVQ5Vy1pUDZza0xwV2JHUG16VjJNbG9JWEVrd3pfRm9LeHl0NXljT2lCcl8tay03MVdPbGJIUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 07:43:56 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ترند الفواكه بالذكاء الاصطناعي: لماذا نتابع مسلسلات أبطالها من الفراولة والموز؟"
+      "suggestedTitleAr": "خلف الخبر: هل يمنح الذكاء الاصطناعي صغار المستثمرين فرصة لمنافسة \"الهوامير\"؟"
     },
     {
       "category": "economy",
@@ -71,24 +71,24 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء",
+      "title": "بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\"",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ZEloOVBxbDJVSmpncWduX0xraEFaUFdINmhvYmNST091T0l4QlpOajk3dXJWYkYzbkUyb2tZWndETkxuT0E?oc=5",
-      "published": "Thu, 10 Dec 2026 16:09:28 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1idFd6dXBaTmVHMW5qblY1SzFnakZISEhBV3djUVVNU01uQ1RTdnFNRUN4M1lwcmt2czFRd2dwQ2V0d1U4ZVE?oc=5",
+      "published": "Wed, 09 Dec 2026 13:54:06 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء"
+      "suggestedTitleAr": "خلف الخبر: بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\""
     },
     {
       "category": "society",
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "وزير خارجية النرويج للجزيرة: عجز المجتمع الدولي تجاه غزة أمر مخزٍ",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOcFJyelVHclBVYU4xSjI0blFseHhtS0RPSk5MZGhhd055b2h4YXFWTXU5b3dFSTZmSkxlVjNOQWJXZk5GRTBqSVBJTDUxZUJIN1JMU09jZ1lFQUU1R1hGTDJfMUUxUnByaGRkT1J0ZjNLSHJmOUk5Q3lUTlZYaHJ0RlMydlphMXdxM3BQbERaOUgzRHV2UFBaV0paX0pJNGlNZFB2ZDRCUHBpX1ZZVUpaUW1naklVX1JURzNOLWJjbGpmdnZPYkFjeTZHNUNPQnk5Y1c4RzFpQ0llekdLV0p5emFwS0xCbW5DRzRxTWY2U1lBd1NVU05xNkFXbHpkTGhtMEttM1JQd1NWazc5Q0FxbXJpQ1J0c2FCcXhQS0U4QW55Rktfa2R6VUZ1aEhFQVNPSURjSl9n?oc=5",
-      "published": "Sun, 06 Dec 2026 17:27:47 GMT",
+      "title": "مجلة «المجتمع» الكويتية... نهاية نصف قرن من خدمة «الإخوان»",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQRy1RYzF1MG9CZ0NGUFNJaDNCYXRMRFZrS2FpRTZmQzBrWDlweGJQbFJKeEItYWUyZ093UVpfTUNGOGppWXUxbnplV3BoMm1rV2cxVUJRZEN3Szd0dHJIejdwVWdfOFR4YTJ0X0ZJY1AtOVdQNW9WUGk2Z1FfeEdUY2JDVUNTNlFYaXVfWjFZOFlXSXhwRzh1WmtZZ21sREtpaGVJUVpZMWg4ZDAwemdadEx3RnRZZ0s5XzJ3Nk9FREpCT0lJajYwOVFaWTNVNnlJVXVsN3l6dGlwRU5VcjBKelJsTVhWaXlpMVV6a09fSWw0c29xUEYtdVNTRG9BUTdnRURuYWlRVFhTMGJQXzI4a25TRThKTWxTTDZaSGJYZ2lvYnl3N09OcEpzdmhNekFXWjBPc0xJRGlCdElJVmJ2eEIweVdDSVFQRWdfY3ZjQjBYeEJWUko2ZkpMeUtQQzhNWmtEZ1VfcjM5QWRQSGY2Tjk4a05uYVZfeW94b0JXYTFDaGpwOU0zQTBHMUI3bWNTeDdneF9hMUVKTUx6aWl2ZzQxeWZXcnF2cUthVl9OU1lDN3ZoN2lPVmp6VTJLYUtEYlFoNFNJd0ZXVzJ2TFUwTHdVcWZFd0hSdFE1SlZJVklGS09LNVV5UUJtMmRoUTBzVkV6NHdBLWhLNnVTdWtZdFk1N3NiWHQwbE90eGxxRzdnLU8tcVpBYVprc0xVeTg?oc=5",
+      "published": "Fri, 11 Dec 2026 13:38:49 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزير خارجية النرويج للجزيرة: عجز المجتمع الدولي تجاه غزة أمر مخزٍ"
+      "suggestedTitleAr": "خلف الخبر: مجلة «المجتمع» الكويتية... نهاية نصف قرن من خدمة «الإخوان»"
     },
     {
       "category": "culture",
@@ -97,7 +97,7 @@
       "region": "arab",
       "title": "الثقافة السعودية تطلق الدورة الثانية من برنامج المنح البحثية",
       "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNRVhOTlpFeXRBd1AyWTEtZE1iS0ZvajJJSExfcmV6LV9rR3lfdHZKcF9fQWIyS1BLR1BIUVJTYklqTk5lUDFZQzFScmdOQlNrUnlNYUV2RVRoX1poUGZXXzhoOEQ0TjFlTTRibXVoYnNtYm1mcTh5SnRSODlBSWEtM2RDUWVLbWlKaHZyRTdUSWJZVXNGZThYNk44VlkxaE1NM2tQOXhZVmhTZG8xZTl4YXZBd29WcS1nN0ZJOTdJSTBNOTh3SnZ3cUFzTVNhMEJTWG4wOVh4bE5HNG1FZVd0YmVWM2NsNHJJdi1ZQ3VqWkFzSUtvRDN3UlMzb2VJeXZPZVJHcmp4MmQ2ek5jYkFNbHBNeDBwTktMMjgtTktFM2ZabFJYczBsZURPOUltcUNBd2JiOERLVTRBQndqb0E4Rmx0M1I3RzZSRDN5ckctcVBMQU9CUEI1YlpPTk0wempmejAzb1dtdGJoXzV6Wm81WHJLTTZWMXJRTGVhclV1QkJTcDdlU2k2ZVNOS1l5WkxlOEVUQ3ZtSURZY1Z5eGRhSkpiQkhSSWpuZWpJeUlTT1lRaFZCN2tDeU5ZY0NYUlREOTk3SFIxOEF0OThnZXFpN2pzVVZEXzA3b3ZIRWotdmIyN3dtVmxkb1YwVFJjNjdUX1NydVZTZ19QSlZsdFhvZWhORnBwbkc3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxNRVhOTlpFeXRBd1AyWTEtZE1iS0ZvajJJSExfcmV6LV9rR3lfdHZKcF9fQWIyS1BLR1BIUVJTYklqTk5lUDFZQzFScmdOQlNrUnlNYUV2RVRoX1poUGZXXzhoOEQ0TjFlTTRibXVoYnNtYm1mcTh5SnRSODlBSWEtM2RDUWVLbWlKaHZyRTdUSWJZVXNGZThYNk44VlkxaE1NM2tQOXhZVmhTZG8xZTl4YXZBd29WcS1nN0ZJOTdJSTBNOTh3SnZ3cUFzTVNhMEJTWG4wOVh4bE5HNG1FZVd0YmVWM2NsNHJJdi1ZQ3VqWkFzSUtvRDN3UlMzb2VJeXZPZVJHcmp4MmQ2ek5jYkFNbHBNeDBwTktMMjgtTktFM2ZabFJYczBsZURPOUltcUNBd2JiOERLVTRBQndqb0E4Rmx0M1I3RzZSRDN5ckctcVBMQU9CUEI1YlpPTk0wempmejAzb1dtdGJoXzV6Wm81WHJLTTZWMXJRTGVhclV1QkJTcDdlU2k2ZVNOS1l5WkxlOEVUQ3ZtSURZY1Z5eGRhSkpiQkhSSWpuZWpJeUlTT1lRaFZCN2tDeU5ZY0NYUlREOTk3SFIxOEF0OThnZXFpN2pzVVZEXzA3b3ZIRWotdmIyN3dtVmxkb1YwVFJjNjdUX1NydVZTZ19QSlZsdFhvZWhORnBwbkc30gGOBEFVX3lxTE9GLXlfTDRraGNnN3NkdlllM0pzUVA1Q2pWR1JxRW1GZzN1U29RZWlZbjN1SEtISkttRmlVcGMzbmhDN3NTZzJvZGNQNFhteWpQVDhoUDBLcGdxd3dQeGRDT2pOaHc0eXpMNEs2R1hYN2J3ZWNuSEpCSXY4cl9xbTRKdWJTd0I0MmpjQUItM3BPTzUwTXotZFZWaC0wLVdJZ1ktSG5WQlFiRkJGQUZUT1I3bEZOVkJTeHlma1ZiNGVycG1FNWV0ajRZVEZQdDg1RGVJYzNIeXdKVGlGUGk1ck9kT1dpZlNpY3hyVW1kc0E0bjFwckZfN1hweTkybWZ5c1RyVWQ4Z2hDTWloc0hYMTFodTZCNXdOWFFRUm92NmJ3SVRTVy1menZmSzE0VjR3RlBtMHpuM3VYTjhoeGZtdWQzRFllZllMcDdQaVdFRHRidmtJNlJ2NnJNSWpmQXZKUzBub2dLY2tOeTRhRWhWN2J3T1NqNUZCdHJvTThETmlFREw0SDZFbnpVdURkV0lLQXM4dHN2MnVMUGRmVU5rNGM1eEtEcWJUekc2ckJxdzF6UjQ4c3NzTmFOOG5fSGhlUGlNNy1hVlctSHNhbkVOTVJFOGNNVlZEODRUa2xCLUJCbF9qT29venBTckMtTTN1VjkwVUFyTk5lNFhHeWQ2UEp5TEU3Q041cTJSOXVtVGc?oc=5",
       "published": "Thu, 10 Dec 2026 14:03:00 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: الثقافة السعودية تطلق الدورة الثانية من برنامج المنح البحثية"
@@ -122,7 +122,7 @@
       "title": "علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي",
       "source": "وكالة الأنباء السعودية",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BZU12WEdmYnM2V3BiN19NNGM1Ynh0SHdRd1RPTzR4VER4RVZiVEtjYjkzS2pfTEVIaVdlWFRVbTVBMVVSNkE?oc=5",
-      "published": "Thu, 10 Dec 2026 18:50:57 GMT",
+      "published": "Thu, 10 Dec 2026 23:50:57 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي"
     },
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXhURkh5UV9Oa3ZkTVlVQS1hVjU2d093Z0ZfaVFCT2lWVVp5OHNWaTdKSFBCTkhnWXpLOFZkZ2tpQWZ1dGhkOGVXcWtJZnlwNGVKVDlvc0haaGdQenoyUmxnWUN1UUgzUzJILWdiZlZVRm9CZjNSS0JjNTliOHZKbnExeDFrcDN3dnJKR3FTUGlaYkZFczZ4YXlyc9IBoAFBVV95cUxPd0VWTklWMERHS2M1ZUhSSFpJZUMwcE44TnRsNUNKbGJRWDlMckdjMzJVdXdpZ1VrSXJWZ08wSWxadmZYM3JPU1N1Ti00dVExRnJZeGRDYVBQQk9heURISUlFSllSdkhIRk9HMm90NWFsN1dKaWllUHFoYmVsQUo1Wnljc18tNURqeHh4cGJlc0lOVjYyeVV4cWZsbVhRcE9H?oc=5",
-      "published": "Fri, 11 Dec 2026 13:18:45 GMT",
-      "suggestedTitleEn": "Behind the story: World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fZWgwY2pwUWlkd0dkWldmajNjSGE0OGFNT2IxdHZvMDU1a21OZHlfRU5iWDZUclJYdjlsQVpjcVY3d3h0a1ZJeHliNGY0M1p6SjRDcHRITGhKaVk?oc=5",
+      "published": "Sat, 12 Dec 2026 06:02:14 GMT",
+      "suggestedTitleEn": "Behind the story: Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "7 Incredible Archaeological Finds Unearthed in 2026",
-      "source": "History.com",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16QlloVGpCRmtYTWFoNDZtZGlaQTlYREZGTGFucUZPSWNzcXlpZnlTaUFDRDBNTl82M3JnWG1TQzdxcTJoZk5xQkc5em1vU0szbmxjZDNEcllpRHZGdzRmS1c0c2tSQ2xwcjl2akVR?oc=5",
-      "published": "Wed, 09 Dec 2026 16:28:41 GMT",
-      "suggestedTitleEn": "Behind the story: 7 Incredible Archaeological Finds Unearthed in 2026",
+      "title": "Exploring Madagascar’s Untold Past",
+      "source": "Archaeology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
+      "published": "Sat, 12 Dec 2026 09:32:47 GMT",
+      "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Two UT Southwestern scientists named to National Academy of Inventors | Newswise",
-      "source": "Newswise",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUms4NGpXZXpRMEliTHAyYUJja2xxRXlyTUJKRmlURThnRFB6a1daVWIzc0xuVnZOVnhtVjZTdXdSZXAteVJ2dTVHbUd0N21id3NEYjNqRTlIRUtkMWVnWjNKWlNHT21VcU9Ia1hRZ1BtZHhGOUZoZHVnS0pTTGMxLUs4MUhqSzRvR09hVTV5NGVacHBIcTFSTzFRNE5oanhqTTJlWFZ30gGmAUFVX3lxTE9Sazg0aldlelEwSWJMcDJhQmNrbHFFeXJNQkpGaVRFOGdEUHprV1pVYjNzTG5Wdk5WeG1WNlN1d1JlcC15UnZ1NUdtR3Q3bWJ3c0RiM2pFOUhFS2QxZWdaM0paU0dPbVVxT0hrWFFnUG1keEY5RmhkdWdLSlNMYzEtSzgxSGpLNG9HT2FVNXk0ZVpwcEhxMVJPMVE0TmhqeGpNMmVYVnc?oc=5",
-      "published": "Fri, 11 Dec 2026 14:50:00 GMT",
-      "suggestedTitleEn": "Behind the story: Two UT Southwestern scientists named to National Academy of Inventors | Newswise",
+      "title": "How To Accelerate Drug Discovery for Rare Diseases",
+      "source": "Harvard Medicine Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEZuZ002b2diNXhWMjlaWTRobUtkQjMwbW1YQzgzS1NubmpHa0tQSWJneGNfM1ptV1NTQUtNb29hb3FhNXRpMkJTOURVUFhaME05OTllbi1FRXlvT21SeDVmUUR6Z0FOV3Z1SnctQkI4bjdiQzNqV2k3Tnl3d3BYUkhMeDlWNklpREhIS0pn?oc=5",
+      "published": "Fri, 11 Dec 2026 17:05:57 GMT",
+      "suggestedTitleEn": "Behind the story: How To Accelerate Drug Discovery for Rare Diseases",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program",
-      "source": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTkkwbW1pa25mS2NrSXZyY1dhWnRuZHAzUVhQY09ZSDBHMEtpUkM3UGE4ZDBjb1NpZW1GWHQyWlo1THdSLTNoaG1kZHdETlVSVFBiUExZdnhUM281dEhaTk9aejJJVmt4V0dIWFJPaHo3WERpTGxKcF9BMVdaMDJqSnZIRGkyWDZiODh0NEFwRUh5TlQzVjlRc2xDLWVUdHp3T1RQQm1DblFtZ1hScm43eUVDbjhVRktzU2c?oc=5",
-      "published": "Fri, 11 Dec 2026 12:39:00 GMT",
-      "suggestedTitleEn": "Behind the story: Artificial Intelligence Technology Solutions Inc. Subsidiary Robotic Assistance Devices Launches Security Cost Review Program",
+      "title": "The future of work: The human advantage",
+      "source": "Harvard Kennedy School",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZjZIZy05NlkxcGt4eG1OMGFBOXFySERFMVdpdDRzbjBBUlVvLTZRQjJNTE5IMmJNMmRNYWtoUUVBY2ZRTkFwbnB4T0k5Y0kzOWV6dlFzN2NPNkY0aXhKbmhMQkdWenZTTm5FcVY2TUdDVHI5TUxKc3RGWHpsZw?oc=5",
+      "published": "Sat, 12 Dec 2026 00:22:04 GMT",
+      "suggestedTitleEn": "Behind the story: The future of work: The human advantage",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Iowa Economy recap: AI, earnings fuel stock market optimism",
-      "source": "Business Record",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHFPbjZ4ajkyVHRmcmF3UTduSFFqd1lRaUhOQ2Y1Ukh3SFU1bXM2WmR2bkZCVUppV2I4eXpnTEdmTTdWWkNCZG1BRFlMTE5ZMHIyRkVaNm55eTczWjFxS19neFpYRjZTd0psdWtKWmJQVlRXLTgxVnBMVGNlYV9qM3VkempXejQ5cHVTdnZfYlQ3ZTg?oc=5",
-      "published": "Fri, 11 Dec 2026 12:04:43 GMT",
-      "suggestedTitleEn": "Behind the story: Iowa Economy recap: AI, earnings fuel stock market optimism",
+      "title": "Back to Business: Development, art, steady visitation define Jackson Hole economy in 2026",
+      "source": "Jackson Hole Community Radio",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWlNb0ZTdExWYl8wQWlKN09TWmh5UFBPbi10cHFNZ2tIbHJQU1NuZmwwN0hlOXlOTGtZdC1ScmRYRmtzSTZXcXBKM1dPbVF1NEJ0WjRPY0xoNXhJU095WkNYem5wVEJBVjhnOEhaSUVaVDRPblBOaHZRbFp3UDdDWXdYUkxoR2FGMGNFeE9rTmZDVFRzNC1zSG9TM2djbHpMZ3ZMWFNxcHZlZUE?oc=5",
+      "published": "Sat, 12 Dec 2026 00:03:21 GMT",
+      "suggestedTitleEn": "Behind the story: Back to Business: Development, art, steady visitation define Jackson Hole economy in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "How young people with cancer use TikTok to share their experience",
-      "source": "Universitat Oberta de Catalunya (UOC)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMGs4SDh3TmZjc0hvNmpmU2VWVFIzQUppRklvaVh1VjFRc042LXc5dUp2LVhKYVp5U1pQZjdjTlM3ZVZRQ19pWEJ1dkFZSWFPb0RlaWlzbFZJR0ZxcGw1c1hPOExRV3NoOE1pLXRkNzJIcmJZeVFHUlVaX1AxV2FaWWxB?oc=5",
-      "published": "Fri, 11 Dec 2026 12:10:32 GMT",
-      "suggestedTitleEn": "Behind the story: How young people with cancer use TikTok to share their experience",
+      "title": "New College Outstanding Graduate hopes to help others find their 'good life' through positive psychology",
+      "source": "ASU News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcFl2NklNME9lUkFtZnkyT2Z2XzUyUnFmLUNBbnJ5NGRnZ29MNmlpaGxDc0R4cXhFbnpYS19FTmxCV3lGbDBrWU5DRzNwc2VMWE9SX3IxOVFWY256SFp2OFZxTTU2TnZCaXl2MnRSMEo1ZVNKRVRCS3VQdVEyM1pzN1RoSXhPZDFpWjhPYWZJSUJGbjNBeU1kWkx0a1JIbWtwVWYyUnRUdlpWbWFla0NKbHBJdy1qSWc?oc=5",
+      "published": "Fri, 11 Dec 2026 18:47:59 GMT",
+      "suggestedTitleEn": "Behind the story: New College Outstanding Graduate hopes to help others find their 'good life' through positive psychology",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "In a disappointing year for Hollywood, international films are the best of 2026",
-      "source": "KPBS",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbE9UMG5jLVVLa2JiRUM3RDZtRmRLclIwaU9TUlQtRUV0UnB3Q0VjMmZGbTlQMllBMUdUVURzaXBCd1ZiTXVZVHF6Q1Z3Q3RqUWJhdmRjX0JFWG9La1hVdTQwblJOTVdlYkFyRXE3dS1QTk9hdlFSbjFTTHBUazRsZjRNamRaenA4QUljLVg2Y1FiZmItUEZfd3pmbG55RGVINGctc2JEQW1nNFZ1S2ZxcjVzN1E1cVdNMW9fWUwtVzl0d0xMai1j?oc=5",
-      "published": "Fri, 11 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: In a disappointing year for Hollywood, international films are the best of 2026",
+      "title": "UCLA Film & Television Archive presents free winter 2027 programs",
+      "source": "Newsroom | UCLA",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZkZEZTNIWFdNeFZFYVloTDZwRS1FOEtWc2g1WE1nT3NWOEJEUFFMRHh4a3plRGlFVmxfam5ndVFGRFdETUhBVW15OVNKakZyNzZxZV9hMUQxQ0ZWU2tVMXZ5QzREeTRfMDc5c3ZxVDdzaUR6UVRRQmo2U1RYUGRfTjZDYmJfMjZvRXczMjBPOVVzbHhfU1hGdm1tVUJWMEU?oc=5",
+      "published": "Sat, 12 Dec 2026 01:44:59 GMT",
+      "suggestedTitleEn": "Behind the story: UCLA Film & Television Archive presents free winter 2027 programs",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Guilbert Heard Thomas: Investigators solve nearly century-old cold case involving missing Bay Area mapmaker",
-      "source": "ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUVWUXRZWlpDaVZiNzFYRFhJT1hkUmxIQldWQVBlQUgwSGFTc1VNTTFnRFVkbmNPOG41NlZfTVpmMXRMT0NlVEpmZ1ZtMUNybUpkSE1jdmlHTmdXSTNDWXc4OXNBSEZHVTBHLWduUmxrV292bEtsQnpYNlp4dkowQjZ1ZHItUGZZcnJVLWxja05zN0FDR1laaU54VmtKc0JTSVB0eFVzbUd3STlrSldIckVFUV9vZTVreDZQc091SElXc3J2bmVHMGx3NVJMdWZC0gHWAUFVX3lxTE84dFAycV9nNzY3ZDhpeXEzNFFkSWd0Z1ZydVdDaTVlRjZISHNISnRWcU5QR0F6UzJ3WHJMcklKMU8wUXNkdDRvenQ5dldScm1lRXVseGVNeWwyNF9heS1QZVU1QmpQUDd2RnhRbGlpdU1XVDJRUkxGdnJaYUNaME5DRmxILXJuV2VpakpnRllEbkZkQk15MmJUMFdkMjFhZ0hQU2NSMG1veVJkcmdIcTZJS3hjOFVibG5XZ1FCYkI5a3kwRTh5OGNxTW5kdzA0QVNBcWJJMEE?oc=5",
-      "published": "Thu, 10 Dec 2026 21:35:47 GMT",
-      "suggestedTitleEn": "Behind the story: Guilbert Heard Thomas: Investigators solve nearly century-old cold case involving missing Bay Area mapmaker",
+      "title": "Do Government Assassins Really Exist? | Relaxing Mysteries for Sleep",
+      "source": "YouTube",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qVDRZMl9YX1dDcUVNZ3NYNEJoN3E0bVhtYVlQb0UtalczY3FrVmhoVVY0TWtPZU93dnRVOFhwUVZxQQ?oc=5",
+      "published": "Sat, 12 Dec 2026 01:00:07 GMT",
+      "suggestedTitleEn": "Behind the story: Do Government Assassins Really Exist? | Relaxing Mysteries for Sleep",
       "suggestedTitleAr": ""
     },
     {
@@ -239,17 +239,13 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "title": "Astronomers discover the first known “disappearing planet”",
       "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nUVZYUUowZU91bkV2QW5kcm9zd094U1lWUTJmbWs0WE55VXZzZ0tSX1Q1eEw4ZlRUOEVCOEExbzVFd3hjR2E3S045LWJLZlpydkZSY3NkaFYzVExwczVBN1pxelh2cVhMUERlSTlxNA?oc=5",
-      "published": "Fri, 11 Dec 2026 11:20:13 GMT",
-      "suggestedTitleEn": "Behind the story: Earth may owe its existence to giant magnetic storms on dying stars",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SY1ZYWkYwekhrbDREQzZjMWM4VW5oR2JENWlJc3VSenloOXg2dUNYRWZPTFM4RWFRdDNzcnY4X3VoelJPNWJWdEZKeXZYWEpoQVpkLVZhRWJYbU1kMjdDcFM3cGNrSGQ1THFEbTFjQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 12:53:31 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover the first known “disappearing planet”",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/history: HTTP Error 429: Too Many Requests",
-    "ar/space: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
