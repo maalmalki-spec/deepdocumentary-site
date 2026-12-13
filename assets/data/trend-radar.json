@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-13T04:26:38.017085+00:00",
+  "updatedAt": "2026-12-13T21:36:11.337881+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم",
+      "title": "السعودية.. الداخلية تعلن إعدام مواطن بالمنطقة الشرقية وتكشف عن جرائمه",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFpYSTZfOVBBTnptUVpNcHk3bzJPbXoxenJabWtTMjlYZk1Ha3RCcXduRVlNSDF5U2JTRHRpRUpUbi1OVlAwaHBQdHU2YmM4NHVEcXQxajY5R3diQ0JJM2tsOTd5dDg0eVFhN3h1ZUVwTWhjaWF2dEtta0M3UEJibXVuZjZ2RkR5Mlg1NzFuMEw2V3RieHRtSG0zNG1DQndSZVF1TTA3NzhPN0I4RE9KOGJsZjNNeXVLZDh0ekVIeWk5cjIySFZ2TA?oc=5",
-      "published": "Wed, 09 Dec 2026 02:09:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSko3dVhfQS1aLWFZYWlrNFhVY2o5NGd6bE9sMWJGYS1hWURBV1k3cXNURFhtNThJbUNHRkl3aW0ya3N2b3lPcHIyX1BkZW1KQW8tS2VFLXRmcmR4NG9FajZabjN3dGpfcHBoSUNXR3FET1FER1NqejB6VkRDeUFISTgzcmdtVzBKOFltOHpUMkt6d1pLOHJrTnpNT2NoWmpndUJV?oc=5",
+      "published": "Sun, 13 Dec 2026 09:50:24 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم"
+      "suggestedTitleAr": "خلف الخبر: السعودية.. الداخلية تعلن إعدام مواطن بالمنطقة الشرقية وتكشف عن جرائمه"
     },
     {
       "category": "history",
@@ -59,24 +59,24 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "الاقتصاد المصري يستعد لمرحلة جديدة مع انتهاء برنامج صندوق النقد الدولي",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVlU1STVFRlpPNDhYaGVVcHpOaVVZNS1IT3FndUhJMzk4UlVHR0NaR0RrcEJvZzZUWm1qb1E4ZktyNjRmYWJ1cmFDQTh4bDBFdmVSN0xXeDBQbkF1Ul9ETmJYQ0pTVDlNSnVaTEdLU1FkZjJFaTF5aVZ4V0ZjY3BCNjJFbll2aVhXUWNKcldMejJkWlhG?oc=5",
-      "published": "Sun, 06 Dec 2026 21:07:47 GMT",
+      "title": "اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟",
+      "source": "الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPdHhpaWhRNkRMSlJ3a0xIcXRYX2NQRVFNWXc4dGpJQjNia1FmUHo2cTF4SjFxTmV6Y0cxRWM0bjg4ODVyR2NGTkl3YzlSNndOd0xZaXE1NHh0eUhpaWVNbElZb3NOWEhsUmZzU0FVeHUtbnp0emQyNVc4V1I2Mkw2SFl3WHJoSzMxWEp1RS1zODNEQXUtcWtnN0M2dHRYbXRFby0tdk42T0tHRGc3d3J2OWZuWkIwVlU5enB2OS1mQU9yeGJjY0JHRkFBZzN2VUtoaFlFcHpiaUlwUEpYb0FaN1N3Zl9QU0ViLTdMS1ZWemhVWllaaWNtU3B1cWtybmFsMFExM2U4UmlEbzNjb0Z2NkxuVEx2YzRuYlJlVm5waF9uY0M3eEc0clJZNV9PcF8zX2NjZUlQUHFrZndaQlRtbktqcUlsbHpxN3gxMG1yVm5lN3NqeF8zVWVCSEs0RkQyRDBfY2FmQjdTMVotOEx1ek9ickhGNXl4U3JtNnhQQzBXOEwySzJHUEFRNU9XZ2JHUnN3U3o3X1dkRGZNRW54UUFTMjdYc0FtMWpyNmtaWjdDekFOQzN5cFRTamZ5VTZiekJ4RTZCUmxnQ2psREJ2ag?oc=5",
+      "published": "Sun, 13 Dec 2026 12:55:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الاقتصاد المصري يستعد لمرحلة جديدة مع انتهاء برنامج صندوق النقد الدولي"
+      "suggestedTitleAr": "خلف الخبر: اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\"",
+      "title": "بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1idFd6dXBaTmVHMW5qblY1SzFnakZISEhBV3djUVVNU01uQ1RTdnFNRUN4M1lwcmt2czFRd2dwQ2V0d1U4ZVE?oc=5",
-      "published": "Wed, 09 Dec 2026 13:54:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB3ZEloOVBxbDJVSmpncWduX0xraEFaUFdINmhvYmNST091T0l4QlpOajk3dXJWYkYzbkUyb2tZWndETkxuT0E?oc=5",
+      "published": "Thu, 10 Dec 2026 16:09:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\""
+      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تُطلق حملة \"حلّ الشتاء\" لتعزيز الوعي بأهمية السلوكيات البيئية المستدامة تزامنًا مع بدء موسم الشتاء"
     },
     {
       "category": "society",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "برئاسة وزير الثقافة.. لجنة الثقافة السعودية الهيلينية تعقد اجتماعها في أثينا",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZY3hfaEVMWmdyX2tDbEJrN0JmOThuSU1kVWxHUVVyNWRkVTgwcHE1eExsZWFuMnd4Qlh5WjVGS25Kejg2ZDNaLWRxRVZVa1I4Ync?oc=5",
-      "published": "Sat, 12 Dec 2026 15:01:00 GMT",
+      "title": "ثقافي / سمو وزير الثقافة يلتقي نظيره السوري في الرياض",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oZDducTByU3Zidkl4NnZwdVpoeVN6YVFMTEp2VmNIZmNkQVBFQk9jRWpRRnFmZlZmY2x5X1NicDJtUUdKMlE?oc=5",
+      "published": "Thu, 10 Dec 2026 12:26:03 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: برئاسة وزير الثقافة.. لجنة الثقافة السعودية الهيلينية تعقد اجتماعها في أثينا"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / سمو وزير الثقافة يلتقي نظيره السوري في الرياض"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Iran War Could Usher in a New Energy World Order",
+      "title": "Me, Svalbard and the World’s Last Seeds",
       "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-      "published": "Sat, 12 Dec 2026 10:01:04 GMT",
-      "suggestedTitleEn": "Behind the story: Iran War Could Usher in a New Energy World Order",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QVUxzVks0RDRvR1RUaVdfNHVfUk9pVnM2b0lrOWtGQ1p5cE9iaVpkbXZBNDhndVpyY1EzOVozS3p1RGJzalVIWkdXVUtVejk2R1JCb3M3ZHlGd01iZ3B3N29lRFNiVGp0OWV0QW5rLXgzdW5BTGpqSmJ2VkpxREU?oc=5",
+      "published": "Sun, 13 Dec 2026 12:25:34 GMT",
+      "suggestedTitleEn": "Behind the story: Me, Svalbard and the World’s Last Seeds",
       "suggestedTitleAr": ""
     },
     {
@@ -146,7 +146,7 @@
       "title": "Exploring Madagascar’s Untold Past",
       "source": "Archaeology Magazine",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
-      "published": "Sun, 13 Dec 2026 03:57:33 GMT",
+      "published": "Sun, 13 Dec 2026 19:32:38 GMT",
       "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5SUk1TWJPT0pqaEpaNmdsTTZXZUVNekQ4UjZIMFlEMXZQV25jZHljVGVyYk4yQkhVc3lJT2MwNk5jV0Rhc0xPa29mODlRTTk0YXRjbzJWdjd4c0s4aFk5VzdsVEtIR0pMbDdGYWE2VQ?oc=5",
-      "published": "Sun, 13 Dec 2026 02:01:12 GMT",
-      "suggestedTitleEn": "Behind the story: Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "title": "Science & Medicine: A master of endoscopy",
+      "source": "Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1QxM1Bra3lqVEVDVExGY1lodGdNbGZ5a2UzajJrbG1BVnlvaEl1RlMzaDR0ZEFGYVlKVFpOeUIxUXNSaTNpeVZQWW9IeFExcUVtTW52T1NvR2lTaGNvb29MaDhGempsOXo0S2MxNm5IZFV3NW1DSXZJT0JhRGE4QS1xdVF1MjZIamtQZHREcXVhWG9VTXZjcG5lODlxcEct?oc=5",
+      "published": "Sun, 13 Dec 2026 16:06:17 GMT",
+      "suggestedTitleEn": "Behind the story: Science & Medicine: A master of endoscopy",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "I am so bored of hearing about the forthcoming AI apocalypse",
-      "source": "www.lvivherald.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDVfakJVM3R4RW1ya213SjY2a2xickpKak1TM05VSC1UUHZfSEotekxQR2NpMWRCZ0hCQy1obzU0Q2hVc0F0d3I4NTBFVktuZ1BpMjdObUVINTlaczBjbDlHckJnTFBXejJ0amNZdEthUmJSeDFXTXNzaDhlb1FIZlhjSVpoX2NrR19wdXdBTGJHZmlhMy1J?oc=5",
-      "published": "Sun, 13 Dec 2026 00:12:24 GMT",
-      "suggestedTitleEn": "Behind the story: I am so bored of hearing about the forthcoming AI apocalypse",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "published": "Sun, 13 Dec 2026 15:46:31 GMT",
+      "suggestedTitleEn": "Behind the story: Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclg3SEpUWW0zNVVkN2Vxd0lGX1pOVGNrdnoxakVnQVBSNUdYUVJkQWp4UmJlcWpDUHNpcVVUR3NmakdmR3o1ODBrQmxrNjR1X2RLbUhlNVlQTzV5YzNha0gxc1RKV1czeGVDcTl2aXc1NVlDM2hwVDhXeVgteDgtaEp5TEI3aDFhY3AxbEpDTF8tOW9ZM1R2VEpYVmhPUXdhRjlVQldGSVFCVl9neFJySnVudVpJTTZOT0IzYnFVY0Y?oc=5",
-      "published": "Sun, 13 Dec 2026 00:18:00 GMT",
-      "suggestedTitleEn": "Behind the story: Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+      "title": "How war is reshaping business, trade and the economy in Sudan",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDlZLVFpb3N0ZUdUUkNQc0VRMzNKSUI4c3B5a0FuSG5Nd3c4S0ZrMnZUMjhMWUNLSmw2LVRrTkFNTl9xTDZXMmJwLU1ENnVfbmwzMER6VU45azYtZ2ZoSFc0OFpDYnlqZ0N5R2RYSm0yZ0t2S0VNY0h1R0xNYWNBX0F6TS10dTNJSEdwUXZHWU1CYUxKT3l1a2pPY0RUVFdQTXBhVng3UG7SAa4BQVVfeXFMTkpLNkdzR0ZYaTQ0azZySFFTS3A3clM5MUhWWFZXYldoMVY3Y2drZlVoU2VOdTJRQUpGVTdIa0IwemhzR2JRNXhtb3BvcGZSZGQ2V2FrNEtBOVlhTzg4RXltWEFhSVlxTlZSTno1cm9Fa1AxTG9fbW9TdHpPUnF5SzF1YTYtaTdqUnpEZ0FFRFAzYlY3V3R6Vlk2S0Mtb0NyTjlITks1SjBXT21TN3hB?oc=5",
+      "published": "Sun, 13 Dec 2026 13:35:30 GMT",
+      "suggestedTitleEn": "Behind the story: How war is reshaping business, trade and the economy in Sudan",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "The hidden environmental cost of AI data centers",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
-      "published": "Sat, 12 Dec 2026 18:28:41 GMT",
-      "suggestedTitleEn": "Behind the story: The hidden environmental cost of AI data centers",
+      "title": "Why climate impact research systematically underestimates the role of chance",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEN3Z0hzRTBtZ3R5R2VGYm9id3F0ZUxva2tKVTF6aHlYamx0NTdLZ0N0TkVkTzVtWm4wVXhBNTB1MXFEMlJTeU4yQnFyeV9pN0RaenpDVC1ETnN1TmVSN3ZhdDRlMGdzbEpIQm91WXVmOUVkWXNfLUZhMnRwdk9ORDFjRHdHOExMQ1hDNw?oc=5",
+      "published": "Sun, 13 Dec 2026 17:00:01 GMT",
+      "suggestedTitleEn": "Behind the story: Why climate impact research systematically underestimates the role of chance",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "The NIMH’s Fruitless Focus on Neuroscience Comes at the Expense of Social and Psychological Research",
-      "source": "Mad In America",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbVdZZmx1QnNIQVJBdl84cGZ4eU9OSGpVLTFMem12Ql94NjZrN0VYcjJhcFVua3lfcGhoWjluNFRESHpoME0zbjNZNmtyTHJiYk1Jd2Jid2hIVWk5MjJYZWpiVXAxQ3ZWMTRTVjhjZWlvOW5OUGxVQWJLZzZoRGRQRDJUa1BIbk1XRWlqRHEzbTBUSUZEYUE0R1JiMnFDT01xdzZrN0N6S0h1N19CN3JSOS1YdFlrOVByZkZtbUc0ellNWWd3RFUwbTdBV25ob0hmLTc0?oc=5",
-      "published": "Fri, 11 Dec 2026 11:02:52 GMT",
-      "suggestedTitleEn": "Behind the story: The NIMH’s Fruitless Focus on Neuroscience Comes at the Expense of Social and Psychological Research",
+      "title": "When daughters describe sexism, an unexpected emotion aligns with fathers' support for equality, new psychology research finds",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOUNaVFJZV0NEN0JxMUk2LXRQVDcyd3JWdFg1WmxqbGdwWnVDNVVxV2REam1PYmh4UjlkWlh1c0tZVTRneUZQNUhWSXJ5OXlocjE1U1JoRFp4MkZGYmdvMUlFVXZJMGtlU09zbkttbTBiaDU5RVJPX1kzZnFPSUlNX0lrcE1GQnZMVXJkc2FESnhJWVZ6Wmc4aVdJYlE5OEtoNGllQTdPY2VYTXk2V0ZUN29HUzRaN1NxN1ZRZUpYaXB3ZElzZVRqcmxiSFI5T3JNVUZOclQ2WEFwS3hLZjZXX053?oc=5",
+      "published": "Sun, 13 Dec 2026 16:16:50 GMT",
+      "suggestedTitleEn": "Behind the story: When daughters describe sexism, an unexpected emotion aligns with fathers' support for equality, new psychology research finds",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMjB1QjZBZkVVSGVaMHY5TDFNanJEVEFZbGdwRVVfV3RINGpYa0Vyd0tpTzJPNS1ndzJvc2RoLVU5MEpjdkRRX1BaQnh2Smh5eWFoQW1TYlZTal9wLWx3eDlCX2NaLUtxZjBsb3dLQlZpMzVsbGdNaGhvVWNyVFZfTUlNTmcwUEhPbFFGeHEteWpkZmJhWDRRWjJtVGFPNWF4Q3RFVFk1X21pQldDY3I5b2xPNnBEdw?oc=5",
-      "published": "Sun, 13 Dec 2026 02:00:57 GMT",
-      "suggestedTitleEn": "Behind the story: ‘Timberlake’ Revisits Pop Star Drama as Music Documentaries Boom",
+      "title": "Color Documentary Explores Culture, Creativity and Travel",
+      "source": "TVBrittanyF.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUE5SOXJoY0hLTktTYnpvVzhJbG5WMUNhZnZvVkI0QWEwa0dTNkROOW0yTUJXTGpuT3U1YW1TNHpQOHBjYW9VX1dOaVktWXowYlBuT3ZJX3ZTdjM1YzFaQ1EwNDNpUEM5RDRhdnpjb2ZQeXN5eVZmZXh2aEl1Q2xrcVlOWmV6MmNRaHZ5X0tNWmg?oc=5",
+      "published": "Sun, 13 Dec 2026 17:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Color Documentary Explores Culture, Creativity and Travel",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "7 Mystery Books To Read Before Kicking the Bucket",
-      "source": "Collider",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMFhJbVgxaTF0V05FSDVfZDB0cjlBZWZOdU9EX2ZxbjJ6RUkzTHZSOGpSQnhPVm1Md291V3NQbHp1YlNBRG9aWUpPQm9xa3RzcTlxQ2hzQUYwOFZvU0Rab24wRHMxQQ?oc=5",
-      "published": "Sat, 12 Dec 2026 11:05:12 GMT",
-      "suggestedTitleEn": "Behind the story: 7 Mystery Books To Read Before Kicking the Bucket",
+      "title": "Keith Lockhart’s History Mystery for Dec. 13, 2026",
+      "source": "Delco Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUG1waWF5c0NISFRzd0ViZFFubUpBejg2RFQxRDRrLTliVG5wWmdpX3VEMjhnZFBVVUFUSldhTTlHenJUOE9oWFE2Yko0QUJmakRqMk55YWpMMGNuN3NKV0dIdXF2LTJkUlItWTc1VmtGdS1FcU5HZHgtZS1DT0QzZkw1VE5FUU1SZE0zbTNWUQ?oc=5",
+      "published": "Sun, 13 Dec 2026 12:14:25 GMT",
+      "suggestedTitleEn": "Behind the story: Keith Lockhart’s History Mystery for Dec. 13, 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Jupiter May Have Once Erupted Like the Sun",
-      "source": "ZME Science",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc2dHNmY3ekl4LWQ5TU10eS12WlRsdlFuU2pqRFUzSkJQUTBHTlVfUG90cXlCNjJCZ2VqakV4MVNhUF9CQ1pwdW5mRnpoTEltcVBfZjUtMUUzSHlhdEhjekRZOUlob0RwSjA0RnByNU80NEEtX0ZEU05kdV8tRHpXQmZR?oc=5",
-      "published": "Sat, 12 Dec 2026 18:41:51 GMT",
-      "suggestedTitleEn": "Behind the story: Jupiter May Have Once Erupted Like the Sun",
+      "title": "Astronomers discover a record-breaking pair of supermassive black holes",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qMjM2eVhpSTVoLW9DRHVpMkJjTGI0WnpfMVdUUUg4cG56cGlPMklQanN6VDAzQ2RxX3gtQjdNLUQ3UnpoRzk0SmFpVS1Wb3JlV3BjRGpSRUY1aGkweUFEcDgtbi1xZlhSY3ZNNDlZVQ?oc=5",
+      "published": "Sun, 13 Dec 2026 12:14:53 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover a record-breaking pair of supermassive black holes",
       "suggestedTitleAr": ""
     }
   ],
