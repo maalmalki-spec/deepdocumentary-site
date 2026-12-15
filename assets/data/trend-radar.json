@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-14T14:04:35.910578+00:00",
+  "updatedAt": "2026-12-15T13:56:19.620473+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم",
+      "title": "\"التحالف\" يعلن تدمير منصة صواريخ حوثية.. والجماعة تطلق تحذيراً بشأن برج المملكة",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFpYSTZfOVBBTnptUVpNcHk3bzJPbXoxenJabWtTMjlYZk1Ha3RCcXduRVlNSDF5U2JTRHRpRUpUbi1OVlAwaHBQdHU2YmM4NHVEcXQxajY5R3diQ0JJM2tsOTd5dDg0eVFhN3h1ZUVwTWhjaWF2dEtta0M3UEJibXVuZjZ2RkR5Mlg1NzFuMEw2V3RieHRtSG0zNG1DQndSZVF1TTA3NzhPN0I4RE9KOGJsZjNNeXVLZDh0ekVIeWk5cjIySFZ2TA?oc=5",
-      "published": "Wed, 09 Dec 2026 02:09:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVFrU3lDTE0yaF9LWnNZZXZlQ3FQbFBLdmgxM0x0ZGQyS1NCVm8wUGgxNGhIdzVGN1dhYkx0YVNKbVphM1cwTnNNV1d0TWFXc01zNU1tc2RYYVN1Y2F2NkZicm1VV1RsVE9uV212c09GQW5RVWdXeXRvSGtNQXhvS3BTQmlTZy05cWU2UmhnVWZHZXVJdVA1TllfMDBoZVVrZDdDUFhZdjhqQ0JLYW1OQ3ZLclJJaHM2cExIODIzLVZGNHpqeURleEZ3?oc=5",
+      "published": "Tue, 08 Dec 2026 19:00:33 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بعد تعرض \"برج في الرياض\" لهجوم.. السعودية تعلن حصيلة الضحايا وجنسياتهم"
+      "suggestedTitleAr": "خلف الخبر: \"التحالف\" يعلن تدمير منصة صواريخ حوثية.. والجماعة تطلق تحذيراً بشأن برج المملكة"
     },
     {
       "category": "history",
@@ -37,7 +37,7 @@
       "region": "arab",
       "title": "علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1mUmhuYU9LYU9NZEtLbU9jNUpiSGM5dEJfa0RJTHRsRUFacjJ2VE1MWk56QmliSUpUb2lYN041Y0k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uWU5jRW9tYWNoYzViU0xBOEY1ajFNSGptM2VDN0Z1bVhucmRIZm1LMHBvOGlRa1A4WlFKY2lsaDNldG4yQnc?oc=5",
       "published": "Thu, 10 Dec 2026 11:35:34 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا"
@@ -47,36 +47,36 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "التراسل الحكومي الموحد باستخدام الذكاء الاصطناعي",
-      "source": "Microsoft Source",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNems4cXJnTjJxNVd4TUo5ZGNqUVZoekZjLUNuRnNJdzFOZWdVeXR0SWNkQWRyZGFQMk1QemNSajZFN255Z3ExYWg3VXpXX0V5eS1ZWEgzSUhoOVlSTjJPZ0lkNVgyYi1lWWpIajVYejRLbUxSTjUxcWJFSkhja2xuX0VJNUZWSzNDUjFGcEdJd3AxRkVLMy1KblZfVlJOVWNuaGc4bXpxd1AxcDVyN0g0QnJlcDdXRkxRdTJ1dHRVbDkwSXJzNXVISVNWeUdxX2lzVkxPOWg0WUNBR1k0ZXBNdUM2Nlp0S2s3Y2FRLW9tZjJJVzRBc0lsck92WTdQbDJJYmZqV0dWZFNDbVB4ZXdBd0pkc2NuQUoyWm1ZUGZGM2tnOF9VcWpEcW03STFOZmFFRzk5dEpvZllmMGhtbmFqSmZxOXJUX1A0WHVGelVLWEVuVUtpTlVpM3pOUkZpUmcxd1NlVjJLTkxsUE40?oc=5",
-      "published": "Mon, 14 Dec 2026 11:39:21 GMT",
+      "title": "فريق سعودي يفوز بجائزة عالمية لابتكار تقنية لتحلية المياه",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPclk2b1hnM1Y1LUJjWWVFLTA5SlpkNzNuc2xhMy1fVjlXVWdObEtyY3F2dVBPampZNDVPOEFuaHFIVXBBemJuc01xbW8zWFJjeThlMjNSOEJTRnhPV21uSzdrYmxoTWc2X2kwam5tQmt0dmVKNG5zREtlWFA0VnFTLWRxallENTRIS3FnZDRsaXZpaGlDNUV0VFF6VDJMUVBoUjNTR3EwQ3luR2YzUnBNRUFiSHI4SnN6Z0pMUk5hbFdiNHdqS3JIYTNUNUZsVDlwZGl3dFp3a0lJUXIyYUxnRWhraUQ0TDQ2ZUNYUWN3UFhLT0d3RTktRFhHRkxnUGxVYzVsczQxWjFidVEzN1RWcU5uamhSN2ZBN2xsd2xGekk1T1oyR3FNY2lXcXBKckdTeHdkNG1Nd3dMbVo0ZnVfRFBxMTZwRmFPLVRXbmJCT21BbXozblBQWFk3cUNsN3VTM0JYSU9wN3pNeFpUQ1FCQW12SXV2Y1V4VHVQd0ZaZzAySWN2WFMxcnYwTGdQUnhWS05LMTl4ZkVETGNCcWM3bjluTTNhblZhbkt0Ny1mNTVObXhuZnZ4dkZKR05HRlltdW1LS1JFVUVvYUdIcTBmWFNEQ0lsek9OR3MyR0JraS1vMXB0RWIwaXJoN096dTFJ0gH2A0FVX3lxTE1lOU9rclFEVkFsSGd0MU9sU2QzeWtpN3FCR25ZZENXQXowRUZMWU5WYVhFU0JnOVZ1TkdaMWFRMWliQW5RZlByTWxtTG13c0hJUkEyTHRSd1g3LWpockFSS2ZHaGZFZXVGUmRWVlA1UExKXy1uR3JYUzVUUE5uRkdXWFk3S0d5M3lFcC1TWGhlOVhVRkh2UHpTTHVraFFQQmVaVnRBTm11R203dDUwTmJoQ3lUQ3hZSThCUUpkN1diaW9VdFZ3N3Y5SG0zb3VKSmtHWlhiQWRqbkM3clR6YUVDci1VUmp3YmctQTJkQ2gzTXlNUEstb3dzbDNJTVZjS0Q2YmdfVWVYWlV1UHBwX3JvT0FXbmpYNVI4SUdib0RDaUtrdWNUVF9xTVQxZWdoa1NpYTVjVnVNQjVUM2E1djVWOE52NVVkSjRycy1jakhVVGxnZm5tQU1NYk95RzVsSWJnTVEwQ1VmTEZjYUxsbmdNTEMtWkdlOGpyelZqZmZhMzZTbktrUW90SkF0OFh2Mm9sTDMwdWNOV09QUlBnU1F0Yjg0WVBfX0dVR0lUek1RSW92cl9OM1RvU0N2ckhrTnhteGxLeTM3cmN5akdTbUMyNzZqTEw2Vld3YXlMMTN1dlFDSDZSMWhTZGloWXNQa2tZZEVfMFE?oc=5",
+      "published": "Mon, 14 Dec 2026 11:11:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: التراسل الحكومي الموحد باستخدام الذكاء الاصطناعي"
+      "suggestedTitleAr": "خلف الخبر: فريق سعودي يفوز بجائزة عالمية لابتكار تقنية لتحلية المياه"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟",
-      "source": "الشرق بلومبرغ",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPdHhpaWhRNkRMSlJ3a0xIcXRYX2NQRVFNWXc4dGpJQjNia1FmUHo2cTF4SjFxTmV6Y0cxRWM0bjg4ODVyR2NGTkl3YzlSNndOd0xZaXE1NHh0eUhpaWVNbElZb3NOWEhsUmZzU0FVeHUtbnp0emQyNVc4V1I2Mkw2SFl3WHJoSzMxWEp1RS1zODNEQXUtcWtnN0M2dHRYbXRFby0tdk42T0tHRGc3d3J2OWZuWkIwVlU5enB2OS1mQU9yeGJjY0JHRkFBZzN2VUtoaFlFcHpiaUlwUEpYb0FaN1N3Zl9QU0ViLTdMS1ZWemhVWllaaWNtU3B1cWtybmFsMFExM2U4UmlEbzNjb0Z2NkxuVEx2YzRuYlJlVm5waF9uY0M3eEc0clJZNV9PcF8zX2NjZUlQUHFrZndaQlRtbktqcUlsbHpxN3gxMG1yVm5lN3NqeF8zVWVCSEs0RkQyRDBfY2FmQjdTMVotOEx1ek9ickhGNXl4U3JtNnhQQzBXOEwySzJHUEFRNU9XZ2JHUnN3U3o3X1dkRGZNRW54UUFTMjdYc0FtMWpyNmtaWjdDekFOQzN5cFRTamZ5VTZiekJ4RTZCUmxnQ2psREJ2ag?oc=5",
-      "published": "Sun, 13 Dec 2026 12:55:28 GMT",
+      "title": "اقتصاد قطر 2027.. فرص الاستثمار وتحديات النمو المستدام",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQlpXMU5fWlFtd1ZjNEpHZk5xRmFybzZWcTRpaTRFbl9EZG02QUJ0REktcTh5alBxMWt1akNIelkwSzc2a3hTS0lsMHhaWVVfLXFXSi0wYl9mY1FDeF8ydzByV0o0Qlc0MHJRdlpSMktGNlpiZVJfZDlPc1ktekRPS1o2QlZTZFF1ZVRiVzVqdkZFS0dsdDJuNDdCYjhFVVFJZGQ3NmRlZWpoTnh2X01iNENvWFhnNDNhd1JRU2V5VU5ra3ZJTEJJc2NVdGp1VW9xMWt1RjVScU9vUUVWajk4Zjd6SmFuTmdEeFBjZ2RzM1oxaGo2LTFCTk0ybDJFS3dGZFhFR1EtQndudE5MUnNqaEZzaHFjckxKWjlPVHFuVXR4Y3loRDRFMjdHdUFGS0pCZ1NGV0Z4ZThrYWJ5UnJ5SWRB?oc=5",
+      "published": "Tue, 15 Dec 2026 09:56:44 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟"
+      "suggestedTitleAr": "خلف الخبر: اقتصاد قطر 2027.. فرص الاستثمار وتحديات النمو المستدام"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\"",
+      "title": "اقتصادي / \"البيئة\" تحتفي بافتتاح مصنع وطني لتحويل المخلّفات العضوية إلى بروتين بديل دعمًا لتوطين الصناعات الحيوية",
       "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1idFd6dXBaTmVHMW5qblY1SzFnakZISEhBV3djUVVNU01uQ1RTdnFNRUN4M1lwcmt2czFRd2dwQ2V0d1U4ZVE?oc=5",
-      "published": "Wed, 09 Dec 2026 13:54:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XQkdBN2N1bzRlalpoZnNCSUktY2FxaWNSX0VTcEVyUlczS3RaMmJUMkNJY3NmTUJBc1BNbjZHbDRlWmVOVkE?oc=5",
+      "published": "Thu, 10 Dec 2026 12:05:50 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / صندوق البيئة يعلن مبادرتين لمعالجة المياه الرمادية بالمساجد وإنشاء \"واحة نورة\""
+      "suggestedTitleAr": "خلف الخبر: اقتصادي / \"البيئة\" تحتفي بافتتاح مصنع وطني لتحويل المخلّفات العضوية إلى بروتين بديل دعمًا لتوطين الصناعات الحيوية"
     },
     {
       "category": "society",
@@ -107,35 +107,35 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "هل تدمر الثقوب السوداء المعلومات؟ لغز حير الفيزيائيين عقودا",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZXZzSFdCTFdnWXBsejUtZUlXbUszcjZGc2RrZjUyNDZhSGR2UlJnMEZXQk9Sbi04NjJSWDRwQ1h3Nm5lNGRyWDBZamV5MmQzMHZxdF9ES0lCazBzUHZnWWxYeGpmejNLd01tYUdNenI3bG9QUXdqTjdXMHpSMUNreDMyOGQ4SjAzaldSRVk1VnBhN1AtRVJfdjkxZFJkSHUyQjVlZy14Y2NLbTg2dWVqUnJnUFdueGZBdVpkcUhWd3ZTVFV0ekNkMFVtcG5NZTU4cTV0ZEdvai0yZFNPTURYQTJ4UTgtZlM4MnVzUFpYMDhlRHFvZVAxR2laMkptTVlFYXdORUxjRjNxVzBmdFRONi13eVhuaEhiejBBaXE0T1BBYWhYSUZ6Q0pXS09pRFNTV0drakdUUG5hcHNHV0UwWUk3UWRUWTRYMlNHdEQwdzV1WG1OZHc?oc=5",
-      "published": "Mon, 07 Dec 2026 18:59:41 GMT",
+      "title": "اختيار البعوض أشخاصاً لغز لم يُحسم.. دراسة تكشف مفاجأة",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCOE92UlF0UHBPMUhlNnp3bDJJSkVHOEhQNGhiUnlwbTFfTExfYmdNZnJJejI5aGR2SW5zYy1YMHE5a056U3RNZ0JWeWU1LXVZeXNmSNIBVEFVX3lxTE5SVE1Zc2V3bzduZjNVUkVzcGl0aU5UZG9GRU9oaTVZR0hVMVN1bG9DRklKSGJBdjMyajNqdGo4MGFWb0NUVURKVDJuaHBfOS1HM0FzOQ?oc=5",
+      "published": "Sun, 13 Dec 2026 11:34:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل تدمر الثقوب السوداء المعلومات؟ لغز حير الفيزيائيين عقودا"
+      "suggestedTitleAr": "خلف الخبر: اختيار البعوض أشخاصاً لغز لم يُحسم.. دراسة تكشف مفاجأة"
     },
     {
       "category": "space",
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BZU12WEdmYnM2V3BiN19NNGM1Ynh0SHdRd1RPTzR4VER4RVZiVEtjYjkzS2pfTEVIaVdlWFRVbTVBMVVSNkE?oc=5",
-      "published": "Thu, 10 Dec 2026 23:50:57 GMT",
+      "title": "تلسكوب رومان يختصر ملايين السنين من حياة النجوم في صورة واحدة",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNQmNsY1g2Q01nVnRMOU1vaDYyZWVkVi1PQTNDLXVXTTI3TVVWbEhtSnpsdW5GcE5hTDhtUXVwY1FNa1RJSnNqdDZ2MzhnM0M3T2FTNS1tQnJhU3pyTXFzRWl0ZWpDRkh6d2p2Tkt3NWtkVjZGSWpUdEZpd2UtdzA2dTg5dzZuLVE3end6cU5UVFU2amYySl9hWmt6Skxub2VkdDRmWmFXZnJfdWdsUm5aSVNnbXVWaXFuSzJSd0FtQTBOTTJwMXBQR1J5anZZWFZhZGRqRC1EdlJFQ3NIQk5GaTNiY01PWWo5SWxQQ3g3Q2R1eEprNGdUY0RDZzVTQUVtV1dRMTRXTzdrcS00amN0ZjlSMzFrX3ZTSTJpQ0tlc2o3cUpuSDlKZ0ZQeGJXQi1KVjhZTTJGeU9aNWVBSFNnVkl4MmdDV3p4?oc=5",
+      "published": "Thu, 10 Dec 2026 12:47:59 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي"
+      "suggestedTitleAr": "خلف الخبر: تلسكوب رومان يختصر ملايين السنين من حياة النجوم في صورة واحدة"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
-      "source": "Crunchyroll",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQeGlsQ0dRek1xZkVJS0RUblJ6VE1UZ25QSjI4aWFLbGtMYi16MmtFYU51OTRBdUpwcWRYYTFzSDhNZm1CNDdOdE5EY2NvQkZvOU5FRnR0YzVNOEJQeHBMVndoczdiQmxPVHZZajFvVnlFSWxKaXJ4TnkzVE5BY19ucVQ1dllJRnlLdWZrbWdWanBwTWtjcnB2TE5CZURIN2FnZUZSQnUyVDRoVFlXd2hqUU1uT01PWkppc3NvMW5pZDF1aE5aZVp1VjlKenRFXzRtS1lkYk5ESllJS2Y5QXRPN0w1djVtWnFGb0R0U0p0bHJrS25tanVfYTJOTFdxa2VuVWFnRS1fWi1rT0NXWmZqcmptc3k2Nl9RYnlKcFhaSVc3TnNteGVj?oc=5",
-      "published": "Mon, 14 Dec 2026 09:59:00 GMT",
-      "suggestedTitleEn": "Behind the story: The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2 Anime Reveals Premiere Date, Theme Songs in New Trailer",
+      "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
+      "published": "Tue, 15 Dec 2026 11:26:12 GMT",
+      "suggestedTitleEn": "Behind the story: Exclusive: OpenAI pitches new federal, global AI agencies",
       "suggestedTitleAr": ""
     },
     {
@@ -146,7 +146,7 @@
       "title": "Exploring Madagascar’s Untold Past",
       "source": "Archaeology Magazine",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
-      "published": "Mon, 14 Dec 2026 07:57:37 GMT",
+      "published": "Tue, 15 Dec 2026 09:12:20 GMT",
       "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Springfield students visit UMass Chan campus to learn about UMass Early College",
-      "source": "UMass Chan Medical School",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNVo3N2s5Y2V1U3N5RTVPRTE2MHJwMmpMQy1PQkFlX1c4cjJub09OTk45bjZjZHBOZnlOWXIxY3FUQzhSU1JvUm1GTVNQVmhJMUZhMG8xOGs0cUF1SXFQNEgzZ0lVbU5LdkdxUDRaZG02MTVoSV83ellLWFVybXFjekV5VFlXQjAySXJrRGZQUWpwcDhocjM0NE9zVF9ma01OLWo5OG9oMUlxTHdTMzdnN3pabjFpTXlqMmplVzEzU2tPWmQ0WUE?oc=5",
-      "published": "Mon, 14 Dec 2026 05:13:49 GMT",
-      "suggestedTitleEn": "Behind the story: Springfield students visit UMass Chan campus to learn about UMass Early College",
+      "title": "Wake Forest is forging the future of medicine",
+      "source": "Wake Forest University",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhkN1g0YkI2RDdhbXNEdWE5WnhiSjBVc2Q3VDZva1Q2bnRKTzZpYmJON05DR3JMVnJtOVFxWTZMN1ZXYTJ1c0ZOazczNVZTQ0s3Ni1FVDFwaEI4WlpzV0R4M2lYZUw2Wlc1aWJ0d1p5eWJRdVlTS2Z1WG56T2hGUWhUS18?oc=5",
+      "published": "Tue, 15 Dec 2026 00:14:25 GMT",
+      "suggestedTitleEn": "Behind the story: Wake Forest is forging the future of medicine",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbmlkOE1YeUo1LWtQb0tKTFJXSUlBMVpSVDA5Uzd1bnpXVEQ1V1p0dTJFeUFNSTBLc1ltaGxhT3hjN05qcGNyb192M3ZEZEN3bzd4ZTdsZ0RhUzZXd3YxSXJnUXRQeTd3SzJzY0lyMm1DNGRMN1RUM3FfMWJrYVFwMFZodDNlNzZpaUpNSDhqTjlLaFVWS1lteWptaUtXN0Nhel81bmlKcVpEUQ?oc=5",
-      "published": "Mon, 14 Dec 2026 10:01:00 GMT",
-      "suggestedTitleEn": "Behind the story: Sen. Josh Hawley moves to stop American AI tech from being exported, diverted to China",
+      "title": "Hawley introducing bill to ban AI technology exports to China",
+      "source": "KY3",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1dKUnlYbnJpcnNLZTBKYmx4ZlJIdDRoZzZ2YkZyUW5aYXJsTU4zemV0V1Z0ZDVHTDlTaFRSc1k3OVotNWRoUTZWRHEtOTlRQWlReXVQVWJ3N3VCcmE4c2lRSzdMUUZGOFBncDJmbEpTU2Ixc21wZHhadTdJLVNXeEhsQnhweDk4MWZqR3pXclHSAaQBQVVfeXFMT19TWllCd2NOLUR1T1B4SGxSRzZJclFLNzZfS0FhSVQzUnliZkxEZllrVUN3Z19ER3NJU19welBCMU9CdmRiaERSR0d5ZGpWOXZNQUt1M3hhc1JfZjl2UEY4U3MzSGFJMDA0T0UyT1ZLb1E0d05rQXZwU3h3dERha19TMkplZ1FUbzdCRVVfenU0STJza2lnQ3hRaGFzMnFrUGgzZGw?oc=5",
+      "published": "Tue, 15 Dec 2026 03:57:00 GMT",
+      "suggestedTitleEn": "Behind the story: Hawley introducing bill to ban AI technology exports to China",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "America’s Entrepreneurial Surge: New Business Activity Is Booming Across the Economy",
-      "source": "Small Business & Entrepreneurship Council",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYWRjM3h3ektfVFZjTVp0ZDY5dnVCQVlGZXNnWDVhRC15MHlhSHJQYlZiamxWWUxpMHlFS1FjYXVucWk2SWkyQmRRb2ktTzJMc29zUWFCSUNkVFVpeEdUZl8tSVpzY19PWGpLRUlOSDJROGhJZTlZVnFZbHhFdHpWblFidENoRlVkdFZVMXRpb1dCM2VPUm5SeTZHM2JIb1hnWTg2ZzR0YUE5eG52Q1N3d180WUdwRXFP?oc=5",
-      "published": "Mon, 14 Dec 2026 12:16:47 GMT",
-      "suggestedTitleEn": "Behind the story: America’s Entrepreneurial Surge: New Business Activity Is Booming Across the Economy",
+      "title": "At G-20, It’s Business Over Diplomacy",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05OUM5M0Y2WkVUUnkzR2N5djhxN2I0MFVBb1llcHRsRW5FTng4Ny0tQ2RXOVZucms4Y3VhdjljNzZoMDd1cDhqblkxRXVmY0pFdFRaUFlmMVIzbkdoUUZhU3FCR2pYcGN1WVliQ1oxbkUtNEJuT2FuQi1XUFM?oc=5",
+      "published": "Tue, 15 Dec 2026 10:47:00 GMT",
+      "suggestedTitleEn": "Behind the story: At G-20, It’s Business Over Diplomacy",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Environment: What’s Up in GENeva | 14 December 2026 – 3 January 2027",
-      "source": "Geneva Environment Network",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHl5RjZ4ZFJ6OWNoekdqVFBURWZ5b1FZX1hKQXJIWjEyS2dDQjA4bmFVcGxHbFlIeHVzNUdkQy04QTlacXpMdWpJRFBfaExiX2w3U2pmTWNNSFdsbjNyWVVoelI1T1JtZ3YtU0lZNl9vTHh5aWpsa2t6Z0ZlNUYzR19IYXdPcnZVMXpIVGVDWFIyTVdkaDRESUV0cmh1QzltdUVHYklCVjhvdzlON3YzWHB4SWhZcEx1S2UyU0Q4enJ0LWs?oc=5",
-      "published": "Sun, 13 Dec 2026 23:20:15 GMT",
-      "suggestedTitleEn": "Behind the story: Environment: What’s Up in GENeva | 14 December 2026 – 3 January 2027",
+      "title": "5 climate and nature developments that shaped 2026",
+      "source": "World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHFZSFh3ZGpnYmlsUkh3eEJPRmF3MUxja2U1UkNEM0tPXy1TS1NUTFBtOVpEVHFuMVdKcV9YNEhJWUx1Y0FVSTFFMF9DRXZlR1BoRG00QTQwZElzX0xGR29mb2QwQXdnY2NBU2VsWWJMTVA3eDh3OTJRRlU4THpNM3ZlSnlXNE13VnRwOW5GdmNJcUNtUW0tZTZBREdfTHliOUxCcHU3M0x0WUk0YmlsWG5sMEx2Mm5lZkQ4RA?oc=5",
+      "published": "Mon, 14 Dec 2026 23:13:59 GMT",
+      "suggestedTitleEn": "Behind the story: 5 climate and nature developments that shaped 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "BPS launches new guidelines for professionals using AI in psychological research",
-      "source": "British Psychological Society",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQzhqYlBoS2U0dkJFQlBGQzZydTJneV9nVXBtQ2RzVVRqLWYyTURPaFp6VWUtSXV5V21UUFZXc2F1SkpDZXR6c0N0eFZvMFE2ZWVfaVdBQXB6a0otVXMwZndlYVM0MDI1cHpDc1NKQWhScTIwOEliemxhb0dyRHM1Z244Z085RkxLTHotaS1mZEtHX05VR294MTBXLTNWdE1aNmFr?oc=5",
-      "published": "Mon, 14 Dec 2026 10:38:54 GMT",
-      "suggestedTitleEn": "Behind the story: BPS launches new guidelines for professionals using AI in psychological research",
+      "title": "Social sciences symposium celebrates 20th year, showcases student research",
+      "source": "University of Dayton",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2tJRk9vckFIcnIzM2RJSHE1VFpQOExHZWh2RktnYlprMkVZTkpGOU1VZDRHNmxHMkxnMHpuazl5UTAwbmc5aWtpc0xseG90RVJwbU4zd0hBUUhZU01reVZtXy1KMjVjMXBxamo1azdITkloNC1pX2FGZUNTVzh3XzNqVWJnRkln?oc=5",
+      "published": "Mon, 14 Dec 2026 15:32:49 GMT",
+      "suggestedTitleEn": "Behind the story: Social sciences symposium celebrates 20th year, showcases student research",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "The best films of 2026, according to critic Sean Burns",
-      "source": "WBUR",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3bF9LRzkzcFJTaEh4Nmt5djJDSHlqVHY5Nm5fTlU5NHlUbWU0bzAyd0hZWTU1NTExQTN6RnJrSlgwRUg0Nnk0RXVCNzJyVU5qN2dMT3FJV21aYzQ1ZGdZczJXWW10bjJXSlpCVWY0YnpxeWdEY20tcFp3?oc=5",
-      "published": "Mon, 14 Dec 2026 10:00:54 GMT",
-      "suggestedTitleEn": "Behind the story: The best films of 2026, according to critic Sean Burns",
+      "title": "Can the historic Schwartz Center help bring downtown Dover back to life?",
+      "source": "Spotlight Delaware",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEZRQWlEU2RVNVdGUExFRDM3a00ySUZsUXgzZWxnNzNRRG84RHN4Y3N6d1NRMlFUU1V6NkZtMGRNUEV3WFFYYXZ3aDI2aUpMcF9Xekk0ZFpPU0llbTdkUjNRUUhsTHQ1Sm5BemJNamNDNFBTMjRoMDVpeGJkYzNydzk4eVJyT3l1RE9QUEIxaGtscDVjTGR2SUlPODY5OC1jTEpZMGI0dWFDMlpmUU55cXNxdw?oc=5",
+      "published": "Tue, 15 Dec 2026 10:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Can the historic Schwartz Center help bring downtown Dover back to life?",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Don’t Give Up!: Short Mystery/Thriller Books to Help Complete Your 2026 Reading Goal",
-      "source": "Book Riot",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iX0JlQ1BleDZFV3Y3cUp3WGMtWUJUYlFDbWc1Z1VIdjUySGp5NVZ1Ynl4bkFvdXBLUXI0VkRRLXpObl9pQ0FKaWMwblBsQ0JkM25UZW1rUkdhcWxKLVUyTTZ1U3NlZw?oc=5",
-      "published": "Mon, 14 Dec 2026 11:23:21 GMT",
-      "suggestedTitleEn": "Behind the story: Don’t Give Up!: Short Mystery/Thriller Books to Help Complete Your 2026 Reading Goal",
+      "title": "Historical mysteries that science helped solve in 2026",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaVhEWEt5RHpSQXpTakFvRmdybVRPM2c4N1VLYURBeWx6ejhjRVo1QXJIZGRpRF9XZWNwMkFhZkJ6eHY3amFtazhIeVpDY3gtYUpqUWVKaG41bVhvejNqb190cFp5STRncjd5ODJrOHdWVGtnNnZ2bkRrS0FtME5WbHdZbklJazhHdmFuVUJCSzJmYjc0LWJ4Q0lNajM5cFhjSFlQRnhJRnRMdUwwTTB2WlVlNkFJTW1rT2JuM1Vwc05YZlF6OXN5bFhwU0tPdS01c2xWQWNtZ2E2dE9UQUFFOEZGSllub2g2dWMyQ0pjYkZSR1NO?oc=5",
+      "published": "Tue, 15 Dec 2026 09:00:21 GMT",
+      "suggestedTitleEn": "Behind the story: Historical mysteries that science helped solve in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -239,13 +239,15 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "How an astronomer discovered another potential Pluto in 5 hours",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFV6cDdGQ0hiMFF3T2pTNGhYVnY0U3JNWFMwX1JEQVdnNXE3V0xCb3VkblcyOHBXcEdWOHU1ZkJmcDlfdzVvZS02Y0RWc3FTSFpFVmliNnBKazNVVHpoRVBBSXVkSENKbGJOTE9mblFvZHNTOTZLeHQ5SkRIeG44M0pRZVNSdUY4RGFZMEN3d09FclRrQUFvbHlCZk55QU85R0VpR1Bya0N2enA2bUNzQUItSmo?oc=5",
-      "published": "Mon, 14 Dec 2026 13:52:13 GMT",
-      "suggestedTitleEn": "Behind the story: How an astronomer discovered another potential Pluto in 5 hours",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeG5LcnBzb2ZrcHJIREQ1X3haOXNOek1XVTE2TGtLeHd5Q2hUX3g3aGRHN0V3NUhPWWwzSzIzSlpBVG9WQmRYdHpObGtmeFp5QXRVX2UwRHhvN0VUNER0QWFkR3ZDWWNGY3dUNlpKMVFWeXNRQnprU2d2d1VlZjdqU2pialhCZS1NanVuZkU0SVg1Qml6aHFHWktCNlVSakc1bDJsMU42Uzd6Tkt0YjJsTmZ3NHVmWldyeGNLenJXWWY5bW5BY2JBN2R2UGRvbXhoeTc0dA?oc=5",
+      "published": "Tue, 15 Dec 2026 11:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/technology: HTTP Error 429: Too Many Requests"
+  ]
 }
