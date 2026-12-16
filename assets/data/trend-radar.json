@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-15T13:56:19.620473+00:00",
+  "updatedAt": "2026-12-16T08:33:39.827582+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "\"التحالف\" يعلن تدمير منصة صواريخ حوثية.. والجماعة تطلق تحذيراً بشأن برج المملكة",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVFrU3lDTE0yaF9LWnNZZXZlQ3FQbFBLdmgxM0x0ZGQyS1NCVm8wUGgxNGhIdzVGN1dhYkx0YVNKbVphM1cwTnNNV1d0TWFXc01zNU1tc2RYYVN1Y2F2NkZicm1VV1RsVE9uV212c09GQW5RVWdXeXRvSGtNQXhvS3BTQmlTZy05cWU2UmhnVWZHZXVJdVA1TllfMDBoZVVrZDdDUFhZdjhqQ0JLYW1OQ3ZLclJJaHM2cExIODIzLVZGNHpqeURleEZ3?oc=5",
-      "published": "Tue, 08 Dec 2026 19:00:33 GMT",
+      "title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53VjZGdTZoMWdIRFNBdkF0NW1BamtvZ054SlNZQmhoN2hUZk9JTjR2dmV6SThydGw4UktZZ2JZcUtpNERsaWpmSEhZaHUzRzZoaVc3dl9ibTJILXQwTVHSAWNBVV95cUxNR0t5UUY1b2NtbWpCNEE4RlZSNHFxb0FVQjJ1a09hV2IyTnNnNWZ3ZlVfTGRDUkV4LU1nVlUwcXR2OG5RQ2tJVXZsbmNZTmJueDlJOUo0SGhfVWFPZloyZUpnV0k?oc=5",
+      "published": "Thu, 10 Dec 2026 06:44:03 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: \"التحالف\" يعلن تدمير منصة صواريخ حوثية.. والجماعة تطلق تحذيراً بشأن برج المملكة"
+      "suggestedTitleAr": "خلف الخبر: أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض"
     },
     {
       "category": "history",
@@ -47,60 +47,60 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "فريق سعودي يفوز بجائزة عالمية لابتكار تقنية لتحلية المياه",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPclk2b1hnM1Y1LUJjWWVFLTA5SlpkNzNuc2xhMy1fVjlXVWdObEtyY3F2dVBPampZNDVPOEFuaHFIVXBBemJuc01xbW8zWFJjeThlMjNSOEJTRnhPV21uSzdrYmxoTWc2X2kwam5tQmt0dmVKNG5zREtlWFA0VnFTLWRxallENTRIS3FnZDRsaXZpaGlDNUV0VFF6VDJMUVBoUjNTR3EwQ3luR2YzUnBNRUFiSHI4SnN6Z0pMUk5hbFdiNHdqS3JIYTNUNUZsVDlwZGl3dFp3a0lJUXIyYUxnRWhraUQ0TDQ2ZUNYUWN3UFhLT0d3RTktRFhHRkxnUGxVYzVsczQxWjFidVEzN1RWcU5uamhSN2ZBN2xsd2xGekk1T1oyR3FNY2lXcXBKckdTeHdkNG1Nd3dMbVo0ZnVfRFBxMTZwRmFPLVRXbmJCT21BbXozblBQWFk3cUNsN3VTM0JYSU9wN3pNeFpUQ1FCQW12SXV2Y1V4VHVQd0ZaZzAySWN2WFMxcnYwTGdQUnhWS05LMTl4ZkVETGNCcWM3bjluTTNhblZhbkt0Ny1mNTVObXhuZnZ4dkZKR05HRlltdW1LS1JFVUVvYUdIcTBmWFNEQ0lsek9OR3MyR0JraS1vMXB0RWIwaXJoN096dTFJ0gH2A0FVX3lxTE1lOU9rclFEVkFsSGd0MU9sU2QzeWtpN3FCR25ZZENXQXowRUZMWU5WYVhFU0JnOVZ1TkdaMWFRMWliQW5RZlByTWxtTG13c0hJUkEyTHRSd1g3LWpockFSS2ZHaGZFZXVGUmRWVlA1UExKXy1uR3JYUzVUUE5uRkdXWFk3S0d5M3lFcC1TWGhlOVhVRkh2UHpTTHVraFFQQmVaVnRBTm11R203dDUwTmJoQ3lUQ3hZSThCUUpkN1diaW9VdFZ3N3Y5SG0zb3VKSmtHWlhiQWRqbkM3clR6YUVDci1VUmp3YmctQTJkQ2gzTXlNUEstb3dzbDNJTVZjS0Q2YmdfVWVYWlV1UHBwX3JvT0FXbmpYNVI4SUdib0RDaUtrdWNUVF9xTVQxZWdoa1NpYTVjVnVNQjVUM2E1djVWOE52NVVkSjRycy1jakhVVGxnZm5tQU1NYk95RzVsSWJnTVEwQ1VmTEZjYUxsbmdNTEMtWkdlOGpyelZqZmZhMzZTbktrUW90SkF0OFh2Mm9sTDMwdWNOV09QUlBnU1F0Yjg0WVBfX0dVR0lUek1RSW92cl9OM1RvU0N2ckhrTnhteGxLeTM3cmN5akdTbUMyNzZqTEw2Vld3YXlMMTN1dlFDSDZSMWhTZGloWXNQa2tZZEVfMFE?oc=5",
-      "published": "Mon, 14 Dec 2026 11:11:00 GMT",
+      "title": "\"إف بي آي\" يحذر رسميا: الذكاء الاصطناعي سرّع هجمات القراصنة الأخيرة",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNOWptV2FEVjlCUFFZM1JJV2Y5eFk4c2E5aGhhXzRQc3hEcm1vVHJ6bXM0alN6cWh5MXh3UUhWcEZMci0xdnJaa3NhMV9CS1RHSnRReTRLcHVJZ09ST3Q4TzhIMEpSdEJjM3VfT0dBbVctbzNzei14X3gzV3E2WXlZZjBJc2ZIWmtOeFRGcHZRaXB4U1BrZ0hHUVpOdlBSWDFBbzFkVGpzWW9OenljbkdCeDM0MjZLckRxV3lCaXBhSjQ2UjRaX0w2dU5UajBQX0tULU53WHVjS3lKUG5qOGw5WU5SZDNjamhidWdHbXI0alZacmI0QnJEWnBSeGl1MGFTQ1hZY0VJVG55Z0tTY0NUYTVrSGFhVkFCTHVzRURqTGNfTUxIdGl3M0IzOS1FWFVTZ2JaVC1XWHR1YVUyUmNUSXFIM1RJbVRxcjlpMw?oc=5",
+      "published": "Thu, 10 Dec 2026 14:23:02 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: فريق سعودي يفوز بجائزة عالمية لابتكار تقنية لتحلية المياه"
+      "suggestedTitleAr": "خلف الخبر: \"إف بي آي\" يحذر رسميا: الذكاء الاصطناعي سرّع هجمات القراصنة الأخيرة"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اقتصاد قطر 2027.. فرص الاستثمار وتحديات النمو المستدام",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQlpXMU5fWlFtd1ZjNEpHZk5xRmFybzZWcTRpaTRFbl9EZG02QUJ0REktcTh5alBxMWt1akNIelkwSzc2a3hTS0lsMHhaWVVfLXFXSi0wYl9mY1FDeF8ydzByV0o0Qlc0MHJRdlpSMktGNlpiZVJfZDlPc1ktekRPS1o2QlZTZFF1ZVRiVzVqdkZFS0dsdDJuNDdCYjhFVVFJZGQ3NmRlZWpoTnh2X01iNENvWFhnNDNhd1JRU2V5VU5ra3ZJTEJJc2NVdGp1VW9xMWt1RjVScU9vUUVWajk4Zjd6SmFuTmdEeFBjZ2RzM1oxaGo2LTFCTk0ybDJFS3dGZFhFR1EtQndudE5MUnNqaEZzaHFjckxKWjlPVHFuVXR4Y3loRDRFMjdHdUFGS0pCZ1NGV0Z4ZThrYWJ5UnJ5SWRB?oc=5",
-      "published": "Tue, 15 Dec 2026 09:56:44 GMT",
+      "title": "اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟",
+      "source": "الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPdHhpaWhRNkRMSlJ3a0xIcXRYX2NQRVFNWXc4dGpJQjNia1FmUHo2cTF4SjFxTmV6Y0cxRWM0bjg4ODVyR2NGTkl3YzlSNndOd0xZaXE1NHh0eUhpaWVNbElZb3NOWEhsUmZzU0FVeHUtbnp0emQyNVc4V1I2Mkw2SFl3WHJoSzMxWEp1RS1zODNEQXUtcWtnN0M2dHRYbXRFby0tdk42T0tHRGc3d3J2OWZuWkIwVlU5enB2OS1mQU9yeGJjY0JHRkFBZzN2VUtoaFlFcHpiaUlwUEpYb0FaN1N3Zl9QU0ViLTdMS1ZWemhVWllaaWNtU3B1cWtybmFsMFExM2U4UmlEbzNjb0Z2NkxuVEx2YzRuYlJlVm5waF9uY0M3eEc0clJZNV9PcF8zX2NjZUlQUHFrZndaQlRtbktqcUlsbHpxN3gxMG1yVm5lN3NqeF8zVWVCSEs0RkQyRDBfY2FmQjdTMVotOEx1ek9ickhGNXl4U3JtNnhQQzBXOEwySzJHUEFRNU9XZ2JHUnN3U3o3X1dkRGZNRW54UUFTMjdYc0FtMWpyNmtaWjdDekFOQzN5cFRTamZ5VTZiekJ4RTZCUmxnQ2psREJ2ag?oc=5",
+      "published": "Sun, 13 Dec 2026 12:55:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اقتصاد قطر 2027.. فرص الاستثمار وتحديات النمو المستدام"
+      "suggestedTitleAr": "خلف الخبر: اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟"
     },
     {
       "category": "environment",
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "اقتصادي / \"البيئة\" تحتفي بافتتاح مصنع وطني لتحويل المخلّفات العضوية إلى بروتين بديل دعمًا لتوطين الصناعات الحيوية",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XQkdBN2N1bzRlalpoZnNCSUktY2FxaWNSX0VTcEVyUlczS3RaMmJUMkNJY3NmTUJBc1BNbjZHbDRlWmVOVkE?oc=5",
-      "published": "Thu, 10 Dec 2026 12:05:50 GMT",
+      "title": "مكتب وزارة البيئة برفحاء ينفذ مبادرة لتشجير مقر البريد السعودي - صحيفة درة الالكترونية",
+      "source": "Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5XaUlrTDVnaE9iN0JlRjdlUGNqclJBY25LU2J0a0pfWXhQczN2M3VFVTIzZjc0WlZxS0pr?oc=5",
+      "published": "Tue, 15 Dec 2026 12:45:54 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اقتصادي / \"البيئة\" تحتفي بافتتاح مصنع وطني لتحويل المخلّفات العضوية إلى بروتين بديل دعمًا لتوطين الصناعات الحيوية"
+      "suggestedTitleAr": "خلف الخبر: مكتب وزارة البيئة برفحاء ينفذ مبادرة لتشجير مقر البريد السعودي - صحيفة درة الالكترونية"
     },
     {
       "category": "society",
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "مجلة «المجتمع» الكويتية... نهاية نصف قرن من خدمة «الإخوان»",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxQRy1RYzF1MG9CZ0NGUFNJaDNCYXRMRFZrS2FpRTZmQzBrWDlweGJQbFJKeEItYWUyZ093UVpfTUNGOGppWXUxbnplV3BoMm1rV2cxVUJRZEN3Szd0dHJIejdwVWdfOFR4YTJ0X0ZJY1AtOVdQNW9WUGk2Z1FfeEdUY2JDVUNTNlFYaXVfWjFZOFlXSXhwRzh1WmtZZ21sREtpaGVJUVpZMWg4ZDAwemdadEx3RnRZZ0s5XzJ3Nk9FREpCT0lJajYwOVFaWTNVNnlJVXVsN3l6dGlwRU5VcjBKelJsTVhWaXlpMVV6a09fSWw0c29xUEYtdVNTRG9BUTdnRURuYWlRVFhTMGJQXzI4a25TRThKTWxTTDZaSGJYZ2lvYnl3N09OcEpzdmhNekFXWjBPc0xJRGlCdElJVmJ2eEIweVdDSVFQRWdfY3ZjQjBYeEJWUko2ZkpMeUtQQzhNWmtEZ1VfcjM5QWRQSGY2Tjk4a05uYVZfeW94b0JXYTFDaGpwOU0zQTBHMUI3bWNTeDdneF9hMUVKTUx6aWl2ZzQxeWZXcnF2cUthVl9OU1lDN3ZoN2lPVmp6VTJLYUtEYlFoNFNJd0ZXVzJ2TFUwTHdVcWZFd0hSdFE1SlZJVklGS09LNVV5UUJtMmRoUTBzVkV6NHdBLWhLNnVTdWtZdFk1N3NiWHQwbE90eGxxRzdnLU8tcVpBYVprc0xVeTg?oc=5",
-      "published": "Mon, 14 Dec 2026 11:23:33 GMT",
+      "title": "لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSXBlV3d1LWZyU3lPRXlRZGxsbkNMVkItNzNuRXBreWFpZWNzUTVKV2c5VWYtTm9TTkl0d1l0aFhRbElqQm41VGpTSHRIMENMUFg5aGtzZ3YzN1ZBaWtjUk9fOW11MG5mbWVWaVNxbDMzYUVnYm1heXoySEVxa1VmNkhtRS12WXVTazE5WngxeWRMbzhWXzNBQzZIVjJ4YlJ0WUxWcHJfcEtNSmhaTWxfWHFKbmQ3ek8zNzdkS2VnVnJBRHZMYUoxWnVtbWZ5ckhkMHRYTGo2ZUVYS1hrOFU4ZC1tOUJPMVo3SGQtN1RzM3d1Ukk2Vi1xNTd1V0RqTm1EemdBbEpuc0FLTXF1RzJDNXNEeW9wcFFYMl9SMmhsMWIzUFhMVVU0V2M5NGxtaDBqbnc?oc=5",
+      "published": "Mon, 14 Dec 2026 11:25:16 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مجلة «المجتمع» الكويتية... نهاية نصف قرن من خدمة «الإخوان»"
+      "suggestedTitleAr": "خلف الخبر: لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟"
     },
     {
       "category": "culture",
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "وزير الثقافة ونظيرته اليونانية يوقعان برنامجًا تنفيذيًا لتعزيز التعاون الثقافي بين البلدين",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZY3hfaEVMWmdyX2tDbEJrN0JmOThuSU1kVWxHUVVyNWRkVTgwcHE1eExsZWFuMnd4Qlh5WjVGS25Kejg2ZDNaLWRxRVZVa1I4YnfSAVRBVV95cUxPWjVKWkxkYnU2WEc0SWJyanhJblJMd2tReVhEQlBhOVhRWktnaDNmdEVUSGhfV1VrdEpBYTR4VzZkSGp4YVRXOVVtVzJseEZJYUVsMFg?oc=5",
-      "published": "Sat, 12 Dec 2026 15:01:00 GMT",
+      "title": "وزير الثقافة السوري يطلع على موروث الإبل السعودي",
+      "source": "صحيفة الرياضية",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPMjhrWDVTXy1jU01iR2RTcjlnZFBzbjlfelUxY1MwMUZtU1JmcGJOS0U3WHFEdi12UXdaMnFVbDF2WmJkNjZlakU0S0xRbHByRXd5Um1ESUh1UDhhMS1qbm1ISkNiZk5LRjBQaTBuQ3dLN2JIemFRNTZ3QU1rak9JM09GaWhTZXZRMlc0aWE5R1llUWxxVDBJUGQ5OGVNamh3bmppRkV0NktJU20zSWpuU3c0LS1ZS3BzY2U4LXdkVlJKeFF0UWpwME93TUlCY3VQX0xqUmxjZU5RdE5zVlFXR3RaS0JUZzI1LWVLVUZtV3ZLMzdBMEJhcUpBS3M2cFZybDVGd0M5dWJSRGpRNDdhOGdCVnktYjdRZjRIaFU5T3NMbW03YnJzZmVRRGItd1hiQWFXT2J5RnRBLTFhZXIyRzNxZlRYc0tXWUMwYTdnaFhXQ3NsNWJUQ20zc1FEVEVkWUluY2VSLVhacjZXTHVNNmg4NXdGQUVNMW9STktESmVfakY4WEVJT1lNMDg5c2FYd3VUQk1Udw?oc=5",
+      "published": "Sun, 13 Dec 2026 21:20:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزير الثقافة ونظيرته اليونانية يوقعان برنامجًا تنفيذيًا لتعزيز التعاون الثقافي بين البلدين"
+      "suggestedTitleAr": "خلف الخبر: وزير الثقافة السوري يطلع على موروث الإبل السعودي"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
-      "published": "Tue, 15 Dec 2026 11:26:12 GMT",
-      "suggestedTitleEn": "Behind the story: Exclusive: OpenAI pitches new federal, global AI agencies",
+      "title": "WATCH: Trump pushes world leaders for more energy production, AI advancement at G20",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWg5SUpKYkRZSG4zSVZaS0xiZU5BdW5wNjVRd3ZmVFFWNS04Z3BIOGR0VXBCWlB4c0hQbGpVRFFXVFhzRm5NeC14YmZhSTc0QUt2M0d5MjZ6SnBnY0Z2czFYYWdvMk1uNGRkYWk4dWs5X3FEVFYwUl9wQ01uZXR0blBORFdnQXZiakRkajRkbE1HdGlWejRmVXlPd0pPSkhGdlVFYXlnNW1IYVpnRkVwSDFRZlV1T0ZyREdaSVdQaTJXa1V1aENkUnZ3Zw?oc=5",
+      "published": "Tue, 15 Dec 2026 15:21:31 GMT",
+      "suggestedTitleEn": "Behind the story: WATCH: Trump pushes world leaders for more energy production, AI advancement at G20",
       "suggestedTitleAr": ""
     },
     {
@@ -146,7 +146,7 @@
       "title": "Exploring Madagascar’s Untold Past",
       "source": "Archaeology Magazine",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
-      "published": "Tue, 15 Dec 2026 09:12:20 GMT",
+      "published": "Wed, 16 Dec 2026 07:25:36 GMT",
       "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Wake Forest is forging the future of medicine",
-      "source": "Wake Forest University",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhkN1g0YkI2RDdhbXNEdWE5WnhiSjBVc2Q3VDZva1Q2bnRKTzZpYmJON05DR3JMVnJtOVFxWTZMN1ZXYTJ1c0ZOazczNVZTQ0s3Ni1FVDFwaEI4WlpzV0R4M2lYZUw2Wlc1aWJ0d1p5eWJRdVlTS2Z1WG56T2hGUWhUS18?oc=5",
-      "published": "Tue, 15 Dec 2026 00:14:25 GMT",
-      "suggestedTitleEn": "Behind the story: Wake Forest is forging the future of medicine",
+      "title": "Scientists create first high-quality chemical probe for hard-to-target protein linked to cancer",
+      "source": "Medical Xpress",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnhTTnQwSmY4N1ZEa0pJb2JqZ09YY21PcHNucnpjVUN1Z2x5a18wYWl1bHdpOXZ1QmxPRTRSQzM3czZGZ0pVMF9kTVlTX3g2OU1ZX2ItRzE5YWJkd3BGUEhBS0xScjNOQzFTeWI2c1dwS2NHbHZseVNITEFMblRzM0RyQkxzcndNZGc?oc=5",
+      "published": "Tue, 15 Dec 2026 15:10:01 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists create first high-quality chemical probe for hard-to-target protein linked to cancer",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Hawley introducing bill to ban AI technology exports to China",
-      "source": "KY3",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1dKUnlYbnJpcnNLZTBKYmx4ZlJIdDRoZzZ2YkZyUW5aYXJsTU4zemV0V1Z0ZDVHTDlTaFRSc1k3OVotNWRoUTZWRHEtOTlRQWlReXVQVWJ3N3VCcmE4c2lRSzdMUUZGOFBncDJmbEpTU2Ixc21wZHhadTdJLVNXeEhsQnhweDk4MWZqR3pXclHSAaQBQVVfeXFMT19TWllCd2NOLUR1T1B4SGxSRzZJclFLNzZfS0FhSVQzUnliZkxEZllrVUN3Z19ER3NJU19welBCMU9CdmRiaERSR0d5ZGpWOXZNQUt1M3hhc1JfZjl2UEY4U3MzSGFJMDA0T0UyT1ZLb1E0d05rQXZwU3h3dERha19TMkplZ1FUbzdCRVVfenU0STJza2lnQ3hRaGFzMnFrUGgzZGw?oc=5",
-      "published": "Tue, 15 Dec 2026 03:57:00 GMT",
-      "suggestedTitleEn": "Behind the story: Hawley introducing bill to ban AI technology exports to China",
+      "title": "Artificial intelligence shifts college computer science options",
+      "source": "VTDigger",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5",
+      "published": "Tue, 15 Dec 2026 23:00:27 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial intelligence shifts college computer science options",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "At G-20, It’s Business Over Diplomacy",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05OUM5M0Y2WkVUUnkzR2N5djhxN2I0MFVBb1llcHRsRW5FTng4Ny0tQ2RXOVZucms4Y3VhdjljNzZoMDd1cDhqblkxRXVmY0pFdFRaUFlmMVIzbkdoUUZhU3FCR2pYcGN1WVliQ1oxbkUtNEJuT2FuQi1XUFM?oc=5",
-      "published": "Tue, 15 Dec 2026 10:47:00 GMT",
-      "suggestedTitleEn": "Behind the story: At G-20, It’s Business Over Diplomacy",
+      "title": "The economy isn't doing Main Street many favors",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTJFanA3VWFoY204cUxvUjZEUmhNM2t2TE9IbTJrR2VyZ051a2R4U2lRRm9SbHduQ202Y3lQSjd3aE9NcVVoQzZiVVpsak5FZlNpc3FkcGItLVNmSW82bHdReEVGMTFCWml2cUhMbnhFZ0NFTTFMa2pzalVJeExXblZn0gGHAUFVX3lxTE5tMmRJN1ppRnpEU0l5cXRFWE1MMUJvYXhNbzFmdG9JSXlfclRVSk14TlFLeURkdVdwS3pSUEJHTXpYU2pTSWxMMWpWYmoxdDg4ZXBpYXNMMG1jUGVady01d29iME1mX05QVVZpWDhtZmZsTU9ESWtYYW9CNTlmRDhaSjdLNmVuRQ?oc=5",
+      "published": "Tue, 15 Dec 2026 14:09:41 GMT",
+      "suggestedTitleEn": "Behind the story: The economy isn't doing Main Street many favors",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "5 climate and nature developments that shaped 2026",
-      "source": "World Economic Forum",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVHFZSFh3ZGpnYmlsUkh3eEJPRmF3MUxja2U1UkNEM0tPXy1TS1NUTFBtOVpEVHFuMVdKcV9YNEhJWUx1Y0FVSTFFMF9DRXZlR1BoRG00QTQwZElzX0xGR29mb2QwQXdnY2NBU2VsWWJMTVA3eDh3OTJRRlU4THpNM3ZlSnlXNE13VnRwOW5GdmNJcUNtUW0tZTZBREdfTHliOUxCcHU3M0x0WUk0YmlsWG5sMEx2Mm5lZkQ4RA?oc=5",
-      "published": "Mon, 14 Dec 2026 23:13:59 GMT",
-      "suggestedTitleEn": "Behind the story: 5 climate and nature developments that shaped 2026",
+      "title": "The UK land use paradox: Demanding more could mean achieving less for climate, nature and food",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxYXhOV0hyZnA0REgtVTNLdHp6M2VfNFVfSU01TE9wX1FGRUZaTE1ZV2tBWXRfUWk0bEp4RXFKeFBQb1V1LS04TldZcXVBZHB5eVJoSHFvVFdFbkZzOHdxSURwVjNzbGJybzRQaW9PYmUwNGp3RVlvOGJn?oc=5",
+      "published": "Mon, 14 Dec 2026 20:20:06 GMT",
+      "suggestedTitleEn": "Behind the story: The UK land use paradox: Demanding more could mean achieving less for climate, nature and food",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Can the historic Schwartz Center help bring downtown Dover back to life?",
-      "source": "Spotlight Delaware",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEZRQWlEU2RVNVdGUExFRDM3a00ySUZsUXgzZWxnNzNRRG84RHN4Y3N6d1NRMlFUU1V6NkZtMGRNUEV3WFFYYXZ3aDI2aUpMcF9Xekk0ZFpPU0llbTdkUjNRUUhsTHQ1Sm5BemJNamNDNFBTMjRoMDVpeGJkYzNydzk4eVJyT3l1RE9QUEIxaGtscDVjTGR2SUlPODY5OC1jTEpZMGI0dWFDMlpmUU55cXNxdw?oc=5",
-      "published": "Tue, 15 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Can the historic Schwartz Center help bring downtown Dover back to life?",
+      "title": "A Ukrainian artist’s film opens the door on life in a war zone",
+      "source": "Wallpaper*",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTzlHUTQteXBJQldzZ0l2UVJQM1l5cjJKQnBzZVF4VUpRWnlSMDR0YzR1ZDVDbmJSaFhqejdlb3hzVkxHWUxQU2xiUklDVlpaVUhZQXh5b3cxQmtnNWhXeER6VUZpQWZjS3B1YmR6NnZBUFJ3SVE?oc=5",
+      "published": "Wed, 16 Dec 2026 06:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: A Ukrainian artist’s film opens the door on life in a war zone",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Historical mysteries that science helped solve in 2026",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaVhEWEt5RHpSQXpTakFvRmdybVRPM2c4N1VLYURBeWx6ejhjRVo1QXJIZGRpRF9XZWNwMkFhZkJ6eHY3amFtazhIeVpDY3gtYUpqUWVKaG41bVhvejNqb190cFp5STRncjd5ODJrOHdWVGtnNnZ2bkRrS0FtME5WbHdZbklJazhHdmFuVUJCSzJmYjc0LWJ4Q0lNajM5cFhjSFlQRnhJRnRMdUwwTTB2WlVlNkFJTW1rT2JuM1Vwc05YZlF6OXN5bFhwU0tPdS01c2xWQWNtZ2E2dE9UQUFFOEZGSllub2g2dWMyQ0pjYkZSR1NO?oc=5",
-      "published": "Tue, 15 Dec 2026 09:00:21 GMT",
-      "suggestedTitleEn": "Behind the story: Historical mysteries that science helped solve in 2026",
+      "title": "Eagle Hill Students Step into the Role of Detectives to Explore American History",
+      "source": "Fayetteville-Manlius CSD",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3lHejBUNkx6M0M0WGZBUk45MGpvRkxxd0tha0hHOE91dDAydWd4X1hsOVFmSEw2UU5lam1FdHJ5VzdaMVlmeGdaZ2Q1dVlib3ZYREpVTTRzQmVXQ1lySVFTLUxLM2NzbFptQkQ3SDR6cEZSNzcxS0IyY05MY19FS09UTUw1bWYyUFJzcktEeDVnYXBFZGkxN2JtY3dCTzctYVF5dU0ycmRJaDQ?oc=5",
+      "published": "Tue, 15 Dec 2026 20:19:58 GMT",
+      "suggestedTitleEn": "Behind the story: Eagle Hill Students Step into the Role of Detectives to Explore American History",
       "suggestedTitleAr": ""
     },
     {
@@ -247,7 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/technology: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
