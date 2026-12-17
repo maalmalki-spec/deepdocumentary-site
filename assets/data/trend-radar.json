@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-16T21:04:00.984069+00:00",
+  "updatedAt": "2026-12-17T05:52:24.623643+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,36 +11,36 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53VjZGdTZoMWdIRFNBdkF0NW1BamtvZ054SlNZQmhoN2hUZk9JTjR2dmV6SThydGw4UktZZ2JZcUtpNERsaWpmSEhZaHUzRzZoaVc3dl9ibTJILXQwTVHSAWNBVV95cUxNR0t5UUY1b2NtbWpCNEE4RlZSNHFxb0FVQjJ1a09hV2IyTnNnNWZ3ZlVfTGRDUkV4LU1nVlUwcXR2OG5RQ2tJVXZsbmNZTmJueDlJOUo0SGhfVWFPZloyZUpnV0k?oc=5",
-      "published": "Thu, 10 Dec 2026 06:44:03 GMT",
+      "title": "السعودية تعترض صاروخين ومسيّرتين أطلقها الحوثيون",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQb1pYdEo3Y3lRQUFCRUxEZ29sOVpsdnY3Y0tlQTN2QTluckVEVUxOXzFxYkxHVm50NmF4ZXk3ZWVWckYwc1M0cXNVaklacFcxQURrcTQ2clpRSl8tdVQydm1fRXB2d0x1N3N3VXVwdmlKRzdXRWhobS1zeGdnMjBtOE12bDlQMkRyVjZDamtCd2I4a3haRUJWTVhfRGtlSzViZEoxM25OVGR3eGtRTm54N0o2VWQ2dWJoOU1uYzlSSS03dWg1ZkFsZlJlSGptWmJvVWtIbG9ybkNacS1MckpGSnExR0xHTTZUSlBES0tGcXFJYm05dDlsNkdDUjVQdFpSeVpWZkFJenpQSVRGTERLZWtsTEcwX1RYT2dTQ2xhQlA4Tzc1TjNEMllRRUFCMzdOYWxQT19vWUp3LUNscEVQWGhDTlg2bVBORHFxMEpwU0wwNk5ES3NSc3o5ZjNzblVhN0lTRWd2MURaR0wxbEliXzVXeUcyMWNXUEpXREZUV1ktaGp4aWNGbDBfMF9SZV9NNlc3ZWs1MmVMUE9LYlRBT212OVlSOXFZeEJ6X1psMmxUWEdqSGfSAbsDQVVfeXFMTVZnaXJIbXdNNXBGSVk1RzQyN3h6NDV3aTV2YVM4Sy10SmZGQ1EwOUp4V2REUURpcUxwS2ZxQ3VkdmVzV0ZrYW0xd3NGYlFaNWxHamVNTHBaUThqcXg0b1FyMTJuWTk4OEpMM3Yyd1pxbC1VQk9JS2ZzS1JfWk1UNzZQblVTZG02Wk10bUR2YzNJaWVuTUpQdUd5SVJyUW9LemRNZWU2M1hxbU1CTnZtcEJydmgzSWJySFhVOVFEaktFaVNGSUdIRmpxT3FUMkZqbVdQNlBBeFBqYUJBcWhld05YUEtYQmFrVjZRR2RtMUcyUVIwT3lNN24wMXpfQjFwQjV3MHBGbm9fTlZUUDBiejlYRVRGanJhWnZ3emVoMEtiSVpVODF4cmgzNVR6SHk0R0lsclhSaWZLYkdFT0MwRW5VVFQ5VXVsblRPSFU2UHY2eVFha0JybVg1STl3RDdLMUo5d3VmLWtpVkZ0bkNBaVlNMVRTM0pJM3VqdmhfREFjSW12Y1Q5Q3dwbUpyd3lzVWowLWxoUHJwd2l1Q2RaYUw1a0RhcWRMLTdSaERvN2RtMVMwZjdURENLWVU?oc=5",
+      "published": "Sat, 12 Dec 2026 04:25:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: أنباء عن شن السعودية ضربات على اليمن عقب الهجوم على \"برج المملكة\" في الرياض"
+      "suggestedTitleAr": "خلف الخبر: السعودية تعترض صاروخين ومسيّرتين أطلقها الحوثيون"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "فوكوياما... وسجالات آثار الجغرافيا",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQRlM5WVo1Y3pLbWx2MEYxc0JwaF9QY1RmSnA5NDJsdlk3bmFOdU5qbHZBOG4zM1VvcktrMGNzS1NMN2ZLaGg5SHdNYmpJVWNJQy10aTA1S2JNYnJZOFczRThDRmlaaE5rMzd0YUdTWlVLcG9FWktrbWpvdHBDU19mZXdVY1FFQXUwTHRIYzhfN01lWkczVVpubDNjQnVrRFJQdUkwTzFOU2lJZ0VwbG5mbEJEZS1UZHhTeDQ3ZFd0VE9oal9nOEVJcGV4U2hmTm9ZNGRidE5oOXdpcHM0MGU2NzJJSTdpYU5ES0V4WG1KMUVXdnpGZXA5Qi1vNnBuVUowQVUyVjlIaGZCMlJnRDByUzNfMERVQTlrdmlqNFVydjNiRndJVW11Q2g0MllheDZzS3VDYTk4VEVWaXhDMHhtZk1GN2lYcFRkVmJtRXVn?oc=5",
-      "published": "Wed, 16 Dec 2026 14:15:03 GMT",
+      "title": "الأسهم العالمية تتأرجح والسندات تصعد مع تقييم آثار رفع الفيدرالي للفائدة",
+      "source": "الاقتصادية",
+      "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxNUTFWRDJBN0pTWlE0b1J5VGVvQm4tSVUtYWJybUduc2dqR0k1Q2hUZVZFbmthR3VjcFlWWWJzNTFuYmVWOHJaaVVzUGZGOVJoRmRwVXp2SXdnazU4R1ZSbWkydUw5eFhKcm90cFNIOG8taHJEbWF2clRFWWViYnVIWXY1YjdKR1RneDgxRHhoV21JdFA0WUVHTEFuQ0ZIVzM0VHNobkh4bjN0MWxKdGRhQTJYbHBTV01lUC1OZlVOVFRqeTdrQU9BbVZnLVhNN215WkFMN2Qyd0d6MUdDZFdnYzg2SjlYejNWMFZvbmhvUnltZGR6enFIenNoOEJZd0o4Vi02b01DUWxfaHBWTmItQ0NfXzh3anhEeEZJdy01UDZvemtoSDlKd1JuM0tBekpYNzFXc282eEZxbWFmZDVvS3VIWEN4eGM1cEI0Ykdqb0UwTGFQcU9KMzlhQTVOUjdCQVo4b0dJRkxibUNqZU1ISDVWV3lUT1JaT014am93VTRTbnR1T1pyZy1PclNiUWdBNTNrdEY1V2JYTG1fTi1iMWtCWXY2WkE4NkhOZFdRa3phcmNWV2FhVG9SU19nTnZHdmR1Tk5DV1RWQmI4R0g4cFFmZk0xdlNlc0g3SUJQNGwxbENxcURaTUpVNlZsQmplbk5NQ3RMT1duUkJFTlprRHc3MllIRFphaWFHLXdtbllxVVNGQlE0WEN1UDFyN2Y0Nno5a1AzY3UwQUlfUWV5U2dZSlZnU0Z4blItdk5MYThsZGNjbFVYdzhmTFVqUnFNTHhXbmtlc3VybXdqTHJYa0lXSXd4dTB4TVBRd2tlNV9hQ2hVZEhlTA?oc=5",
+      "published": "Thu, 10 Dec 2026 06:57:49 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: فوكوياما... وسجالات آثار الجغرافيا"
+      "suggestedTitleAr": "خلف الخبر: الأسهم العالمية تتأرجح والسندات تصعد مع تقييم آثار رفع الفيدرالي للفائدة"
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9uWU5jRW9tYWNoYzViU0xBOEY1ajFNSGptM2VDN0Z1bVhucmRIZm1LMHBvOGlRa1A4WlFKY2lsaDNldG4yQnc?oc=5",
-      "published": "Thu, 10 Dec 2026 11:35:34 GMT",
+      "title": "«الصحة» تتجه لتعديل ضوابط «بدل التميز».. والحسم الأسبوع القادم",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBISDdaNnpqODEySWhLbU80eVV1d3N3UDRDa2t1Q05uaG9DSXNsWjZIVzE1anJ6VWJVY21qajBRa2NkSlJ5RlBEVkVPaE05dDljc0xBeUFmdXl2SzUyemJJ0gFUQVVfeXFMT25xNlBGNWR2cjdsMzN6cW5jcmhjT0drS092V3prM2U1WFVVY0hWa082X3RvYXFIa1VGTkUwc3UxaHB0Yks4cTVqRnpkM3psazJvQ2NQ?oc=5",
+      "published": "Thu, 10 Dec 2026 18:22:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / كلية العلوم بجامعة القصيم تنظّم معرض \"حصاد العلوم\" بمشاركة 41 مشروعًا بحثيًا"
+      "suggestedTitleAr": "خلف الخبر: «الصحة» تتجه لتعديل ضوابط «بدل التميز».. والحسم الأسبوع القادم"
     },
     {
       "category": "technology",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز غامض في فجر الكون.. من أطفأ مجرة \"روبيز\" وهي غارقة في وقودها؟",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPd2Z3ZVpFV0M2OFpnLVc2WDlmMEoyTDBmVFAtM1RaNGkwUHFIWlN5REJLaDlvbUNyN2JRYnlJVlBXTVZDMW9za2ZBQk1rVGc2WnBxNXp4c2U1YUNFMWo5NmNyZERnMXpIcTF1YVRrclJqMHZVSVRBTGJ0Vm0zSGtRcHNHMEwwWC1fckUwazVlX0kyWS1ldjVvNkhVNTRsLUhqNmxFWkJhT2d6RWZ4UnFTeXlBdzc5MEJqbkVjVHdZVFc2ZEdYY25ERDZLOE1tdm9DeV96MGpFa2FxMGRRTlVWcFlGTE1qeHRDQmlMMDlEcnRiRkFiWjM0dzdfWFZoS2JKZVloQU1lRVdnQmw4T2FiTWRRaUZkNjE5amxHR2g3RFJVcVVVS0VUTm1zVVVsRUlsNDdCSXJuWkYzUmdQTXpVbmhHNlBtOWlyT0xwVF9YV3FkakU2YTlTVmtJRXZvX2Uy?oc=5",
-      "published": "Sun, 13 Dec 2026 16:41:44 GMT",
+      "title": "اختيار البعوض أشخاصاً لغز لم يُحسم.. دراسة تكشف مفاجأة",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCOE92UlF0UHBPMUhlNnp3bDJJSkVHOEhQNGhiUnlwbTFfTExfYmdNZnJJejI5aGR2SW5zYy1YMHE5a056U3RNZ0JWeWU1LXVZeXNmSNIBVEFVX3lxTE5SVE1Zc2V3bzduZjNVUkVzcGl0aU5UZG9GRU9oaTVZR0hVMVN1bG9DRklKSGJBdjMyajNqdGo4MGFWb0NUVURKVDJuaHBfOS1HM0FzOQ?oc=5",
+      "published": "Sun, 13 Dec 2026 11:34:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز غامض في فجر الكون.. من أطفأ مجرة \"روبيز\" وهي غارقة في وقودها؟"
+      "suggestedTitleAr": "خلف الخبر: اختيار البعوض أشخاصاً لغز لم يُحسم.. دراسة تكشف مفاجأة"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Why We Believe Human Rights Should Last a Lifetime",
-      "source": "Amnesty International",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM0FVcG1UTmRxMWxUdlBVNXBtSUdWN3BsWVJ0cXhlU0J6bFd4Sm9tZXB3OWUwelFlWDRWOGdNcjZpSWUyTXJsUTNpcVJXRkM0U2dyUV9lMDJUNHBSeW11M25CRjIyZzBlQUJNcHdJb2VrakJDeTlfWkF1R2syWkpQcjFkVU15cU56SWdRVkZncXZDWHhEQUJIOU5yZHFXejA?oc=5",
-      "published": "Wed, 16 Dec 2026 15:19:40 GMT",
-      "suggestedTitleEn": "Behind the story: Why We Believe Human Rights Should Last a Lifetime",
+      "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXMHU5SU5CLWpaenZHOVdDY1Z0QmVzc1h2VVp3bTlHRmFEeE5oOXNNZWk5QVRhbHI1a2N5NGNRczFZWmI4MUlaRlpYLXdGSm1qTG5FVXUxOWMyOFh2ajktczA0SGFCWUZhR1Rr?oc=5",
+      "published": "Thu, 17 Dec 2026 02:01:00 GMT",
+      "suggestedTitleEn": "Behind the story: Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmNCWm1ZS0IyckotblZ0SWFkaF8wdk91WU1kYUphdmN6ZkdObHRJQ1ZiN1Z4MjhqVm0zdEhlM1ZxWW1TUGtjZ2YzdUU0Z29UVFlnRHFJOTlLeVU1cWpwRXJrZjc5QjY2UnNGYmdfMTNrVnZETUhSSkFLNk16SUNuVFcwRlYyY3NT?oc=5",
-      "published": "Wed, 16 Dec 2026 12:40:02 GMT",
-      "suggestedTitleEn": "Behind the story: Archaeologists retrieve and preserve most complete Indigenous pottery vessel ever found in Turks and Caicos",
+      "title": "Most Complete Lucayan Pottery Found in Turks and Caicos",
+      "source": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVVxZmZNRGhPdTFSeEJlM3JWU25xX0Y0RndOOVUtVjVpeGJUTmotU0x3MVhDSW1wV3pxRTRtYk5JSHhETlNfV3NBNU45bUFWVndxLVZGRFVDUTVvY0NQVFBUZHdMTzcwTVhrWmU4aXhGTWZOeUU2T3FhZTVyWHQxTzU1X3ZWUlEybFpYMzhTMkVGcTdmNUVQUzNjTXJtSW9SQ0Q2LU14VjBObXd6SFdCdHJoZU9YWGF2YjAtWmpwaEpLdw?oc=5",
+      "published": "Wed, 16 Dec 2026 20:30:37 GMT",
+      "suggestedTitleEn": "Behind the story: Most Complete Lucayan Pottery Found in Turks and Caicos",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Virginia economy growing at slowest rate since pandemic, report says",
-      "source": "Virginia Business",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZ29oVDFxSHNYdzNiM0c3MWlYWnF4ZWVJQWRHbmtqRGotQnJ6empUaV9HNVlHaHhPcDUwRm4yN3k3ZkFLZHFseE9MUDF3cDhqUDhGMDk5X09oaFlQZ0xMV3NDMFN4c0N4TGYxb2hOOUtSMkMtNHIwMzYwVi1Sc2tmTTIzUQ?oc=5",
-      "published": "Wed, 16 Dec 2026 20:47:34 GMT",
-      "suggestedTitleEn": "Behind the story: Virginia economy growing at slowest rate since pandemic, report says",
+      "title": "2026 business in Philly: Local leaders offer perspectives on the city’s economy this year",
+      "source": "Billy Penn at WHYY",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEhMQUJNWVhxZFJaNWgzeDJxdXFld2NiTDVHdzhkaXRqejAxU0gxaDV5TXpnU0NUbDZKeUwyaE1rUmNnem5zZVNZbXcxRTdiNTFxbkkzNDlUdUFmUnpYNFFfQmprZlhrcEhRZWk5UE5DSURnNDN6SUs2UjR0NXhEa1BZa1M3WHN3dExfSEJHS21NdW9GM0xrc3VEOG5lNFUzRXlNbzlJOTk?oc=5",
+      "published": "Thu, 17 Dec 2026 02:00:13 GMT",
+      "suggestedTitleEn": "Behind the story: 2026 business in Philly: Local leaders offer perspectives on the city’s economy this year",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Climate Champ: Kenya’s Little Miss Environment",
-      "source": "Bluedot Living",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51WjVEdmZkaEs2YnFwS00xQkFVdzJjZ250NkVRZ3R4UXFiR0NBVFdCNHlwd3h5NjE4SW4xekxCTXdxU1U5WVNlTm40OTM5TWZCbXBJZnlKR3BxNzkyN2lZc2U0Uk12TGVtU0RNT1pKdk9zYWhsNGEwTUIydw?oc=5",
-      "published": "Wed, 16 Dec 2026 17:31:57 GMT",
-      "suggestedTitleEn": "Behind the story: Climate Champ: Kenya’s Little Miss Environment",
+      "title": "New research shows how nature can shorten 1.5°C climate overshoot",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2ZzR3WEx0TS1TRDFvck5rWVptT0VmOWhaZWQxZG5xVDZjYl9FZDFRQktlLU9jbm4zT2xKbzRNN3llRVkwbW81cm5nSEZwdkNWdHFuNFFBQ19Lb085V0p3c2RxRXR6YmtTYXFzMjljUGNFT1ZYRTZNNTFXZw?oc=5",
+      "published": "Wed, 16 Dec 2026 21:20:01 GMT",
+      "suggestedTitleEn": "Behind the story: New research shows how nature can shorten 1.5°C climate overshoot",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Turning scholarship into action",
-      "source": "UC Irvine",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpYzZpQUZQdUpDWDJsdzFENXY5MExfUi1zUTRxLVVNZVZOY3pJZk1PdUExREJfamFYWHJTb1lsWFI4VkxGLVdTNFR1RHp5M2J4ZDRJd05xanRGVlM0SHh4eGNZb1hKZlZuVS10MXdB?oc=5",
-      "published": "Wed, 16 Dec 2026 18:58:30 GMT",
-      "suggestedTitleEn": "Behind the story: Turning scholarship into action",
+      "title": "Nine CEHHS Scholars Ranked in the Top 2% of Global Researchers in Their Fields",
+      "source": "Utah State University",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmR6aWxmU0wzWmtUNUp6eVFqVXJBNlE1Sk9UdnFDNWcweFVYSnU5SHVab3VCa3ZpV1NlN0hiOU1LS3FQNHdWOXZFTURQeG4wLVhweHpTR2EwZjV1UWdPUHdpdnpDV0gyY0puR2d3TXFMTUp0dlF1Rl9qOUx3VUY0SjZBWU9TOHU1UEUySEtUdFJ6b3ExS3FJU3A4alFaZlFSeHJSUXJNX0NNaEVIdWc?oc=5",
+      "published": "Wed, 16 Dec 2026 22:30:58 GMT",
+      "suggestedTitleEn": "Behind the story: Nine CEHHS Scholars Ranked in the Top 2% of Global Researchers in Their Fields",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Santas, bar crawls and bad behavior: A doc exploring the origins of SantaCon screens at the Texas Theatre",
-      "source": "www.kera.org",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTElQbTNQRWNzaEE5c1VmaEgwd0lOeVlzQ2w5d3V2OThxUTVEVm5KTDFVbS1VZE50LXc0S1Q0cDZoaWkwWXpNS3RNTXBHbUdGSnAtUklmd1VLemR1X3RDV1FBYlFnRTVTcHNITGRTTVJRWElUMC1kbEVCTmx2Zk1aV21JMGt4YTg5WkZGcmw5TFVZSmNHMjg0eEVjS01TYkZhR1FNM0w5dVh6bC1LT21pN2ZpcmI2emFYVEo2aWVCZlBPTUFMeUNyM0FGcXh1VWE2?oc=5",
-      "published": "Wed, 16 Dec 2026 12:56:58 GMT",
-      "suggestedTitleEn": "Behind the story: Santas, bar crawls and bad behavior: A doc exploring the origins of SantaCon screens at the Texas Theatre",
+      "title": "Documentary ‘NAZA’ examines the civilian casualties of Israel’s war in Gaza",
+      "source": "artscanvas.org",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEw0VVZvaUdvdlQ3UjRVNXJtLUZVWlpsWUNTclozRVZFd1FLMDUxSEJiTU5MMF9MWlpCUEFOMzdlZVN1MkJtNXlIY1BhM3RNbnpKdEcyU1QxNHlMWHR0aUd6cDdVQjNiamlvZEh1c280em5NaWxCcTVIQUNUTmVIdWM5ZWw5UDV1NkRUMGdrczUxM0RuMmVEM2kyNUNuUnc3akNTR0Rn?oc=5",
+      "published": "Wed, 16 Dec 2026 23:35:00 GMT",
+      "suggestedTitleEn": "Behind the story: Documentary ‘NAZA’ examines the civilian casualties of Israel’s war in Gaza",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The mystery of the Black bandsman",
-      "source": "National Army Museum",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15Q2ZyN2lfdU1DdXJxbWw3RjN6UWZNTjVHNE1xR09UbXdzdExiWmdhdmROYlBwTWNYclNpZnpSbmk3a0JVU2pZTklBS1BqS1ZzZ0NpYUZnQm14WVF3bTVUWll3?oc=5",
-      "published": "Wed, 16 Dec 2026 17:59:54 GMT",
-      "suggestedTitleEn": "Behind the story: The mystery of the Black bandsman",
+      "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
+      "source": "Upper Michigan's Source",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnRzMXpiZTRGRjdXMW5rUzFCUGRQXzZQTjNScGJJaks0SUxxc0pPOEE4dXhaM3EzWjdOQTBTU2JVSko2aXltcWN5LUxVRmRIWHZDUnlqc2pOay1jVHRseXlmM2hvOFdBY3ZpZ2hudjJwX2J4cnhZSzhYTndmVml4RldqQkNtcjVqT3dEd1NhZTZzdWg3am43d3hEMVN1Y0pWYXNwUGR3OWh1dzhNOVpJZnQ3YzBLNHBIX1dNOUNVZ21IOThrQzlCbElVTW9yZFk?oc=5",
+      "published": "Wed, 16 Dec 2026 21:04:00 GMT",
+      "suggestedTitleEn": "Behind the story: Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
       "suggestedTitleAr": ""
     },
     {
