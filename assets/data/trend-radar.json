@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-17T13:04:30.481415+00:00",
+  "updatedAt": "2026-12-17T22:04:51.053541+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "آثار الذكاء الاصطناعي: من الخوف من فقدان الوظائف... إلى «القلق الوجودي»",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNUjFhZ1VneGlWemx2UFZLblR3N3JuOHRUbGxfSzJWN3h5Ty1NQ0RNTU12Rk9JTUJ3dzkxVWRRRlZ2SURCRWk4cG9NRGZTTlZuZlNneU1OTnhqaE85dG1fbjBTWEQ3ZTl5R1ByVWI0aFMxQzBjRHlhek9BUjFib2JtTmMyTXNKNDMtMWl3SmVMVkY1a2o4djlWTFVvNFR0M0NYeTJYTW5fWjVLYlVxUmZkWjdjczR3MEFFbGtOWVVJV3dXQk8xWVFkZG5yNThPdVBBaFk0d0d6a0dhb3hCRnNpQ3RRNUFzX1BJN3dLTGJrZU42YkVCMnhQdkZPaUN0Yk9aSDBxaER5UGVPeVRVVDRHd0RyNHR3dFhBc1FDZVBsVjRCOXk2MVpyQzhHUVVzY1hFMFpwTzFaOUtlVkYySEhuTmZvSGhBQVppSUxDZHNwV1ZQYk1GZVFYOUhTWGVFWWw3RmpUcWN1WVJRVXYzU0ppdHBwN0JuTVRfWTF3X1p3X1BpcU5yRlkzTDc5ZkNjTG5MeFhadG1PN01TU2JCUjZ4TFp0RTdQNlcxX1lmT1BmazhqSFNjOFA5SmFhV09FTHNVaWtZZHhTMXVscGlVUlhuUmZfMW55dDB0XzE5QVBPUVVNeHZiWEhZSGRTU1hfVEtoZEpQSUZ4ZFFBRVdqWkJ3TWVfUmY0WEZld3pBaFAtcHJVQjFmZnZoNjJjMW5CRk5BOHU1Mm9MWQ?oc=5",
-      "published": "Thu, 17 Dec 2026 11:43:28 GMT",
+      "title": "مصر تكشف عن مقبرة أثرية تضم مقتنيات نادرة بالأقصر",
+      "source": "سكاي نيوز عربية",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPWUVlQ3Rtd3R2ZVZ2dW5sVFRITlg5X3JBQkEweEZQU2RsamZMNkk4aEY0MnQzOEJEMlViOGJIQWJidWttbENVbDV4LWYtaTNVTFNGVnBmTWFPbXRVU3lTbmJ5cUNxTHE0NGtsQ3E3TjBPd05lVGhITU1sMmF1Tm8tVmE3S3dFR1htZmE2eUVVTWhDZUE2NmtoQUo2QmlOdWhGR1dwWEhBc0lpcjBISHdYMmV2LWNxZkNiWVhob1BtYTI3VXhRaVEwaF9nU25IWFprSXdWekpoLVB5YTduWGZKMDdIQlQwUE91OHMzSW5oQ2s2ZG1NQkVSeTVuZE5haHlkWGtFUTVMMVhUZktzUDIyTWdyLU41QUxQZmpyRDEzMDN3dFNtQWU0R1FVdE5sQVFITHVpWmJnYm9XWDJrUUtVbXc5dFlfcUMzUkFxcHZlUHYzcUwybU9fOWptcHBCdUp0Sm1EeUZ0ckpkTnhjM0w1bF96SGZuZFVYMkhBaDZlb2ZzQThjUjV3WHVhZ3Z6ZmNnM09JQlNmVjNhZTRVS0kyUkdJMNIBowNBVV95cUxPWUVlQ3Rtd3R2ZVZ2dW5sVFRITlg5X3JBQkEweEZQU2RsamZMNkk4aEY0MnQzOEJEMlViOGJIQWJidWttbENVbDV4LWYtaTNVTFNGVnBmTWFPbXRVU3lTbmJ5cUNxTHE0NGtsQ3E3TjBPd05lVGhITU1sMmF1Tm8tVmE3S3dFR1htZmE2eUVVTWhDZUE2NmtoQUo2QmlOdWhGR1dwWEhBc0lpcjBISHdYMmV2LWNxZkNiWVhob1BtYTI3VXhRaVEwaF9nU25IWFprSXdWekpoLVB5YTduWGZKMDdIQlQwUE91OHMzSW5oQ2s2ZG1NQkVSeTVuZE5haHlkWGtFUTVMMVhUZktzUDIyTWdyLU41QUxQZmpyRDEzMDN3dFNtQWU0R1FVdE5sQVFITHVpWmJnYm9XWDJrUUtVbXc5dFlfcUMzUkFxcHZlUHYzcUwybU9fOWptcHBCdUp0Sm1EeUZ0ckpkTnhjM0w1bF96SGZuZFVYMkhBaDZlb2ZzQThjUjV3WHVhZ3Z6ZmNnM09JQlNmVjNhZTRVS0kyUkdJMA?oc=5",
+      "published": "Sat, 12 Dec 2026 12:01:05 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: آثار الذكاء الاصطناعي: من الخوف من فقدان الوظائف... إلى «القلق الوجودي»"
+      "suggestedTitleAr": "خلف الخبر: مصر تكشف عن مقبرة أثرية تضم مقتنيات نادرة بالأقصر"
     },
     {
       "category": "science",
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "\"إف بي آي\" يحذر رسميا: الذكاء الاصطناعي سرّع هجمات القراصنة الأخيرة",
+      "title": "الذكاء الاصطناعي يبتكر لغة لا يفهمها البشر.. هل اقتربنا من نقطة اللاعودة؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNOWptV2FEVjlCUFFZM1JJV2Y5eFk4c2E5aGhhXzRQc3hEcm1vVHJ6bXM0alN6cWh5MXh3UUhWcEZMci0xdnJaa3NhMV9CS1RHSnRReTRLcHVJZ09ST3Q4TzhIMEpSdEJjM3VfT0dBbVctbzNzei14X3gzV3E2WXlZZjBJc2ZIWmtOeFRGcHZRaXB4U1BrZ0hHUVpOdlBSWDFBbzFkVGpzWW9OenljbkdCeDM0MjZLckRxV3lCaXBhSjQ2UjRaX0w2dU5UajBQX0tULU53WHVjS3lKUG5qOGw5WU5SZDNjamhidWdHbXI0alZacmI0QnJEWnBSeGl1MGFTQ1hZY0VJVG55Z0tTY0NUYTVrSGFhVkFCTHVzRURqTGNfTUxIdGl3M0IzOS1FWFVTZ2JaVC1XWHR1YVUyUmNUSXFIM1RJbVRxcjlpMw?oc=5",
-      "published": "Thu, 10 Dec 2026 14:23:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRmdoSUk0UnozLWxFZTFyNEtSOFo0cVgtRHlUejhuNVZGc0k3N01PYXRKbEFqV0pZZmZhQU1QSXZsQlc1Umt5VW9mNnd2djFURWVsSUZlMEhRa0w1R2xzbmpUcTFSdWJsT1pVY3Q3b2Y2ZFhmcHY4MS1JMXRzaDUwbEx5RzJBcjh5QTlscnpTdkV1blR5TTBhdlpzSW91M3FEc1ZLcmdpYTJWVnp6NWU0ekxUM2NQZTBWNUlPd1cyelctWnNHdEx4V3hPa0J3dXQ0NE4wVjJJbWJmZ0NaYmFKZDdGMmdMams0T3JqTnV1SExaaHo2NjFKYzhKVGdjbHdvQ0NOQkQ5M3FDRjd3UllBODNDeldpOXhqUG5Ca1FCclgzMGo5bDF4WG02bkpGbW05ZEFVNGExQkV6czV3UzVUVGJuRDR5X1habEREWjFqQ0FweDFKdFd1ZQ?oc=5",
+      "published": "Mon, 14 Dec 2026 06:52:46 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: \"إف بي آي\" يحذر رسميا: الذكاء الاصطناعي سرّع هجمات القراصنة الأخيرة"
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يبتكر لغة لا يفهمها البشر.. هل اقتربنا من نقطة اللاعودة؟"
     },
     {
       "category": "economy",
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BZU12WEdmYnM2V3BiN19NNGM1Ynh0SHdRd1RPTzR4VER4RVZiVEtjYjkzS2pfTEVIaVdlWFRVbTVBMVVSNkE?oc=5",
-      "published": "Thu, 10 Dec 2026 23:50:57 GMT",
+      "title": "علماء الفلك يكتشفون المجرّة الأكثر نقاءً",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQXhlMXZWaTZYTi1VMGNpQWxUaGNZLWpGV19HTU5reU93eUpKTTZjSFBsTlVKeWI2bldlUkctX0JUOEw4THI2UXl1cEZKdjBCMlpUbE1lakZBM3l2djFURzYtSDdnZUU1R2VhNGxWYkl4ZUlGSENicm9faUVLQjVzczZWSlE4NmE1bDhDcEViNWFpWEpzd2prMTJZUmNSblNkQ0ZMVEhUd1hwV3ZCcFFqVTM0ZG85ekpfVVpBNlZTX042T0tuWjZueEZkcklmUS1PN2dTX2UzekMxbG9ielFGcFpaWDRhRFJWT0NrTkQxU0FjcEFJSC1RN1pMaXp2dzhMNEpMemFWMGZJT2FUd0kxQXdSVGZPZWZTeEpYWW1PLWdFYndPQnJQRzN4WDBIM2d0Z0Q1NHEzQ0t2azdwTE9MMENrVU1IdXBjZFUtWXNnVHRnTkNaMXNmeDN5aHR3TVlac1NnSkdkY2UzY0VncU9JemZJempzNHNxVjBIN2tYMnA?oc=5",
+      "published": "Thu, 17 Dec 2026 00:18:49 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / مركز مستقبل الفضاء يطلق أطلس قدرات الفضاء لتعزيز المعرفة العالمية بالفضاء والتعاون الدولي"
+      "suggestedTitleAr": "خلف الخبر: علماء الفلك يكتشفون المجرّة الأكثر نقاءً"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing",
-      "source": "Amnesty International",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
-      "published": "Thu, 17 Dec 2026 00:01:00 GMT",
-      "suggestedTitleEn": "Behind the story: US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing",
+      "title": "Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXd0dWlWWjV5YnZLRU9HY1JTRzhOLUlUR1V4VWlLQ1JhUzZZUk5VMTNCcnl4eXB6c1F1b2VYQ3pYQ0loMGdoVjBmSHlVemh3TlhBcmNYbkZQSzNrdU5lRGZORS1kLVJ1UHFZcjFnQUtVRG9obUUwOV9zYm5BNWh6WTBHNlRjaXF3S1VZUmdQYUtFelJKa1BVVjN3SDQxUQ?oc=5",
+      "published": "Thu, 17 Dec 2026 10:00:35 GMT",
+      "suggestedTitleEn": "Behind the story: Iran Is Using Billions in Gold to Elude Trump’s ‘Stranglehold’",
       "suggestedTitleAr": ""
     },
     {
@@ -146,7 +146,7 @@
       "title": "2 discoveries in Türkiye make Archaeology Magazine’s top 10 list | Daily Sabah",
       "source": "Daily Sabah",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOTNZWFRTZGhxWl9QQjhJakwxR0p6QWdCSU4tVlNBeUpGbzNXbHA3ck15aDZJM0RIQkwxcEpEOXA1T0t6ZWtHMmxYUGo1TF9yMl9yX1c2WnNDbnZVc1BSQjZ6TUdDOW9teHlkRHJNTW9XYXpJUkZ0V1I0cXI5SWJBdEhMM1JLOTgwcUYtN19Ic09FTXdrUkVmZDFaNkFxVGpyVXFMalF30gGrAUFVX3lxTE5KV1NHVWcwaE8zcXdBSFNXTDdRZTNUNmxFdHhfWi1vSkhzVVNXYUJ2REFzUTg3QWdZcjV3d28yd1B6eVQxLW9yOUFLc09hbmxKOHoyLTNsR2IzTmZ5bkNBLWdxRm9oUndnNFZrOFVoZ05NYzh3RjdacTBzTnJWMGNXQXNWRHVXSkFCc1B6djVaOHViLWhUYTRsNHZ5d3BHZlRjQ01WQnFjbE5kMA?oc=5",
-      "published": "Thu, 17 Dec 2026 09:44:04 GMT",
+      "published": "Thu, 17 Dec 2026 06:44:05 GMT",
       "suggestedTitleEn": "Behind the story: 2 discoveries in Türkiye make Archaeology Magazine’s top 10 list | Daily Sabah",
       "suggestedTitleAr": ""
     },
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Overcoming data fragmentation in drug discovery research",
-      "source": "News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOEotU19PWG5BaEw3LWhLZ25qME9LcWhHcTUwTGlTOXQ4cU5EQ0xlMTJzZlFqdU5JQkFEZFp2RDFubjh3dDJpQXU1ZmduX3JWUUpXOFJqZkZhenBRMzRfaXEtOFFCc1lBWXk4UGd5b2Naby1QcU9Ed2xOb0NURkR1a2xrX25BVkVVeHdKaTVoOUJ0ek0zd0UteFlMeFp3WUJITk16a2VuZw?oc=5",
-      "published": "Wed, 16 Dec 2026 13:32:00 GMT",
-      "suggestedTitleEn": "Behind the story: Overcoming data fragmentation in drug discovery research",
+      "title": "Harvard Medical School’s Top Science News of 2026",
+      "source": "Harvard Medical School",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14WERnRk5KSEVTbGJwdzVXcDJLZEtGZFNnalZFV3RxV3VabHZjUi1pYU5Bb1hMOWVlNVJkU19zRXFYWkNrMWJTZXMzLUkwR1ZjMXo1S0ZoMFlKclJMZFBUUUxURzNEU0NRaXE5UWpIM0VpMTJnUjNSak9YcFNGMms?oc=5",
+      "published": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Harvard Medical School’s Top Science News of 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "2026 business in Philly: Local leaders offer perspectives on the city’s economy this year",
-      "source": "Billy Penn at WHYY",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEhMQUJNWVhxZFJaNWgzeDJxdXFld2NiTDVHdzhkaXRqejAxU0gxaDV5TXpnU0NUbDZKeUwyaE1rUmNnem5zZVNZbXcxRTdiNTFxbkkzNDlUdUFmUnpYNFFfQmprZlhrcEhRZWk5UE5DSURnNDN6SUs2UjR0NXhEa1BZa1M3WHN3dExfSEJHS21NdW9GM0xrc3VEOG5lNFUzRXlNbzlJOTk?oc=5",
-      "published": "Thu, 17 Dec 2026 02:00:13 GMT",
-      "suggestedTitleEn": "Behind the story: 2026 business in Philly: Local leaders offer perspectives on the city’s economy this year",
+      "title": "Study: Black-owned businesses contribute $520 million to Summit County economy",
+      "source": "News 5 Cleveland WEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUTJ5bGpvdF81ZC1DNnNGTWZvYTF1ZlZtQUp4MnZQTGxWdHk5cWk4bmUxRHhORlpqSWFvNllkcmxVM1EySzFJcnc3NmZwTEVkaEdncnpKZWhENkd3RFJXZlFrUVRnS0ZBcHNxdGhLSGk2X2FQYk5GZkEySXczNEkxMlhQaDNGUDlNZENNUXg4Rk1HUW5tZTdGVDdWbi01ajg2ekhIWDJoRU85M2pRVWwxQ1NsYjJyajM5emx6Z0JVWFI?oc=5",
+      "published": "Thu, 17 Dec 2026 21:03:41 GMT",
+      "suggestedTitleEn": "Behind the story: Study: Black-owned businesses contribute $520 million to Summit County economy",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "California’s Landmark Plastics Law Could Prevent Millions of Tons of Plastic Waste and Climate Pollution",
-      "source": "The Nature Conservancy",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vdlhWUS03RThmREpBZE1xY0xuZ0dhZEdJV29OZ0JaR0NIZzZGdEZ1Q1ViMzhTcG5CN0gwUlY0bTh0eWxaZVdCcElqOFdmOFdvT1BuUzU1eFZVZXQ3dzMwNVlIbFJId2xMM0E?oc=5",
-      "published": "Thu, 17 Dec 2026 07:16:34 GMT",
-      "suggestedTitleEn": "Behind the story: California’s Landmark Plastics Law Could Prevent Millions of Tons of Plastic Waste and Climate Pollution",
+      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "source": "Carbon Brief",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOWh0MU53QVRsMVJEd1ZEZXVvRkxhT3djNzdSZTZDTWYySWRjMG1RVF9DdUtmbnFrUXhhemZEb201eWkwRFlnTTQtWEcxdGFCVEJValROdkhSYXlYRl9ScXB2aFktNTYwRlRUNEFOQnFON1V5eGFINWo1YTZtQ3pKSU42MklUMEFCSV9fVHZuY2NYZmNwSFE1UUt6RUpxaXFONVB3?oc=5",
+      "published": "Thu, 17 Dec 2026 18:05:59 GMT",
+      "suggestedTitleEn": "Behind the story: Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Nine CEHHS Scholars Ranked in the Top 2% of Global Researchers in Their Fields",
-      "source": "Utah State University",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSmR6aWxmU0wzWmtUNUp6eVFqVXJBNlE1Sk9UdnFDNWcweFVYSnU5SHVab3VCa3ZpV1NlN0hiOU1LS3FQNHdWOXZFTURQeG4wLVhweHpTR2EwZjV1UWdPUHdpdnpDV0gyY0puR2d3TXFMTUp0dlF1Rl9qOUx3VUY0SjZBWU9TOHU1UEUySEtUdFJ6b3ExS3FJU3A4alFaZlFSeHJSUXJNX0NNaEVIdWc?oc=5",
-      "published": "Wed, 16 Dec 2026 22:30:58 GMT",
-      "suggestedTitleEn": "Behind the story: Nine CEHHS Scholars Ranked in the Top 2% of Global Researchers in Their Fields",
+      "title": "It Takes More Than the Individual",
+      "source": "Association for Psychological Science",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSFU3dzJXNFAyRWZ1M3IxelBwX056STlmNHREYjBNR2J1VW1SaDFrYnBfYk5scHZEVTc2bTFVWUl3QXlZVVJKMExmczhTZVd4dWNwUG1ja3lhRWFQX0ZFLVVYeHRhcFdBbXQyQVZxbnhsMWtxbnRoR09LUWd6aWJWQnZ0VkZBS0NDM1FmYQ?oc=5",
+      "published": "Thu, 17 Dec 2026 19:07:01 GMT",
+      "suggestedTitleEn": "Behind the story: It Takes More Than the Individual",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
-      "source": "Upper Michigan's Source",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZnRzMXpiZTRGRjdXMW5rUzFCUGRQXzZQTjNScGJJaks0SUxxc0pPOEE4dXhaM3EzWjdOQTBTU2JVSko2aXltcWN5LUxVRmRIWHZDUnlqc2pOay1jVHRseXlmM2hvOFdBY3ZpZ2hudjJwX2J4cnhZSzhYTndmVml4RldqQkNtcjVqT3dEd1NhZTZzdWg3am43d3hEMVN1Y0pWYXNwUGR3OWh1dzhNOVpJZnQ3YzBLNHBIX1dNOUNVZ21IOThrQzlCbElVTW9yZFk?oc=5",
-      "published": "Wed, 16 Dec 2026 21:04:00 GMT",
-      "suggestedTitleEn": "Behind the story: Great Lakes Shipwreck Historical Society discovery solves a nearly 150-year-old mystery",
+      "title": "The Mob Museum Announces 'Digital Defenders' Investigating History Education Outreach Program Sponsored by FBI Las Vegas Citizens Academy Alumni Association",
+      "source": "Nevada Business Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNX3ZuZUhNQlJpbTlCOE9hdUJoNEJRVlh4bnlqdU9qSTRPSC1UM29uZTN3OEdxb3d5cENxZWxTSjFfbHF3akhaYnFUMnNzWG1YSl9oeEYtVWVtdF8zSmdNUm53TDRudThXLVJlMVZUbnVDTHRHODluOHZEemZKY0FWdzNTYUVHQzJjVm5vWDFtcW53ZUpqNTJ6alktUktxNTZNc1Q1UmJyald2b1NXNktXa0VHc1F2d21rLUFCTU5sbWRQdVFacnNlS1BYcnNYanFlbDhJU3Y0QUdubHZMYUtkYkMxREhJWE45QkdRQ1NMbFVBWFZxblplM2dIQ1VBSThVMTVuRllWRndrT2NualhSVmpfLWJZZHBkSnc?oc=5",
+      "published": "Thu, 17 Dec 2026 19:29:36 GMT",
+      "suggestedTitleEn": "Behind the story: The Mob Museum Announces 'Digital Defenders' Investigating History Education Outreach Program Sponsored by FBI Las Vegas Citizens Academy Alumni Association",
       "suggestedTitleAr": ""
     },
     {
@@ -242,10 +242,14 @@
       "title": "AT&T-backed space exhibits bring hands-on STEM discovery to Coca-Cola Space Science Center",
       "source": "Columbus State University News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHgySEk3T2JiR2NFODNneVRZT2FPZXVDYXZwVnNLUjZVUWp5ZHZPZHdqd3NDWDBUN005RWJvNk96alFZMzNhQktSMUcwVjBiZ05UblJWNUI1N090bVRKMmJOb0owdmJWaDNjbmxNX3dnRzFFT2t1OE5vNlVkcENPUGJ0b3VWX0dOZktIcUtnRTQ5b1hSUjAwM2txMEViZWNJbGZZZnRnNXNRdi1mbWZQSmFQcGFQQUNhNTU1b1lSSFAyQ3BQakE?oc=5",
-      "published": "Thu, 17 Dec 2026 12:41:21 GMT",
+      "published": "Thu, 17 Dec 2026 12:41:15 GMT",
       "suggestedTitleEn": "Behind the story: AT&T-backed space exhibits bring hands-on STEM discovery to Coca-Cola Space Science Center",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/science: HTTP Error 429: Too Many Requests",
+    "ar/environment: HTTP Error 429: Too Many Requests",
+    "ar/space: HTTP Error 429: Too Many Requests"
+  ]
 }
