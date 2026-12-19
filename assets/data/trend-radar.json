@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-19T12:07:25.004403+00:00",
+  "updatedAt": "2026-12-19T17:04:46.070932+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "بعد مهاجمة الحوثي لمحطة كهرباء بجازان.. السعودية توضح \"حجم الأضرار\"",
+      "title": "في استقبال وزير دفاع السعودية.. هذا ما قاله ترامب عن إيران والحوثيين | CNN Arabic | CNN",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUdVT2lobmlLRTROOHVFNkxLY3RMX0Y5Qm12eDFhYzN3MzhaYkRmclhxTE05eTVJVGU5MmNfQ01xbHdZZTl5cG9pR3ZVSXJJcC1RZllFQ0EzOXRBUXFITGkwNVZ3Z0g0dVE3Z205TEpfOXRHQVdIX21ya1p1d2ZMUXNlZEdVcTZleU45R0kyVHlxajUtQUMwZXl2M1pLZVV5VWc?oc=5",
-      "published": "Wed, 16 Dec 2026 22:56:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0x4WWpPalpOQTBrdWdSMnVfM1RXU3JKX1pyUFNHbEczRjUzUkprcXlic0tRNThHQ18yYUdlN1RyWVF3SjJFLTBkSUEwcmcwc0VuUFVjTERua18tSlgwZ0xrZUNQZWNmVXp1RnZpQmFFdUFLR1hEVHZjck1FcDdGb1lXXzRFRWhWQ2R2dDNBdnJheGJSNnF0SThmanJNX2FqaDJmM1N1Zmp0OTI1QVhkRFNoQjYySkx1LWRyWGJ3?oc=5",
+      "published": "Mon, 14 Dec 2026 04:50:54 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بعد مهاجمة الحوثي لمحطة كهرباء بجازان.. السعودية توضح \"حجم الأضرار\""
+      "suggestedTitleAr": "خلف الخبر: في استقبال وزير دفاع السعودية.. هذا ما قاله ترامب عن إيران والحوثيين | CNN Arabic | CNN"
     },
     {
       "category": "history",
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "صندوق النقد الدولي يترك مصر بـ«نقاط ضعف رئيسية» في الاقتصاد الكلي",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQRldDN1NNdUt6OTU1REVqWENabW1WOXNsT1czRU1lZzdXS2xEWlhxekNlbk9mX3VTSlRmYktKSHJsNWthdlRWTWZFMVZ1QjlmQWdqS1Zjc2p5ZmpOdm5uYlJTVFVnV1ZuYzJ3aVNURFZpVlh2QjZXQ3lLZzNKWGlEX1pYOWczbGNrUG8xWXlDbmE1bmJpeFduaWxCN2w5aGhwRm0tRkJUc29TVDl5SVh2aTVRTFE3S0ZyVkxienN0VGpyUzBBYWx6WHBMXzBlRlRvNHRiVHZ0MmU4QjJ4TmRVOWludTY4M2lzTUplanAxVERVQUhjNWp4ZWp4Z2pjZUVLN3p6Y2dOVmRSYnBaYW1CaDdSV1NDcnJoTkN3WlB3RnNIeDJneTFqMTNUeDNlZ1Awb0RaTDNvX1ZwdUtTeWk3YVh6VXJGdmZMSGVabVdhb09rS1BxSmpjYkpJdXBnUkxtV3RXYWhJRVhKSFJCZ3kzTGJ3N0dqcWlPY0JMVFhoenRjWGpQbU1KZlJqd2lRN2tXSng3YTVYWXN2aEtERE1JbFlIQ3lyUzZOOG02ZGFDX0F4OWVrUkhyaDVGckRTRV9MazFiR0lDSmNKLWxKb05iNUEybkx0WV95b21fXy00SlBWU0xybE9VYS1RZk5oOGtPcDhRMnlsVDc5THNMai1sdGhXS0haVE5Xb0NwMWh0UDIzY2xPOXFDYVZCZTE1MXF4TzAwdUFZT2JpMV9EY2NaMzhRSEM5N2M?oc=5",
-      "published": "Sat, 12 Dec 2026 15:16:00 GMT",
+      "title": "اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟",
+      "source": "الشرق بلومبرغ",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPdHhpaWhRNkRMSlJ3a0xIcXRYX2NQRVFNWXc4dGpJQjNia1FmUHo2cTF4SjFxTmV6Y0cxRWM0bjg4ODVyR2NGTkl3YzlSNndOd0xZaXE1NHh0eUhpaWVNbElZb3NOWEhsUmZzU0FVeHUtbnp0emQyNVc4V1I2Mkw2SFl3WHJoSzMxWEp1RS1zODNEQXUtcWtnN0M2dHRYbXRFby0tdk42T0tHRGc3d3J2OWZuWkIwVlU5enB2OS1mQU9yeGJjY0JHRkFBZzN2VUtoaFlFcHpiaUlwUEpYb0FaN1N3Zl9QU0ViLTdMS1ZWemhVWllaaWNtU3B1cWtybmFsMFExM2U4UmlEbzNjb0Z2NkxuVEx2YzRuYlJlVm5waF9uY0M3eEc0clJZNV9PcF8zX2NjZUlQUHFrZndaQlRtbktqcUlsbHpxN3gxMG1yVm5lN3NqeF8zVWVCSEs0RkQyRDBfY2FmQjdTMVotOEx1ek9ickhGNXl4U3JtNnhQQzBXOEwySzJHUEFRNU9XZ2JHUnN3U3o3X1dkRGZNRW54UUFTMjdYc0FtMWpyNmtaWjdDekFOQzN5cFRTamZ5VTZiekJ4RTZCUmxnQ2psREJ2ag?oc=5",
+      "published": "Sun, 13 Dec 2026 12:55:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: صندوق النقد الدولي يترك مصر بـ«نقاط ضعف رئيسية» في الاقتصاد الكلي"
+      "suggestedTitleAr": "خلف الخبر: اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟"
     },
     {
       "category": "environment",
@@ -83,12 +83,12 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSXBlV3d1LWZyU3lPRXlRZGxsbkNMVkItNzNuRXBreWFpZWNzUTVKV2c5VWYtTm9TTkl0d1l0aFhRbElqQm41VGpTSHRIMENMUFg5aGtzZ3YzN1ZBaWtjUk9fOW11MG5mbWVWaVNxbDMzYUVnYm1heXoySEVxa1VmNkhtRS12WXVTazE5WngxeWRMbzhWXzNBQzZIVjJ4YlJ0WUxWcHJfcEtNSmhaTWxfWHFKbmQ3ek8zNzdkS2VnVnJBRHZMYUoxWnVtbWZ5ckhkMHRYTGo2ZUVYS1hrOFU4ZC1tOUJPMVo3SGQtN1RzM3d1Ukk2Vi1xNTd1V0RqTm1EemdBbEpuc0FLTXF1RzJDNXNEeW9wcFFYMl9SMmhsMWIzUFhMVVU0V2M5NGxtaDBqbnc?oc=5",
-      "published": "Mon, 14 Dec 2026 11:25:16 GMT",
+      "title": "تسنيم لـ«الرياضية»: الصورة حكاية تجسد نبض المجتمع",
+      "source": "صحيفة الرياضية",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOd2FJcEdGTHl6Y0haZHRVN1dZLUlKTWQ2ek5Uc3AydUh3bTRUTnFQdFpkQVFzS0JWZ0NNRkVvYzZVVEo2ek8yS2wwZktPYzJmNm1NUzBkcG5kN1lYeENISDFTa3YzUV9hUDhMT0F6QTNqdWNlVlZpMGhwWFduMEhUSnJvS2ZzRXd6T1NtSHVJZGQ5RFlxbVdhVFl5Z1F5Vkk0WXhrRkI3dEtJWTFzaEp4bmRuSEpVcWpSMkNsc0NFSnZhZmFkdkdxN1lPcHkzR04tRkpTNzdQNlBDdnBZb1B1SnRoMUl3TWdIcXFheEtYOVQ5bE16bzZEVURnTlVGVThPeTVweGpVamZQVEh4LWVtS2JhbnVuQW9lUzRtc3JqZjRLOTlpbGVyZ3NEc24wQjlIdzFzUzA5Z2pscy1aa1JLb1M1MjNCWm11Vnh0Uzk0S1BsSENReWJPQldrTnBnUExEUTd4NVBYUlNUM21WSkwyLXNNR0tIRGZRc0JVN2h4Z0g4UGpnQUJyZURyTkpHdjdraFNGWkNTYnV4T3BXN2c?oc=5",
+      "published": "Wed, 16 Dec 2026 12:16:48 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟"
+      "suggestedTitleAr": "خلف الخبر: تسنيم لـ«الرياضية»: الصورة حكاية تجسد نبض المجتمع"
     },
     {
       "category": "culture",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
-      "source": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3E5eGM2X1FFRGFMQ2haaWNPNERVYmFteHdXWmF5TEVsQVpJSW5IX1VtZXJHSzB4TS1wYkhWenV3bFlnWllkbDhxczlZU2k3X0dfVlVJZWFDQmt3RktveU5Oc3pPbmk1aWRnaE54bllkMHNjUmx4aWxoUTlfckk2WGZPeURzUHNGZVRxT3ZEUEVRS0JLdXI2MVltMnNBNS1VZ0h5c1lzT0NuanFZRmVjTjZR?oc=5",
-      "published": "Sat, 19 Dec 2026 08:30:00 GMT",
-      "suggestedTitleEn": "Behind the story: Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+      "title": "Iran War Could Usher in a New Energy World Order",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
+      "published": "Sat, 19 Dec 2026 14:21:20 GMT",
+      "suggestedTitleEn": "Behind the story: Iran War Could Usher in a New Energy World Order",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "How do archaeologists use artifacts, architecture, and other material remains to understand past human societies?",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUkhZdG5BbWhsTEhnb3BpcS1kVEI4cWVRZUY1STFKWmZRVElaWWRXWTVaLW1Tc1hkWmYwMWlvSlpOZ0tFWlVKczVDX0NaT29tX2lYN19TQ0kySE1TRUpjcGlhOWxkc01ndFAyOF9zaHNrZU9vRXllcWVwYS1weXdBUHZzNlN2c2hZVEtlck5uRWpZaGozX0ppSUdmUWFJYVNlMmZsc2hpdy1aWG8tT2J1cW5XX08tX1RZMy0zMEp4bHhFYXNGNjkzWXpmcG1yVGxpRHBsbkFySVhnSlE?oc=5",
-      "published": "Sat, 19 Dec 2026 02:15:16 GMT",
-      "suggestedTitleEn": "Behind the story: How do archaeologists use artifacts, architecture, and other material remains to understand past human societies?",
+      "title": "Al-Quds Governorate accused Israel of exploiting archaeological discoveries to advance settlement goals",
+      "source": "ABNA English",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkE3Wkc4SUdpaDV2VjdTZnNpTEo1VzBYYkdlNkNPTEQwNHRhUXlkOWhabHFWbEFtYzU4bVpOcWJJY1NfZmVmb2JHWXRzVUFQSDZsQzExYUM4bUdmVWthVVR4ckx3Ti01VE1ldHNlNFd4Z0JNY0x3UEdTRU5HYk9jcndEaWNfdFF1eUdZQ1VJTFR1S2FWMk15d0l5Q0o5RVE?oc=5",
+      "published": "Sat, 19 Dec 2026 09:51:00 GMT",
+      "suggestedTitleEn": "Behind the story: Al-Quds Governorate accused Israel of exploiting archaeological discoveries to advance settlement goals",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery",
-      "source": "MobiHealthNews",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDk0dUFKRzF5UUVJdF96REpYSzlJRmJjNExIOWU5aGVjVGlpMVpQRWhkYVhTR1liTlBfVGxPeEs3aWxJWkFjcmdmZzRKbkQwZC00WHVCNzNQaEZNdUprbkkxTVZzWnNDSkJSRlBLS2tSNGFnUXk2eFdFQldGdVBvazBfWG9tYm82eGpyZTRRNzZBb2NGbThwYlI3QzBTXzZDamppYk9CTQ?oc=5",
-      "published": "Fri, 18 Dec 2026 17:38:06 GMT",
-      "suggestedTitleEn": "Behind the story: Edison Scientific, Eli Lilly partner to develop AI agents for drug discovery",
+      "title": "New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBjRUw5WThYWGptd1FDd21hRnZIUjVkYU9GM19HNUd1RzlSSmdKekN1NHNSN2tKbkR6ay01WUdHV1M5U0EtWG1WRXQ2VUxFOGlsckQta2tQRkVSZGdZVUVLcGEyTklnMmhZX3RIRFVMN2NtMktiOG8zNDdMVGQ?oc=5",
+      "published": "Sat, 19 Dec 2026 13:00:06 GMT",
+      "suggestedTitleEn": "Behind the story: New chemistry strategy opens access to hard-to-make chiral 3D molecules for drug discovery",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Why is the world fighting over AI chips?",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
-      "published": "Sat, 19 Dec 2026 11:37:30 GMT",
-      "suggestedTitleEn": "Behind the story: Why is the world fighting over AI chips?",
+      "title": "Santa Clara County to use AI surveillance tools in its jails",
+      "source": "San José Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmQtQVVnSE5YQ0xxQ0wwTEdYQUF6cXpyR251dHJ1UnhIRmgxaFE4VFgwdDFDUmIySDU3SUNCWTdpUUs1NzVmWUlQbDU2UFJKNEhobmdzZW9zMVp3THhfUlZWRFF2YXF0cHJNN2otem5kUFo5LTloeVpRc2hzbHB6MzNCYVM2NG12UEladmx1S2doVkVP?oc=5",
+      "published": "Sat, 19 Dec 2026 16:36:18 GMT",
+      "suggestedTitleEn": "Behind the story: Santa Clara County to use AI surveillance tools in its jails",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Black-owned businesses add $521M to Greater Akron economy, study shows",
-      "source": "Signal Akron",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEx2ZXlYeWhCMnBGenVhUWdDRWRsM3pMNWlwanJTNFFoQjNCN3BaNl9ZVHNxMVBRTEpMdFhiWnpCZnp3eGs4OGtOYkZySTdxSmI5d0pfeEUwaEVoeWJmTmJ6R2wyWUFnd2tSREVmYjhNc0tnSmNseEt5bjlGTFQ4WDVGdXpkdUFiLVgtNTJwNmVFTWJrcGNGZk83VQ?oc=5",
-      "published": "Sat, 19 Dec 2026 05:01:00 GMT",
-      "suggestedTitleEn": "Behind the story: Black-owned businesses add $521M to Greater Akron economy, study shows",
+      "title": "Interior Alaska Native organizations generate $1.14B in economic activity",
+      "source": "Tribal Business News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckhWXzBpWWZGZXoybUlEb1JSXzNqUFhUMkdrNkpSZDRROFVlYlFNa3N5ajI1MVdjS3IyclYwVkdZbFBwd3VlNlNWVTRRNmQwVjJpN1h1NEFJaV8zLXJuSFpCR2R5aEVrNmVBRmVtWkljQVVHdnJScU1WWVhfSFh4U1hsNGJMb2UzWTJxbzAwUGhfQTdDa2ZMZTFZTFpyN0x1ZjJyMkpQS2hXNVVKT3FiLS04RmdHVkdKU0xlYTZGdzJwLWM?oc=5",
+      "published": "Sat, 19 Dec 2026 12:47:57 GMT",
+      "suggestedTitleEn": "Behind the story: Interior Alaska Native organizations generate $1.14B in economic activity",
       "suggestedTitleAr": ""
     },
     {
@@ -194,7 +194,7 @@
       "title": "Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
       "source": "Nature",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DV1F5QllGYWNMRG9WR3QtRTFvWHlWQ01wRThnWUNkVE8zZ3Jhak43dk03ZW5RakJuQUtLV0E4VnBBcmJFY0pna3hjSE5HZzc4ZkdLUVdrU0ZKbXdVb2tr?oc=5",
-      "published": "Sat, 19 Dec 2026 09:56:48 GMT",
+      "published": "Sat, 19 Dec 2026 12:39:09 GMT",
       "suggestedTitleEn": "Behind the story: Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
       "suggestedTitleAr": ""
     },
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Monthly Roundup For October: Opportunities for Artists cp",
-      "source": "Artburst Miami",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JNkMwN3hGamZySGRMM09GWDZzOHpWdmswSGl6V194V09GdFpUaUlmaFFpWHNRbXZhN2tDYnBEdEoyMGp6X3Q0SzZDVzNpR0JrcjFabkNJYTJjZklEVkdzeHQ0dU5VRzgwUV81T0Y3czdTT0lQLUNV?oc=5",
-      "published": "Sat, 19 Dec 2026 03:54:52 GMT",
-      "suggestedTitleEn": "Behind the story: Monthly Roundup For October: Opportunities for Artists cp",
+      "title": "Over 30 odd years, The Dandy Warhols embody ‘Old Portland’ in sound and style - Oregon Public Broadcasting - OPB",
+      "source": "Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YRGVYalh2U2RIUUJQYTFudFhuZXZHOTVWU2JDb3FQOUZxZG1JdVpqd0E4alpodHVTWW5yMEFSMTlFNF85VmhuZ0xFSDRhSWRDV2QweEt2RkRNSGVuNEZRamMtNTNtLW5zb24tUVFTYjd6dXBTQWg4cDdUdnB0cVU?oc=5",
+      "published": "Sat, 19 Dec 2026 14:01:45 GMT",
+      "suggestedTitleEn": "Behind the story: Over 30 odd years, The Dandy Warhols embody ‘Old Portland’ in sound and style - Oregon Public Broadcasting - OPB",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Woman's death in Shady Side remains a mystery as investigation continues",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU0xqb0dtUWdiSjc1YjJZZVVrZmpWN1lqRi1HR3BnNTZzQlgzMDJKZHk3RDBkaFZqM3BiRHR0cm03NWl0VldIenMtamtNNkstcnNic2ZBWUZTb0N2UDVqNGVGZEhMbTdwSnVDRllOdEpNMEhDTzRId2xhMVZtbjBDVFd6b3ptSl9yNG56aVJvQlBuUFViS3h5ZG1RbEdPM1ZwSmE4OXdZa2toZkJtQ01BUVVn?oc=5",
-      "published": "Fri, 18 Dec 2026 22:47:00 GMT",
-      "suggestedTitleEn": "Behind the story: Woman's death in Shady Side remains a mystery as investigation continues",
+      "title": "Rick Ainsworth’s Historical Novel A Sunless Sea Explores Murder, Love and Social Unrest in 1968 America",
+      "source": "EIN News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUEpvVXZtU1FDRDI0RlJ3SVp0ZG56ek9TN05kTkpaRVZES0FqUURwLW9TdmZKam9yX2d2eDI2MkJJeEhXQ0NnQVFkVFpRUl9kdFJVVDh3M0Fud25Cd28zbUc5N3JIdmNwaTBmblZWSEpjN1l5ekJ1S3JZWUI1aHBfZjlqdUM3OGhmampYSnJQQ3hNcTBIUG9JblF5QkFSTVo2U0dVcFJCR1hrM0VwbWZCVUJmWTdzWFNvd1pBRHNkUDZ4SVlhSXc3bHZpTHBMbHhYNEg5bjZBYVhNRmRO?oc=5",
+      "published": "Fri, 18 Dec 2026 23:49:00 GMT",
+      "suggestedTitleEn": "Behind the story: Rick Ainsworth’s Historical Novel A Sunless Sea Explores Murder, Love and Social Unrest in 1968 America",
       "suggestedTitleAr": ""
     },
     {
