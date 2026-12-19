@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-19T05:12:25.323255+00:00",
+  "updatedAt": "2026-12-19T12:07:25.004403+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "مصر تكشف عن مقبرة أثرية تضم مقتنيات نادرة بالأقصر",
-      "source": "سكاي نيوز عربية",
-      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPWUVlQ3Rtd3R2ZVZ2dW5sVFRITlg5X3JBQkEweEZQU2RsamZMNkk4aEY0MnQzOEJEMlViOGJIQWJidWttbENVbDV4LWYtaTNVTFNGVnBmTWFPbXRVU3lTbmJ5cUNxTHE0NGtsQ3E3TjBPd05lVGhITU1sMmF1Tm8tVmE3S3dFR1htZmE2eUVVTWhDZUE2NmtoQUo2QmlOdWhGR1dwWEhBc0lpcjBISHdYMmV2LWNxZkNiWVhob1BtYTI3VXhRaVEwaF9nU25IWFprSXdWekpoLVB5YTduWGZKMDdIQlQwUE91OHMzSW5oQ2s2ZG1NQkVSeTVuZE5haHlkWGtFUTVMMVhUZktzUDIyTWdyLU41QUxQZmpyRDEzMDN3dFNtQWU0R1FVdE5sQVFITHVpWmJnYm9XWDJrUUtVbXc5dFlfcUMzUkFxcHZlUHYzcUwybU9fOWptcHBCdUp0Sm1EeUZ0ckpkTnhjM0w1bF96SGZuZFVYMkhBaDZlb2ZzQThjUjV3WHVhZ3Z6ZmNnM09JQlNmVjNhZTRVS0kyUkdJMNIBowNBVV95cUxPWUVlQ3Rtd3R2ZVZ2dW5sVFRITlg5X3JBQkEweEZQU2RsamZMNkk4aEY0MnQzOEJEMlViOGJIQWJidWttbENVbDV4LWYtaTNVTFNGVnBmTWFPbXRVU3lTbmJ5cUNxTHE0NGtsQ3E3TjBPd05lVGhITU1sMmF1Tm8tVmE3S3dFR1htZmE2eUVVTWhDZUE2NmtoQUo2QmlOdWhGR1dwWEhBc0lpcjBISHdYMmV2LWNxZkNiWVhob1BtYTI3VXhRaVEwaF9nU25IWFprSXdWekpoLVB5YTduWGZKMDdIQlQwUE91OHMzSW5oQ2s2ZG1NQkVSeTVuZE5haHlkWGtFUTVMMVhUZktzUDIyTWdyLU41QUxQZmpyRDEzMDN3dFNtQWU0R1FVdE5sQVFITHVpWmJnYm9XWDJrUUtVbXc5dFlfcUMzUkFxcHZlUHYzcUwybU9fOWptcHBCdUp0Sm1EeUZ0ckpkTnhjM0w1bF96SGZuZFVYMkhBaDZlb2ZzQThjUjV3WHVhZ3Z6ZmNnM09JQlNmVjNhZTRVS0kyUkdJMA?oc=5",
-      "published": "Sat, 12 Dec 2026 12:01:05 GMT",
+      "title": "آثار الذكاء الاصطناعي: من الخوف من فقدان الوظائف... إلى «القلق الوجودي»",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNUjFhZ1VneGlWemx2UFZLblR3N3JuOHRUbGxfSzJWN3h5Ty1NQ0RNTU12Rk9JTUJ3dzkxVWRRRlZ2SURCRWk4cG9NRGZTTlZuZlNneU1OTnhqaE85dG1fbjBTWEQ3ZTl5R1ByVWI0aFMxQzBjRHlhek9BUjFib2JtTmMyTXNKNDMtMWl3SmVMVkY1a2o4djlWTFVvNFR0M0NYeTJYTW5fWjVLYlVxUmZkWjdjczR3MEFFbGtOWVVJV3dXQk8xWVFkZG5yNThPdVBBaFk0d0d6a0dhb3hCRnNpQ3RRNUFzX1BJN3dLTGJrZU42YkVCMnhQdkZPaUN0Yk9aSDBxaER5UGVPeVRVVDRHd0RyNHR3dFhBc1FDZVBsVjRCOXk2MVpyQzhHUVVzY1hFMFpwTzFaOUtlVkYySEhuTmZvSGhBQVppSUxDZHNwV1ZQYk1GZVFYOUhTWGVFWWw3RmpUcWN1WVJRVXYzU0ppdHBwN0JuTVRfWTF3X1p3X1BpcU5yRlkzTDc5ZkNjTG5MeFhadG1PN01TU2JCUjZ4TFp0RTdQNlcxX1lmT1BmazhqSFNjOFA5SmFhV09FTHNVaWtZZHhTMXVscGlVUlhuUmZfMW55dDB0XzE5QVBPUVVNeHZiWEhZSGRTU1hfVEtoZEpQSUZ4ZFFBRVdqWkJ3TWVfUmY0WEZld3pBaFAtcHJVQjFmZnZoNjJjMW5CRk5BOHU1Mm9MWQ?oc=5",
+      "published": "Thu, 17 Dec 2026 10:35:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مصر تكشف عن مقبرة أثرية تضم مقتنيات نادرة بالأقصر"
+      "suggestedTitleAr": "خلف الخبر: آثار الذكاء الاصطناعي: من الخوف من فقدان الوظائف... إلى «القلق الوجودي»"
     },
     {
       "category": "science",
@@ -83,12 +83,12 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "تسنيم لـ«الرياضية»: الصورة حكاية تجسد نبض المجتمع",
-      "source": "صحيفة الرياضية",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOd2FJcEdGTHl6Y0haZHRVN1dZLUlKTWQ2ek5Uc3AydUh3bTRUTnFQdFpkQVFzS0JWZ0NNRkVvYzZVVEo2ek8yS2wwZktPYzJmNm1NUzBkcG5kN1lYeENISDFTa3YzUV9hUDhMT0F6QTNqdWNlVlZpMGhwWFduMEhUSnJvS2ZzRXd6T1NtSHVJZGQ5RFlxbVdhVFl5Z1F5Vkk0WXhrRkI3dEtJWTFzaEp4bmRuSEpVcWpSMkNsc0NFSnZhZmFkdkdxN1lPcHkzR04tRkpTNzdQNlBDdnBZb1B1SnRoMUl3TWdIcXFheEtYOVQ5bE16bzZEVURnTlVGVThPeTVweGpVamZQVEh4LWVtS2JhbnVuQW9lUzRtc3JqZjRLOTlpbGVyZ3NEc24wQjlIdzFzUzA5Z2pscy1aa1JLb1M1MjNCWm11Vnh0Uzk0S1BsSENReWJPQldrTnBnUExEUTd4NVBYUlNUM21WSkwyLXNNR0tIRGZRc0JVN2h4Z0g4UGpnQUJyZURyTkpHdjdraFNGWkNTYnV4T3BXN2c?oc=5",
-      "published": "Wed, 16 Dec 2026 12:16:48 GMT",
+      "title": "لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSXBlV3d1LWZyU3lPRXlRZGxsbkNMVkItNzNuRXBreWFpZWNzUTVKV2c5VWYtTm9TTkl0d1l0aFhRbElqQm41VGpTSHRIMENMUFg5aGtzZ3YzN1ZBaWtjUk9fOW11MG5mbWVWaVNxbDMzYUVnYm1heXoySEVxa1VmNkhtRS12WXVTazE5WngxeWRMbzhWXzNBQzZIVjJ4YlJ0WUxWcHJfcEtNSmhaTWxfWHFKbmQ3ek8zNzdkS2VnVnJBRHZMYUoxWnVtbWZ5ckhkMHRYTGo2ZUVYS1hrOFU4ZC1tOUJPMVo3SGQtN1RzM3d1Ukk2Vi1xNTd1V0RqTm1EemdBbEpuc0FLTXF1RzJDNXNEeW9wcFFYMl9SMmhsMWIzUFhMVVU0V2M5NGxtaDBqbnc?oc=5",
+      "published": "Mon, 14 Dec 2026 11:25:16 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: تسنيم لـ«الرياضية»: الصورة حكاية تجسد نبض المجتمع"
+      "suggestedTitleAr": "خلف الخبر: لماذا أثار الإغلاق المؤقت لمجلة \"المجتمع\" الكويتية عاصفة من الجدل؟"
     },
     {
       "category": "culture",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Furman looks ahead with new majors designed for a changing world",
-      "source": "Furman University",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTVBHTmdwQUVjdjhSQkNIY3pQTUlJT1NGLW5qVm9zRm4yYWxtVnliUV9WTUo2eC1XOFdaQ0ZGME44LVpRZVg2ZnFsREs4VUhrMW1oVi1FYmpQcjU5ZWZMamMwckVzZ0s3TkNyTUNId0MwSmZVR1MtWF9fNV9ZNXF5cEVHZTQzTGh2NnEyLWNCLXVDSnRRdHh2RA?oc=5",
-      "published": "Fri, 18 Dec 2026 15:54:33 GMT",
-      "suggestedTitleEn": "Behind the story: Furman looks ahead with new majors designed for a changing world",
+      "title": "Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3E5eGM2X1FFRGFMQ2haaWNPNERVYmFteHdXWmF5TEVsQVpJSW5IX1VtZXJHSzB4TS1wYkhWenV3bFlnWllkbDhxczlZU2k3X0dfVlVJZWFDQmt3RktveU5Oc3pPbmk1aWRnaE54bllkMHNjUmx4aWxoUTlfckk2WGZPeURzUHNGZVRxT3ZEUEVRS0JLdXI2MVltMnNBNS1VZ0h5c1lzT0NuanFZRmVjTjZR?oc=5",
+      "published": "Sat, 19 Dec 2026 08:30:00 GMT",
+      "suggestedTitleEn": "Behind the story: Merz Is Piling Debt Onto World’s Last Big Top-Rated Sovereign",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "AI needs a fire code",
-      "source": "Brookings",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IYkpFY19JRXh3MXVsRk43b3dqUTNkN1dyWDZkWFRVSzE0TnlrQXkzOHJPOGhHRjE1TGJHNjNkbGVZQnVtRXJZeFNNcG1Na1ZRaThxdnF6d0wtYXJjR2ZXU1ZpUm1DRWM?oc=5",
-      "published": "Fri, 18 Dec 2026 21:55:26 GMT",
-      "suggestedTitleEn": "Behind the story: AI needs a fire code",
+      "title": "Why is the world fighting over AI chips?",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
+      "published": "Sat, 19 Dec 2026 11:37:30 GMT",
+      "suggestedTitleEn": "Behind the story: Why is the world fighting over AI chips?",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Building financial confidence and supporting Pittsburgh’s local economy",
-      "source": "The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3pKUDJXc0hkZFdrcTdBZ0sxSTBTZ0phU3BhSTN3a2puWjA2Vld4aGFUY0lfRDMxU1Btdnl1RlNYMHVISldkczRWcVhHYzNYOWRkYkxrTlhraVh3a1dmaUxiR0hSYkNZWkNMYTZDcDA3dGNpQ0k2Y1U5QU5IczFta1ZPMUFUcEZhLXEzSlVjOXg3MUpVdExNbzZ0SDIwRFFzYnVHdVhBX04?oc=5",
-      "published": "Fri, 18 Dec 2026 22:04:00 GMT",
-      "suggestedTitleEn": "Behind the story: Building financial confidence and supporting Pittsburgh’s local economy",
+      "title": "Black-owned businesses add $521M to Greater Akron economy, study shows",
+      "source": "Signal Akron",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaEx2ZXlYeWhCMnBGenVhUWdDRWRsM3pMNWlwanJTNFFoQjNCN3BaNl9ZVHNxMVBRTEpMdFhiWnpCZnp3eGs4OGtOYkZySTdxSmI5d0pfeEUwaEVoeWJmTmJ6R2wyWUFnd2tSREVmYjhNc0tnSmNseEt5bjlGTFQ4WDVGdXpkdUFiLVgtNTJwNmVFTWJrcGNGZk83VQ?oc=5",
+      "published": "Sat, 19 Dec 2026 05:01:00 GMT",
+      "suggestedTitleEn": "Behind the story: Black-owned businesses add $521M to Greater Akron economy, study shows",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Household energy use and costs in residential energy transition shaped by climate and electricity rates",
+      "title": "Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
       "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mZTkyMGw0YXBRRlAwZXBLZDZIcUZQM3JBYTMxOVNtdU9TQUdPU3N4YmlCY3plSzVLYXltTjhDTVlWMWJrZ1Joa0dvbFVmZEFVTzdHeDlIVVh1Q3FEdnNJ?oc=5",
-      "published": "Sat, 19 Dec 2026 03:09:37 GMT",
-      "suggestedTitleEn": "Behind the story: Household energy use and costs in residential energy transition shaped by climate and electricity rates",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DV1F5QllGYWNMRG9WR3QtRTFvWHlWQ01wRThnWUNkVE8zZ3Jhak43dk03ZW5RakJuQUtLV0E4VnBBcmJFY0pna3hjSE5HZzc4ZkdLUVdrU0ZKbXdVb2tr?oc=5",
+      "published": "Sat, 19 Dec 2026 09:56:48 GMT",
+      "suggestedTitleEn": "Behind the story: Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Rima Alsafarjlani ’27 Investigates How Children Develop Ideas about Inequality",
-      "source": "Bowdoin College",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZGQ5VjI5SW5zemt0ajhxNlktN0swNDRyUGwtR1pOZFpYNFctQlRqLU8wQ0NCcFVZd3d6TW9Fa29xalRrbTNDMXJsdW41ZFBJVWxPakxkMnItOF8xbW5TSUU2M2xRYW5RWUFwbUktck55TXVXRjkycmx3NWFHVUFqSXdBMzdVOTJLRnZIWmZvUkg4T2VYQzZaODJxQ2UzbkdIMFp0REJwZ1FkOUJuY1I5aU5ha3VMY3F2eVlENjdEd3JKSTdSbF9LYjhHYw?oc=5",
-      "published": "Fri, 18 Dec 2026 20:45:02 GMT",
-      "suggestedTitleEn": "Behind the story: Rima Alsafarjlani ’27 Investigates How Children Develop Ideas about Inequality",
+      "title": "Anthropology grad digs into his future with tools and support from WMU",
+      "source": "Western Michigan University",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXRDTHZlUU1pWE5GMTNhN2dyWnAwLVBWQk81d1p3STdENXY2dEd5Yjk2bV94QVFPaFAzRUdwQTB3X3NFRDZiWGw5WDJValVJd0l1b3lCUEVSM1J6M2Z6RGFUblpIZDVRYXFVMDJfSlg2V3FJZ3JMUktZM0hScUQteGtidTZvOVU?oc=5",
+      "published": "Sat, 19 Dec 2026 09:04:03 GMT",
+      "suggestedTitleEn": "Behind the story: Anthropology grad digs into his future with tools and support from WMU",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-      "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSzBzc1BPS1pqcFBtTU91NFRTOGVWb1hOZzNoS1JyWFlRMHg0ZGJOdDVjRjFNcUpaWWRROUJmM1R4YU84OWhpaEE0ejRXem9QMVQzZUU1QVM2LUpxMlFVQVUwMFlXUVdTVUh3WU1KVF85LXlIdEgwN1Y4UFI0dGg3TEhadDRuMmdsRXM3OGdWVFI4WngyaFRfMjdobXkxUXB6WEhacl81cC1vemhtUHdpaGVRMXdULUN4UnBqZ2tqQWhYVmViTUFoUGktTkV2akdnVHZGTUlwSUpyR1JUbzV5Z1N4Yw?oc=5",
-      "published": "Fri, 18 Dec 2026 19:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "title": "XMM-Newton celebrates decade of discovery",
+      "source": "ESA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUzVQQklybUZUamtXRktSeUU0cjlSSXl1dkIyTmlEV2RDVGplWmxGUGlockZMWXo4dW5oM1h5RTRlWEFyaS1TbjBhZ3JlQ2tlT1dBQUhKSWRGbFM1bDRmVk9XWlFlYnJZY01PYVVwOUgyRmhqOW5MRHk0Rkt0eUgyY3hGa3QxNUhZdmhrMUdIRElNV2JJeFczNnRpdzhDVGw2aGh1UURGUE5UWWtSNXpEQTVuYXQ?oc=5",
+      "published": "Sat, 19 Dec 2026 01:24:11 GMT",
+      "suggestedTitleEn": "Behind the story: XMM-Newton celebrates decade of discovery",
       "suggestedTitleAr": ""
     }
   ],
