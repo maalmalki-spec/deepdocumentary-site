@@ -1,19 +1,13 @@
 {
-  "generatedAt": "2026-12-20T04:57:51+00:00",
+  "generatedAt": "2026-12-20T17:19:50+00:00",
   "site": "https://deepdocumentary.com",
-  "status": "issues",
+  "status": "healthy",
   "checked": {
     "pages": 18,
     "assets": 37,
     "links": 3
   },
-  "issues": [
-    {
-      "kind": "page",
-      "url": "https://deepdocumentary.com/privacy.html",
-      "status": 503
-    }
-  ],
-  "issueCount": 1,
+  "issues": [],
+  "issueCount": 0,
   "limitations": "Public URLs only; authentication, newsletter delivery, and gameplay are not tested."
 }
