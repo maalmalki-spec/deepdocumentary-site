@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-20T12:16:30.636075+00:00",
+  "updatedAt": "2026-12-20T17:24:31.743457+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "من رأس عيسى إلى صنعاء.. ماذا تكشف الصور الفضائية عن آثار غارات التحالف على مناطق الحوثيين؟",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQekU4LXdScXJ5VFU1SDliS1RLaE9YWmpNS1M1Z0ZSSXpycVVCUnlrdm1rNWY3aldlTm13N1picG5VWEo1Nld5NTJpakY1SnB6c01lQS1CRlNCMy1Eb1N5Um5mZEZGVFRaMzRkYzdNZXpuY3J0SkM0LUJla01Yai1RX2w0R2Q2ZFFDUkFVYkt2S1hDTG5sWks5MEg5RmdRakI4Mmd3eFIxVExqQjJaNHExdGt3Z3F3NHptdnpiRDFWOTE5Y0gxSjJBNl9lUlFZQWZtbWhEZFhXZEE0VGdtVHVQSjhPbHlEa1Ixa0hKYjlDd25rdXdnUmFLY1RRa25NYTlEQWFudGVONEdQSUE2eXRBVU1NVGpIWEp1VTNBT1dmQzhfWWY2T1JLWkdOZWRvWWNvdlhYWk94NXY0U3FnRF9DVHNRbkxnblkzVDcxV053?oc=5",
-      "published": "Sun, 20 Dec 2026 11:51:25 GMT",
+      "title": "كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQU2FwWkEzV0traE9JRFpJTTFlSWlOVnNOODhiN2Z1UU9jSHpiVENLTHNWcXo1dWFMdVRLcGs0WW9JWFE2d09SX2N3ajRnMWRyTUk5Rkc3RnFMZ0tMSWxYRlBUU0dUb2tGdUV4ZE5CSF9TLV9XMjRCYnlGend5MTF2Wl9TNmZnb0V5YnlxQ2M2R1pheHA4V3JtX0s2UVNzbkUtWGc2U2xVOFF4alhHUXNWOVlXUWo2SU40ay1SZVhJR3FVVEhmejJkNXRHY3lCT2NHbUVaWXYwNFVoQnVUQ09EcmxSSXJuTFhJX3lIV09vTjlKalZjUHRxSV9DUWx5NzlKTUpoc2J5OW94WTEtTlFWSnlabENfWmhVQmxVZ0VkMW5kcFdQQm9LYzNtUHVpeklPeFJ4OUJTa0VDamNhYUpDT3gxNGVDd3QtSFZMUUhKUEx0NXIyMGk1N3hVS0xJdlBUZ201RDlLajdDXzNORDBVY2djdjYxZEQySlRoeXc2Vkd5Vk9GYkpxUjlYVzl1U092TFpfdlJIbkp6aC1nRW1HSEtsVW9RNWx4bGlhRFBVdU1pdEM5VENHTm11N0J0bnlrTmxBcEpPY2l3NGpad2dFUUhGUU42djBRVkZhTnVZYXpjVFlrRXh0aS02d0FQSmdwYnJ3VTloVHQ4WEt1d0V6YzRNV01sekZKUVRLa3RNYlZZUFIxZnlrMzJaTk9tVU85ZHMtaThmN1FJNVBvYXNuUzZqcmlaSXY0Q3cxaHZzaXVJV3BkV0V5LXZzQdIB0ARBVV95cUxQQXN3YlNnbEc5UmY0STFqZi1aVjdXQVRIMnJpbGNac096ZFJ0TFkwTE9qR0VTYkVyQkU3azAxUHl5NDAzNkpTVUFmdGplMG5uNmxlc2h5aTBDZ25McU8yQ2l1LVlqeUZZdFhvTkdNbDQteVAtdENKY3NhUmpfOHVKdm9LY29hdVlvcVdpVWZjdHQ4Y1JZbVhEZ2JfUjlpRzJNV002UUd1bFZJMm5jVkRkdUJMYzR0T3lMcENmdkRCUURnU3dvdU92SzF1UjBVVmFPUVltME4xQ2Z6eFlSbjFGWDczM2FxNHRNYTh4aENRbzlqMkZqUDdIZ1Y1NVZIRlhlTGlkVDBOZnBmVWFJR2FyT2IzUjBIWUpRMXBRRDBvRGFYcU13WnVUdjBDbWgwYXkySVNXcllsSVhyNU40eXA5bWM4QnBtZ3BhUDlROU9fenQzd3VSeER2TTZSekRGQUtzNnhCR2UyVWVVVTNHLW1HT3NERVFjT08tM2w5OVBPYkwyQXhVSjdpRjN0c01OTVFzbzFBeVYxa2RIV3pCRFpnZ0RHSE01SGZwelUyaVNvYlIza3EyS245VlZ6UGxtWVhUSVJ6YVZ2eWRWaEpfa1pDUkFXdE41WkdlVU0yMlZKM1NGWXI1aV8yNXBqdE5XQTRMUzRrc01XMjNLOGRSZ01SSXpUSktOWkx1enpscmdwV2JheTZQMnZWSjBuYWhwS0FYMWQ5cnlydW9sdThPTnZWSWtoTXZxNEVSVFdFLXptcVVac3FrOWh2UHQxemFRcE5C?oc=5",
+      "published": "Sun, 20 Dec 2026 10:02:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: من رأس عيسى إلى صنعاء.. ماذا تكشف الصور الفضائية عن آثار غارات التحالف على مناطق الحوثيين؟"
+      "suggestedTitleAr": "خلف الخبر: كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة"
     },
     {
       "category": "science",
@@ -47,24 +47,24 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "الذكاء الاصطناعي يبتكر لغة لا يفهمها البشر.. هل اقتربنا من نقطة اللاعودة؟",
+      "title": "الذكاء الاصطناعي يختصر طريق بناء التطبيقات",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPRmdoSUk0UnozLWxFZTFyNEtSOFo0cVgtRHlUejhuNVZGc0k3N01PYXRKbEFqV0pZZmZhQU1QSXZsQlc1Umt5VW9mNnd2djFURWVsSUZlMEhRa0w1R2xzbmpUcTFSdWJsT1pVY3Q3b2Y2ZFhmcHY4MS1JMXRzaDUwbEx5RzJBcjh5QTlscnpTdkV1blR5TTBhdlpzSW91M3FEc1ZLcmdpYTJWVnp6NWU0ekxUM2NQZTBWNUlPd1cyelctWnNHdEx4V3hPa0J3dXQ0NE4wVjJJbWJmZ0NaYmFKZDdGMmdMams0T3JqTnV1SExaaHo2NjFKYzhKVGdjbHdvQ0NOQkQ5M3FDRjd3UllBODNDeldpOXhqUG5Ca1FCclgzMGo5bDF4WG02bkpGbW05ZEFVNGExQkV6czV3UzVUVGJuRDR5X1habEREWjFqQ0FweDFKdFd1ZQ?oc=5",
-      "published": "Mon, 14 Dec 2026 06:52:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVDkzWVhVZERWYWt0VnE4RWZBXzFHd01WTjZWVGp4aWVjNkFHdktDdVlxWndqcTBpdnZLZGhzNllwM05QWm1PbHZERWs2MGNBbFpDZk1CdkpnQlZuY1NtcDdEa3JEMktCMl81aWJhOHFaWHJwUTVvV2FUaTNwUFJjQ3NMa25qanBIUEZQTGRmTThoemtwamo0cFBZV0R0NWU3TlJRV3FkTDM4YlRGZDhmUjRCb1JMWVJBQU5wd2hiQjhfMnRkSUlKVWE2SFEzcXQ3Q0dXRHptdkRUY2UyeWFtYjFOZW9UOHVwanlObV9GNkRzeC1YWERVZlVqYll4SWlSdG1UaDF1Rkp4aWxyTXV1Mjd2VUtEZl85QjhxeXFMWk9JNjZCeHpHVUw2cDhNMkJtbzhfRmkzSEcydw?oc=5",
+      "published": "Sat, 19 Dec 2026 16:39:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يبتكر لغة لا يفهمها البشر.. هل اقتربنا من نقطة اللاعودة؟"
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يختصر طريق بناء التطبيقات"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟",
-      "source": "الشرق بلومبرغ",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPdHhpaWhRNkRMSlJ3a0xIcXRYX2NQRVFNWXc4dGpJQjNia1FmUHo2cTF4SjFxTmV6Y0cxRWM0bjg4ODVyR2NGTkl3YzlSNndOd0xZaXE1NHh0eUhpaWVNbElZb3NOWEhsUmZzU0FVeHUtbnp0emQyNVc4V1I2Mkw2SFl3WHJoSzMxWEp1RS1zODNEQXUtcWtnN0M2dHRYbXRFby0tdk42T0tHRGc3d3J2OWZuWkIwVlU5enB2OS1mQU9yeGJjY0JHRkFBZzN2VUtoaFlFcHpiaUlwUEpYb0FaN1N3Zl9QU0ViLTdMS1ZWemhVWllaaWNtU3B1cWtybmFsMFExM2U4UmlEbzNjb0Z2NkxuVEx2YzRuYlJlVm5waF9uY0M3eEc0clJZNV9PcF8zX2NjZUlQUHFrZndaQlRtbktqcUlsbHpxN3gxMG1yVm5lN3NqeF8zVWVCSEs0RkQyRDBfY2FmQjdTMVotOEx1ek9ickhGNXl4U3JtNnhQQzBXOEwySzJHUEFRNU9XZ2JHUnN3U3o3X1dkRGZNRW54UUFTMjdYc0FtMWpyNmtaWjdDekFOQzN5cFRTamZ5VTZiekJ4RTZCUmxnQ2psREJ2ag?oc=5",
-      "published": "Sun, 13 Dec 2026 12:55:28 GMT",
+      "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmlDSmNRc1N5djJDZzlLS0dQdGFrNUJvU044Q0lsOERldUF3bGhOU3RmQWNyLXpBVEMwcWhwTXJrM2RPMXdidnNSR0RkckExaFFpb2JJYnFWODYtWjk3Sks5a1RER0piYWpiZFRNZWRzNHhWVk5Vd1pmcXVtalpPTzBFRDk3eWstcjI5eEdZMmFad2lrM1QxdEg5ZGVfVVdVTEtWa3BGOGlfNjNoY0xPTmgwUzRqV29zeXVicVJrZW5wb2MzRTlHM3F4MlpLU0VaRk9xWkRXUWJPUkg2T1lGdncxd19JTzZiUWZQSDl6M3VmR3RvNVlnTVlMLVE3WUctRF9lWDZEWEE3S3pMRDlYZkdYTTJaTVpoUG5jZHNHR0NTS3M3NGFyeUxQT2FEaHFBaVpQX0lVRlFDdTBxSjlyeEpsZ1hZdjBhUnJFVTVlWUlZUjc5Sm1jWUFn?oc=5",
+      "published": "Fri, 18 Dec 2026 16:50:40 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اختبار الـ33 مليار دولار.. كيف تمول مصر اقتصادها في 2027 بعد صندوق النقد؟"
+      "suggestedTitleAr": "خلف الخبر: اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي"
     },
     {
       "category": "environment",
@@ -95,24 +95,24 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "حين تصبح الثقافة موضوعاً لنقد ذاتها",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNbENFa1R2WEQ1eEZyOGFzMWNDaHVCbHdFVTlKVnFHeHdCZE84RW9FYkpmSnppay1EZVFFYjhUY1lucXZrMW1mNExiN1JqM3ltTGpHWDhqUC1GaEtYNHBvUHhXSlRfaFlqYXlMUzg0ejNna3hwQ2NKei1GYU1GbS1CUmNKNnZvbGV3VWpoTFNqdFZlZHgzZFE5c2ZVYWtXRHBKYmFvMHlHSm4tdF81RWRPaHBPTzduVGVKYzUwWGJMcHhZLWJFSGpWUURJY0YxZW5uYXVOQmFhYmZwWVRIT0piVTBGWktkQzBaSE1ia3hzcEhxSXBDTlRsWEpvMkZBa3dyRDJkcnZ5eU1FM1RFZlM0MXVtb1h0bG5zelRNWVhIVzRaQ1ZuQThsdmxDejliWHktUEpNMk1xSC0xZk5iTmFIWjV0SG50cE0wdEw1YkNnTHBzcmkwQVM5OXo5Ti1KN3Vhek9EOUdXWXYzM2V0ajFSbHh2Y3NIb1FrQTZYSThPMUVoV0V4ZmMxdzVwd3ZMaHEyMS1rT2dFbjJYY3NMUXd5X1Jucw?oc=5",
-      "published": "Wed, 16 Dec 2026 17:06:00 GMT",
+      "title": "الرياض عاصمة الثقافة الرياضية العربية ..والأميرة ريما تتوج بالجائزة التقديرية",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPVExDLVZybm5sQjJ3VV9nTklJUThPZHd6T3VfYnp1Z0VrTUpIdFVvRFQ4SG1TRDFrNTVGMEhJMnQxT1dhNDJpNlpHRTYxdld0eHfSAVRBVV95cUxPNWczeWttOTRRUG44ekp0MUtKM3hpdTBwVWsxWFkyOU5zQmtrd0N6ek9aWGh4dFpyVXIzNzBPMjlzU2Q1VUhUMUF2bllOUjJUNHo5UDE?oc=5",
+      "published": "Sat, 19 Dec 2026 16:00:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: حين تصبح الثقافة موضوعاً لنقد ذاتها"
+      "suggestedTitleAr": "خلف الخبر: الرياض عاصمة الثقافة الرياضية العربية ..والأميرة ريما تتوج بالجائزة التقديرية"
     },
     {
       "category": "mystery",
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز غامض في فجر الكون.. من أطفأ مجرة \"روبيز\" وهي غارقة في وقودها؟",
+      "title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPd2Z3ZVpFV0M2OFpnLVc2WDlmMEoyTDBmVFAtM1RaNGkwUHFIWlN5REJLaDlvbUNyN2JRYnlJVlBXTVZDMW9za2ZBQk1rVGc2WnBxNXp4c2U1YUNFMWo5NmNyZERnMXpIcTF1YVRrclJqMHZVSVRBTGJ0Vm0zSGtRcHNHMEwwWC1fckUwazVlX0kyWS1ldjVvNkhVNTRsLUhqNmxFWkJhT2d6RWZ4UnFTeXlBdzc5MEJqbkVjVHdZVFc2ZEdYY25ERDZLOE1tdm9DeV96MGpFa2FxMGRRTlVWcFlGTE1qeHRDQmlMMDlEcnRiRkFiWjM0dzdfWFZoS2JKZVloQU1lRVdnQmw4T2FiTWRRaUZkNjE5amxHR2g3RFJVcVVVS0VUTm1zVVVsRUlsNDdCSXJuWkYzUmdQTXpVbmhHNlBtOWlyT0xwVF9YV3FkakU2YTlTVmtJRXZvX2Uy?oc=5",
-      "published": "Sun, 13 Dec 2026 16:41:44 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQW5DS195aU9KTXFaU3l5YlJ5ZThPeUJuSHR3d2NoUG95S3hoUmN2eUFLR2lBWmVYcXRTWHRyR19CMk4temZyM0FRYTU1RkZkNzVlNFNSOFQwZHFOVGlNc3B6R01GZHRwam9UcmZ1V2ZTZFhqOGxrX21LLXExclRIck9jR3lRMVlLbzdMNjlEXzVTZm9RXzRGdGhreVB4bmZzel84ekdtOW1xRzhfYlUzWVdhUUtlVUJlWGFFSmhXZDIyTlZvRE1BeEtOelBLYXBNYnN4ekRSVTVkWWpyUmFuNy1jMlp5b2hLTTV2WjVRNUNlelZxWWJnNVRKM1VKWFdrYjRKbGZsa0NNQkNvaE1rYS1YVFdpdlFkQkxjY0pnel9TT3M1RC1iUVN2VFZKbEJ0N1kzMmdrakVGS29XUGZaZVowYw?oc=5",
+      "published": "Sun, 20 Dec 2026 12:29:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز غامض في فجر الكون.. من أطفأ مجرة \"روبيز\" وهي غارقة في وقودها؟"
+      "suggestedTitleAr": "خلف الخبر: لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "100 Years Ago today: Following Cardinals’ World Series Win, Trade of Rogers Hornsby Shocks St. Louis, Baseball World",
-      "source": "Rains Media / STLSportsPage.com",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYjhxTDVNSzVuUlVUZzZwbHA2UVpTZHZLVzIzQlI3Tmcwdng0Y2VEa1NuVEJaUDFwVDJQN1NkeFFybG9rNVR2T3JiNWY2SDJKeVZTSkVIUzlvcFRqNl9OazNjMXpEUkNyMzFmUVZaMFhJVUlJeUg0SVRxVXlyWHlaVlg4QVljS0E4SVZPTUpOZkRudVRXSGFGNDluMU9NbzcxM0hybWttZ29VMHY5RnZwajVMRE10a2Rrek9uQmc3eDNBZWtpZmhRQXY2WUpQbVZkamJkQ3NhQ29RbEpTZjhtLU96NNIB6AFBVV95cUxPTE1iZkFiVTktd2NCV01yR2lIcGVIb1lDNVJhNTRpSldldWs0N3R5czhSd21Zay1tUS1NWmVSWFVYQzJ4REpTc1BhbnpJZ0d6dHltNnF1RWNTUU1xejJiZzBLNFREbnRmZUdvaDZTQ1FuRVBXUWZmZXJaNVY1NEV1a1hPTzEtVmVFLTFqYlVobTFQdGJ5OXJURHFYbzJHY25zSlk1cnRlejZZZjNlZ1F6QjVvZ21RMkNCVGptdVhkVE9RUXp6MVRFRk1GWGJFUDFDQmYzTV9rTGdid0FKdGdsdWlxSi1EMklw?oc=5",
-      "published": "Sun, 20 Dec 2026 07:10:43 GMT",
-      "suggestedTitleEn": "Behind the story: 100 Years Ago today: Following Cardinals’ World Series Win, Trade of Rogers Hornsby Shocks St. Louis, Baseball World",
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+      "published": "Sun, 20 Dec 2026 16:56:44 GMT",
+      "suggestedTitleEn": "Behind the story: Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Two natural molecules could rival Ozempic with fewer side effects",
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
       "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNSi1ES0NBU2JPN3ZIaS1vTjJPdndUQ2Jhb2tvbnIwUnlWZ3VLVmFEbjNDT251MnUwalNXZ2RCMFQ5cnVDYWEtRzV6UF9ueTJGNjg3YUEyenlQeFREdldFSi0yMkE3YVVGaUdKcHh3?oc=5",
-      "published": "Sun, 20 Dec 2026 12:07:25 GMT",
-      "suggestedTitleEn": "Behind the story: Two natural molecules could rival Ozempic with fewer side effects",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5",
+      "published": "Sun, 20 Dec 2026 13:44:25 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists may have found a way to stop Parkinson’s in its tracks",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "New Colorado school says students can learn faster with AI, puts technology to the test",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWx1b1k2UTVHdlhSQkYyY1c5TDhQRkZMTWN2YlpoTEtWNm9Ibm5lWEJKaVc0UDZDcG9YLUUyQXhvUUVwTy1LUEVadjVveXhRWUpTMkoyLXd6bmRPTlpiTk1ob3E1OGg5d05NOE91a0xUMHJfM3hKY2szSHU0TWJ6R0pwVEt3Tk5xMUQ5VGFfZl9zZw?oc=5",
-      "published": "Sat, 19 Dec 2026 20:53:13 GMT",
-      "suggestedTitleEn": "Behind the story: New Colorado school says students can learn faster with AI, puts technology to the test",
+      "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
+      "published": "Sun, 20 Dec 2026 17:02:54 GMT",
+      "suggestedTitleEn": "Behind the story: Most Americans fear AI will cause a major crisis in the next year, poll finds",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "The three days in 2001 that ushered in a new era",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXdia203dmJ1amxxTlZJdHFmbDFNallEdVJkWWFwZEZaSUJ1N2xPTHlnQThUS05WbEItUDBvRE5RUXA3YUJzeWNPTm9JNGo2REVkTEd6b0xkeXNBczhiZ3RkOUwteV90M0VBZFVfcFJlZnZxVlZLeFVxejVlOGZ0QWg2Rm9DenQtNFRaUG5iOFl3TVZwOGJ3ZUY3RWJEXzNJR2FWQzRfUDZoZUl5bXRYaFZ30gHGAUFVX3lxTFBQblY0T2RQcElMaURVUGc3d3k1Mm1YcTBWNElEcFc3eDdXMG5JYkRuckRJc3EtLTNzOWc2Ml9YSEZCcDF0Z2tJMnhIS0locGpXVDJfNmtFbmxWcHRHanhldHpuM1ZValZnUk9XTlF6czJxa1BwMzZ2dE1sMnJfT2dndDM1N3BPWEo4TW5vbkE5Sjk2cEUwaVQtVUo5cmtRMVhYR2ZLbHQ4Y2hRTTlZc3A4Q0YweV8ya3EyeV9tWFlhOFlVM1dsdw?oc=5",
-      "published": "Sun, 20 Dec 2026 04:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: The three days in 2001 that ushered in a new era",
+      "title": "Indy Chamber Outlines 2027 Priorities for Regional Economic Growth",
+      "source": "Building Indiana Business",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzVUQkM5U3pHOUNuVVN6T2RVY2FtbVJZQnZiN3JVc0RGZUtpVFhCZ2d6alAzLWpjeFVjcjRCVUJ1YU9hVnhrYml6X1k2VnFHY1ZmLXB5eWxsbnlKZXUtejYteHF6b29vSXJxU1ZLNWsxS0dyYnNHNFYyN0lmLVhUcm5UZjFjalhQLU1uOEl5NTVpOHNGR1FNbHhNQ0tuR3U1dU5MMmRHYjlyRDR6aXc?oc=5",
+      "published": "Sun, 20 Dec 2026 12:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Indy Chamber Outlines 2027 Priorities for Regional Economic Growth",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Anthropology grad digs into his future with tools and support from WMU",
-      "source": "Western Michigan University",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXRDTHZlUU1pWE5GMTNhN2dyWnAwLVBWQk81d1p3STdENXY2dEd5Yjk2bV94QVFPaFAzRUdwQTB3X3NFRDZiWGw5WDJValVJd0l1b3lCUEVSM1J6M2Z6RGFUblpIZDVRYXFVMDJfSlg2V3FJZ3JMUktZM0hScUQteGtidTZvOVU?oc=5",
-      "published": "Sat, 19 Dec 2026 09:04:03 GMT",
-      "suggestedTitleEn": "Behind the story: Anthropology grad digs into his future with tools and support from WMU",
+      "title": "New psychology study challenges link between danger and conservatism",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnBfajdPZl90bmo2Q3J4MzVjeTY3UVQ3MXlBd0FfLWw2VWExdFR5YW9QQURtcHVJTVVwYmRzN1NROHU1MjlVX3ZOektEazBGNjhlcENzRVI5c2tEM25CUFlUY1NnZTZvcVB1MnJmQ1BCNG9jYW1SNlRBZ052djh4bTkxamIzV3EzdEtXUmt3VXUtOGRaNFE?oc=5",
+      "published": "Sun, 20 Dec 2026 13:17:44 GMT",
+      "suggestedTitleEn": "Behind the story: New psychology study challenges link between danger and conservatism",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "7 Gripping Books That Will Keep You Hooked From Beginning to End",
-      "source": "Vocal",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWtPaHJGSlZSWmpLNXZodV9UakxQTHFqSk1NSTVoejF5d3EySzFpWHdxSXllZHZ5X3pxRGhGcmo5UmJhcGk2RmFLMHRJQUYxU2R5eDQtZENBOVdQdExGRUtnTWhmdXZtM3hmUFNBRTl2S0tNSDk4SXN2X3Z2SmxJZXl6NWZRcThHVlRieGFwV1g3YWV0Y3lBTg?oc=5",
-      "published": "Sun, 20 Dec 2026 11:55:01 GMT",
-      "suggestedTitleEn": "Behind the story: 7 Gripping Books That Will Keep You Hooked From Beginning to End",
+      "title": "Keith Lockhart’s History Mystery for Dec. 20, 2026",
+      "source": "Delco Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenotTWs3TW1tY244RnZvN0UzbEhpYmxIcjkxU2c1Q0pqbjU1c1BWQjVST1ByTjVJRjVJdlFlZUtIaGJNQXlfOW1HUzVmTHBXYi04VldnSE1Lak5zVEloUTZYZXBsZnFoZVpqRzVha0RMMm80S2lzdlRMRl9kczN3c1JYTGdxdi1zNmpwQWJfYw?oc=5",
+      "published": "Sun, 20 Dec 2026 12:16:20 GMT",
+      "suggestedTitleEn": "Behind the story: Keith Lockhart’s History Mystery for Dec. 20, 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Gravitational wave discoveries reveal black hole mysteries",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0VuUDRseHY4NzRObWxoVGpEbEFLTmRiNEl2dDIyTG44Y1VZNU9xeWhZcnM1UUZpM1o0NjdoMUdUSHBKaUdaWWxMVVRmU0JRRENzYUhub1laXzBYaUZZa18zSXRuWHJFbXdqdGtCTjU3SWhzMUVZVUx3TVBkZDZjWWhHSlA?oc=5",
-      "published": "Sat, 19 Dec 2026 22:00:01 GMT",
-      "suggestedTitleEn": "Behind the story: Gravitational wave discoveries reveal black hole mysteries",
+      "title": "Venus has a new quasi-moon, and it’s a big one",
+      "source": "EarthSky",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udWhuTUE4c04wV3NWbkYtcVV3aThnTGhoNHFUWU85cXV4UjRKUkVuMmVvNFZYYXJhNFh1MzBHT0Q5UThhVk5vTmJkcEg1VGp0emdvMUV5MmlOS3J6S1pQMnBseVhfdVZfUnl0bXNKS1o?oc=5",
+      "published": "Sun, 20 Dec 2026 13:01:24 GMT",
+      "suggestedTitleEn": "Behind the story: Venus has a new quasi-moon, and it’s a big one",
       "suggestedTitleAr": ""
     }
   ],
