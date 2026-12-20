@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-20T17:24:31.743457+00:00",
+  "updatedAt": "2026-12-20T21:36:47.645309+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
+      "title": "8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmlDSmNRc1N5djJDZzlLS0dQdGFrNUJvU044Q0lsOERldUF3bGhOU3RmQWNyLXpBVEMwcWhwTXJrM2RPMXdidnNSR0RkckExaFFpb2JJYnFWODYtWjk3Sks5a1RER0piYWpiZFRNZWRzNHhWVk5Vd1pmcXVtalpPTzBFRDk3eWstcjI5eEdZMmFad2lrM1QxdEg5ZGVfVVdVTEtWa3BGOGlfNjNoY0xPTmgwUzRqV29zeXVicVJrZW5wb2MzRTlHM3F4MlpLU0VaRk9xWkRXUWJPUkg2T1lGdncxd19JTzZiUWZQSDl6M3VmR3RvNVlnTVlMLVE3WUctRF9lWDZEWEE3S3pMRDlYZkdYTTJaTVpoUG5jZHNHR0NTS3M3NGFyeUxQT2FEaHFBaVpQX0lVRlFDdTBxSjlyeEpsZ1hZdjBhUnJFVTVlWUlZUjc5Sm1jWUFn?oc=5",
-      "published": "Fri, 18 Dec 2026 16:50:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOVDlnU0VIUXFROEJ1MjUzNjhRcHBjNFRJQWMybjNuYzBFa1BTMzRlVnk1cXZNQXdYMUdvbkhWbThKSXJ5TlVYek9KbmxyVk1WRzBBTk0zR251TDdxaUxoSTBQV0Z3d25yb3V2QVA3R0c0eWh4eU5mRUtIV0ZXSHUxdU4xdnNJSEdJUUQ1MzJIcXlxT185SW9FOWRzc28xckIxTmZodlpGdUFmOWs5Y1Z5dG01QURCZzVrZVBncy1wajZqRTJ3MTVJR09fdG9JMFI4dVoxLTVnMkdKVi1WZmlTYllLSVZRYm9sUDQxcnZpbjJkWmIyRHdONzRudUtTQ2JHd0ZzeE5CdFVPbEoxUTY1d0hrazJqb0Z6NDNlVk5jVjJyVVBORXh4NHZ3bkVlLVZoNzF6X2Zuajcyb2ZyTVA1OVFLMHhFM3J0QVhLb1lWaHJWaTFnNkhSQXE3RQ?oc=5",
+      "published": "Wed, 16 Dec 2026 04:30:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي"
+      "suggestedTitleAr": "خلف الخبر: 8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027"
     },
     {
       "category": "environment",
@@ -95,24 +95,24 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "الرياض عاصمة الثقافة الرياضية العربية ..والأميرة ريما تتوج بالجائزة التقديرية",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPVExDLVZybm5sQjJ3VV9nTklJUThPZHd6T3VfYnp1Z0VrTUpIdFVvRFQ4SG1TRDFrNTVGMEhJMnQxT1dhNDJpNlpHRTYxdld0eHfSAVRBVV95cUxPNWczeWttOTRRUG44ekp0MUtKM3hpdTBwVWsxWFkyOU5zQmtrd0N6ek9aWGh4dFpyVXIzNzBPMjlzU2Q1VUhUMUF2bllOUjJUNHo5UDE?oc=5",
-      "published": "Sat, 19 Dec 2026 16:00:00 GMT",
+      "title": "ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\"",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sSWRFN2FGcFpraWlPRmpJUnlaYlFHQldfS3VOLXh6aU1tbHV3WU5aVDdQOXRoel9kSW5zMEN1UEl1Unp3LWc?oc=5",
+      "published": "Sun, 20 Dec 2026 14:27:04 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الرياض عاصمة الثقافة الرياضية العربية ..والأميرة ريما تتوج بالجائزة التقديرية"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\""
     },
     {
       "category": "mystery",
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
+      "title": "قبل 100 ألف سنة.. علماء يكشفون لغز \"هجرة بشرية منسية\" في عُمان",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQW5DS195aU9KTXFaU3l5YlJ5ZThPeUJuSHR3d2NoUG95S3hoUmN2eUFLR2lBWmVYcXRTWHRyR19CMk4temZyM0FRYTU1RkZkNzVlNFNSOFQwZHFOVGlNc3B6R01GZHRwam9UcmZ1V2ZTZFhqOGxrX21LLXExclRIck9jR3lRMVlLbzdMNjlEXzVTZm9RXzRGdGhreVB4bmZzel84ekdtOW1xRzhfYlUzWVdhUUtlVUJlWGFFSmhXZDIyTlZvRE1BeEtOelBLYXBNYnN4ekRSVTVkWWpyUmFuNy1jMlp5b2hLTTV2WjVRNUNlelZxWWJnNVRKM1VKWFdrYjRKbGZsa0NNQkNvaE1rYS1YVFdpdlFkQkxjY0pnel9TT3M1RC1iUVN2VFZKbEJ0N1kzMmdrakVGS29XUGZaZVowYw?oc=5",
-      "published": "Sun, 20 Dec 2026 12:29:28 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOYWpJLXRmLWhyWURjTzlZUmpRcUtSd3FVRVZHMUlmN2dCRGZUS3BWUndDM0xXQ1lyaVBhS0Y4VkpPblpOR09ZZnFFeXRvMnk5aDJ2amRzdmxZaDdGeTZnaHNOUG9PNzNGc3Z3aEFLVW1tRlYtN3lobXQyV1o5aXJZZVEycTdvT2VYcnctNURtTWN6N0pHM1dTOE9jNWxTUWZ4LWJENnhsVEo0eGRGYlJJd3dYZFFnUnFWeFVBTDZvMjh6eUFrelAwTjJmcXl2cWphYzdlVklIMm4ydGJBX0RpYTBHc1I3dmd4OGs0el8tT2p2Q29vejdOd0VDTTZrZlNTLXdMMjl6ZVRwbG1Md0tHXzJIamRPQlZ5ZEF4OTFPdEVhTHVVUURQWGhHQnhTQkxVU3hiNzluczRVQkhRWnc?oc=5",
+      "published": "Fri, 18 Dec 2026 11:35:27 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية"
+      "suggestedTitleAr": "خلف الخبر: قبل 100 ألف سنة.. علماء يكشفون لغز \"هجرة بشرية منسية\" في عُمان"
     },
     {
       "category": "space",
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN1lSZFhEVklrZ1Q3c0l2b012eTAwbi1ZM3JuUW42M2txbk9CQ21idFoxbERvRGJyb0gwbWsyMU12SUxNUEI0SkV0aEdWZVdPdXZGdENqVXFyRElHV3JTd3RfRktsRE1fYXY5RlFWMXFJOEtXbG5sbTJ5Y3F3aVVSem1SVEJYcERWdW4ycXlVQXJLcDBwNGNLVXIxV1BzOE96cDF4dEh2QnFCbWN2WS1OS1JnV0dhWC11WTFhZkJn0gG-AUFVX3lxTE9uWk9IZWRhV1hVWDhVVWJGaU1PY3JrSHU3MjJNc3djaVEzVU1VLWtJZmlPX3dTTVVGakZVRFdjSlRHNWNlXzNGdUxQcUpleWotT1FUaUxieWZBRndnTFNDRHlVSWJJNzBBVnRyNG5EVC1oQlhiWGYzTVVOYnNJU1FSSklFd1d2SjBSb29YQzdEeTBVXzB4OE8zb05SZ3Q2eVhjal9vVFJKVWgyXzRRWHI2ZDVNSWVvaGs4X2JTSlE?oc=5",
-      "published": "Sun, 20 Dec 2026 04:00:14 GMT",
-      "suggestedTitleEn": "Behind the story: Chinese archaeologists find 10,000-year-old relics of a lost marine civilisation",
+      "title": "The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ0RkWDRnelhoWjEza3NndTZBVXRDT1Q3YmdrUjFveFJReEZRS1ZtTVRKal9RQ1lQTjJ0WVV1MTAwYVlVQUpPSnhRV1p6MHhiLWZlbEx5VUNyNUh6Y3Rwank4YTVzOUNzWFUyRlhxek9uQ2hhQnV6d0ZwemFaRERNc05vUENXVHJRRmpRYmREQ0tNRDdJc05vbE1PR0VYYnBLaWxtb0ZYSTBHRmVWd2Y0S2RuOFJ4NkpheUpkRnFROXZuX1U?oc=5",
+      "published": "Sun, 20 Dec 2026 21:15:03 GMT",
+      "suggestedTitleEn": "Behind the story: The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
-      "published": "Sun, 20 Dec 2026 17:02:54 GMT",
-      "suggestedTitleEn": "Behind the story: Most Americans fear AI will cause a major crisis in the next year, poll finds",
+      "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
+      "source": "The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU09oNERPNmRhOE1oUEx0MWwySXNqRlI3VWRGLU9sdVBlVk5Fb1lrMDdXUkFXejMyYTRTNHBhV0oyNUNlS3g3OWRUYThrTkdTSnNtcW9tdmtNVDBFNDNvc3lYWk1saWJjVDF3U1NxRUhTZHZ3aHFaMm9HWWRPQVU4cjRVRF9NSmVDVklTZXRpcm00dzU1OFFxNWNTOFFKZm5nb3VBLWFDeDFoNjVheFY3WU02NFhIbU1q?oc=5",
+      "published": "Sun, 20 Dec 2026 20:19:32 GMT",
+      "suggestedTitleEn": "Behind the story: Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Indy Chamber Outlines 2027 Priorities for Regional Economic Growth",
-      "source": "Building Indiana Business",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMzVUQkM5U3pHOUNuVVN6T2RVY2FtbVJZQnZiN3JVc0RGZUtpVFhCZ2d6alAzLWpjeFVjcjRCVUJ1YU9hVnhrYml6X1k2VnFHY1ZmLXB5eWxsbnlKZXUtejYteHF6b29vSXJxU1ZLNWsxS0dyYnNHNFYyN0lmLVhUcm5UZjFjalhQLU1uOEl5NTVpOHNGR1FNbHhNQ0tuR3U1dU5MMmRHYjlyRDR6aXc?oc=5",
-      "published": "Sun, 20 Dec 2026 12:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Indy Chamber Outlines 2027 Priorities for Regional Economic Growth",
+      "title": "Interior Alaska Native organizations generate $1.14B in economic activity",
+      "source": "Tribal Business News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckhWXzBpWWZGZXoybUlEb1JSXzNqUFhUMkdrNkpSZDRROFVlYlFNa3N5ajI1MVdjS3IyclYwVkdZbFBwd3VlNlNWVTRRNmQwVjJpN1h1NEFJaV8zLXJuSFpCR2R5aEVrNmVBRmVtWkljQVVHdnJScU1WWVhfSFh4U1hsNGJMb2UzWTJxbzAwUGhfQTdDa2ZMZTFZTFpyN0x1ZjJyMkpQS2hXNVVKT3FiLS04RmdHVkdKU0xlYTZGdzJwLWM?oc=5",
+      "published": "Sat, 19 Dec 2026 13:20:23 GMT",
+      "suggestedTitleEn": "Behind the story: Interior Alaska Native organizations generate $1.14B in economic activity",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
+      "title": "About the Collection | The changing geopolitics of global energy",
       "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DV1F5QllGYWNMRG9WR3QtRTFvWHlWQ01wRThnWUNkVE8zZ3Jhak43dk03ZW5RakJuQUtLV0E4VnBBcmJFY0pna3hjSE5HZzc4ZkdLUVdrU0ZKbXdVb2tr?oc=5",
-      "published": "Sat, 19 Dec 2026 12:39:09 GMT",
-      "suggestedTitleEn": "Behind the story: Climate risk driven by heat concentrates uneven production burdens in Chinese freshwater aquaculture",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UZFJNbHZmNnJ4UU9uWmZJOGFKbTFtU0pZY3kzWFQzWEZwSlUzSGFqRGsxbllSSWhSNkRIOXk2TUV4QVpXLUJmU0dvNnZJSWJDMVFjVmozU0Riem1kMVpHS1FfZFJwckU3SDhoRm9KTzQ0UUZK?oc=5",
+      "published": "Sun, 20 Dec 2026 17:07:55 GMT",
+      "suggestedTitleEn": "Behind the story: About the Collection | The changing geopolitics of global energy",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "New psychology study challenges link between danger and conservatism",
-      "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnBfajdPZl90bmo2Q3J4MzVjeTY3UVQ3MXlBd0FfLWw2VWExdFR5YW9QQURtcHVJTVVwYmRzN1NROHU1MjlVX3ZOektEazBGNjhlcENzRVI5c2tEM25CUFlUY1NnZTZvcVB1MnJmQ1BCNG9jYW1SNlRBZ052djh4bTkxamIzV3EzdEtXUmt3VXUtOGRaNFE?oc=5",
-      "published": "Sun, 20 Dec 2026 13:17:44 GMT",
-      "suggestedTitleEn": "Behind the story: New psychology study challenges link between danger and conservatism",
+      "title": "Psychology Says Crying at a Holiday Movie Is a Sign of Empathy, and a Study Found It Changes How Much We Give",
+      "source": "graziamagazine.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFpsS1Z4ZVZVZXM3c3BTMlJTY1gwalJqUEs1bDJZMXp6SUxGZV85TjhQSHBDZmMwMDdPaVM0UEMxZGxFcFBYZk9BWXk5bW1oQllkNXhON2tCdGh0U3FheG1vd0pVbllsWV9WUUVFX2lsYWUzcl9BVWN2ZW54aTFfWlNfOHlveFlnYjNnM2xIY1U5dHVuZ0ZzT1EwWDNEdVlmdWhpN2w0eWdWTVBWTkRvanFMYnBFSXZ3NHNBQUliclVMWTVYZGJ6ck5XeUplVXpCOUZlQ3ZxMktsXzU3NTgyMF84MVVvVlItRlE?oc=5",
+      "published": "Sun, 20 Dec 2026 16:01:16 GMT",
+      "suggestedTitleEn": "Behind the story: Psychology Says Crying at a Holiday Movie Is a Sign of Empathy, and a Study Found It Changes How Much We Give",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Over 30 odd years, The Dandy Warhols embody ‘Old Portland’ in sound and style - Oregon Public Broadcasting - OPB",
-      "source": "Oregon Public Broadcasting - OPB",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YRGVYalh2U2RIUUJQYTFudFhuZXZHOTVWU2JDb3FQOUZxZG1JdVpqd0E4alpodHVTWW5yMEFSMTlFNF85VmhuZ0xFSDRhSWRDV2QweEt2RkRNSGVuNEZRamMtNTNtLW5zb24tUVFTYjd6dXBTQWg4cDdUdnB0cVU?oc=5",
-      "published": "Sat, 19 Dec 2026 14:01:45 GMT",
-      "suggestedTitleEn": "Behind the story: Over 30 odd years, The Dandy Warhols embody ‘Old Portland’ in sound and style - Oregon Public Broadcasting - OPB",
+      "title": "Alteronce Gumby and John Campbell Explore the World Through a Different Lens in Tubi’s ‘COLOR’",
+      "source": "Black Girl Nerds",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDFUQ3l2cjFyZDBqeU5WRGdBSWk2Z0JwV0c5Ujc2ZXBSTzdGY0l3VFNQZ0w3azdaR2VqTUFwd1JfX3JTSVpMU0ZKVW5BZkZmTWhodERPRV9peDU2T0daZjczXzRzYUZ6YnpkM19vUW0xUVNMbGFNcEY2Y0F1TFZ1Nm1HclhFd3FvSzRRREZyOXZKLWpCaUxReU16SjhDeF93aTVuVWZxbHMtUHFYelc2X0NVbzU1RE9HTm44?oc=5",
+      "published": "Sun, 20 Dec 2026 17:43:25 GMT",
+      "suggestedTitleEn": "Behind the story: Alteronce Gumby and John Campbell Explore the World Through a Different Lens in Tubi’s ‘COLOR’",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Venus has a new quasi-moon, and it’s a big one",
-      "source": "EarthSky",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udWhuTUE4c04wV3NWbkYtcVV3aThnTGhoNHFUWU85cXV4UjRKUkVuMmVvNFZYYXJhNFh1MzBHT0Q5UThhVk5vTmJkcEg1VGp0emdvMUV5MmlOS3J6S1pQMnBseVhfdVZfUnl0bXNKS1o?oc=5",
-      "published": "Sun, 20 Dec 2026 13:01:24 GMT",
-      "suggestedTitleEn": "Behind the story: Venus has a new quasi-moon, and it’s a big one",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
+      "published": "Sun, 20 Dec 2026 20:30:01 GMT",
+      "suggestedTitleEn": "Behind the story: Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
       "suggestedTitleAr": ""
     }
   ],
