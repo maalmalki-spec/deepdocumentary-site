@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-20T21:36:47.645309+00:00",
+  "updatedAt": "2026-12-21T05:40:26.077567+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027",
+      "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOVDlnU0VIUXFROEJ1MjUzNjhRcHBjNFRJQWMybjNuYzBFa1BTMzRlVnk1cXZNQXdYMUdvbkhWbThKSXJ5TlVYek9KbmxyVk1WRzBBTk0zR251TDdxaUxoSTBQV0Z3d25yb3V2QVA3R0c0eWh4eU5mRUtIV0ZXSHUxdU4xdnNJSEdJUUQ1MzJIcXlxT185SW9FOWRzc28xckIxTmZodlpGdUFmOWs5Y1Z5dG01QURCZzVrZVBncy1wajZqRTJ3MTVJR09fdG9JMFI4dVoxLTVnMkdKVi1WZmlTYllLSVZRYm9sUDQxcnZpbjJkWmIyRHdONzRudUtTQ2JHd0ZzeE5CdFVPbEoxUTY1d0hrazJqb0Z6NDNlVk5jVjJyVVBORXh4NHZ3bkVlLVZoNzF6X2Zuajcyb2ZyTVA1OVFLMHhFM3J0QVhLb1lWaHJWaTFnNkhSQXE3RQ?oc=5",
-      "published": "Wed, 16 Dec 2026 04:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmlDSmNRc1N5djJDZzlLS0dQdGFrNUJvU044Q0lsOERldUF3bGhOU3RmQWNyLXpBVEMwcWhwTXJrM2RPMXdidnNSR0RkckExaFFpb2JJYnFWODYtWjk3Sks5a1RER0piYWpiZFRNZWRzNHhWVk5Vd1pmcXVtalpPTzBFRDk3eWstcjI5eEdZMmFad2lrM1QxdEg5ZGVfVVdVTEtWa3BGOGlfNjNoY0xPTmgwUzRqV29zeXVicVJrZW5wb2MzRTlHM3F4MlpLU0VaRk9xWkRXUWJPUkg2T1lGdncxd19JTzZiUWZQSDl6M3VmR3RvNVlnTVlMLVE3WUctRF9lWDZEWEE3S3pMRDlYZkdYTTJaTVpoUG5jZHNHR0NTS3M3NGFyeUxQT2FEaHFBaVpQX0lVRlFDdTBxSjlyeEpsZ1hZdjBhUnJFVTVlWUlZUjc5Sm1jWUFn?oc=5",
+      "published": "Fri, 18 Dec 2026 16:50:40 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027"
+      "suggestedTitleAr": "خلف الخبر: اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي"
     },
     {
       "category": "environment",
@@ -98,7 +98,7 @@
       "title": "ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\"",
       "source": "وكالة الأنباء السعودية",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sSWRFN2FGcFpraWlPRmpJUnlaYlFHQldfS3VOLXh6aU1tbHV3WU5aVDdQOXRoel9kSW5zMEN1UEl1Unp3LWc?oc=5",
-      "published": "Sun, 20 Dec 2026 14:27:04 GMT",
+      "published": "Sun, 20 Dec 2026 16:27:59 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\""
     },
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "السعودية تراهن على الفضاء لترسيخ موقعها في الصناعات المستقبلية",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMivARBVV95cUxONTRSdlduRHpyWXVockZkYl96dnp0ZDJ4ZFVtSFFQMUx5cUNWc3ZKaXRNVUlwckZhdlBvbWhITnJkd3NSbGpMYTltQS1MUDlsUW5fcnIxTTNQNW41TmpfNEw1VktfZ0hBUjk4TmJvZDNaWWFWLXcxekpDQ1dXMkhtRlAtMkFCR3p3cGYyLUZZRlhEWDF6Q1hJR2R0Nm9nWjZOLUZVLU82bDQ3aDdEZFBHRVNTS1B4Q0RRMWU3QTlQSGhlV3Q2WVNuRjNadURFTzV4SkYzbm5kamI4UDEwZ283Uk5MZjg4Rnc2S1pqMERqd2Z2VnQtV1luUUhWNWZQdzBrb2NTa0J3bGY2OUxpdGNLX0RZeG04UkxNT0pDcGxZWWlsOWI5ZXVKRW42SHpvZDJGTUpxd2NSRGtGdWJKUTBNZjZ1aEN0cVVEcFpnUlNvWlpsYllLVU5TNEtvd1dxTnd6T2FvYkVZeC1oa3dibmYwUGlkQmg5cXJJd3BMaUc4UjlPbm9XWHh2cUcyaHk1QUxWWTZvTkpKQkxiQURqTnFFUGhmeENpcTREZEdVWTVBaTdIbTgyb2FXU3RlZGVUMm5ZM3pXMUZ6SGlpZnFRM09wM1hEU0toQlptTEU3X3I2TnROYTVzbmpxSFo4NW9XOTlaUXpBeTBVblZ6QVBIQWFLazhMcV90azVKNl96eFQ4UDRpWVRDdU5ONmlZNlNZLURQM3Z0MHBPUXI3YjdjWUZaU2lMcWZfbWkwMXNXYg?oc=5",
-      "published": "Thu, 17 Dec 2026 19:35:32 GMT",
+      "title": "شهاب و\"عفريت أحمر\".. مشهد نادر من محطة الفضاء الدولية",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSkd6WWRPbnBNd080U2x3UF9GYUpWdWc5MFZRZnJVV3JNTG1UNERRTGx5TEp6el9qTzRMMkhXejdsVTM4UGFweWRFNmplaFk3NmxBZHEteHRBRkJTbGFleVBHZ3hCcWhKOXNsVnNxTFFraFBPM20wWjVPNUVJSU9iTnVwOFBlTjNDZHp1TkhETHQyMTRmeThBa3VpZXV3T1VfSkVFakpmUDNuSVFwNFpmTWp1NjllWjhlSDM1bHRxNXlrYUtweXJlV3BfUU54SHFqUHdVWkFfcW51UEEyaW12MUROWVpBYnh1RDlnQ0twamJ0S01vTUdQSG9aNlpUQjhJUlFIQjhfMFpLUjlyelB5d2RhTDk1N25SaFlPWjNTWDZ1RXBud0FLdnJSSmIxT1EydmNRUXQxNjlvYVN0UVRCeU01UXlXQ09jeXMxRUdrSWFXMHlxQXBUUnZETXJ6dmEyWUd6TFJDZ2VRUC1KRmo4bXI4VHF3Z9IB-wJBVV95cUxQSlZUMFhHTnpEUVJBdF9OekN6WUlZOW52Mlg0bnk3dUZPVjFuNmpOZlFmLVpUYURpSkVUVk9GZl9zS2FYcXpsbnhka1Y3SnFNNHN2aFVyNFQtbGNXcUZzTTM5UlVMemtPTWRRenVVcW1heUp1OVRnNnRhNG91XzA3RkVEajFsamowejQtV1BzQVBDRU9OUWZtY01zTy1IbzRxNWpKWHVYTVczcmNzMDM4dktuQ0xwUHVzMV9La2FKSjR3d0ZEUHNScFBpWUZNYW1TQkxBczU2TjUxZHk5VnduUG5LMDJXVDRxREJhWXRCVmJyOEV3Q19fN2d4QUtOUmhHdzNtel9jSG1YeHQ4V0tSRFdGVElZbXZsWTE0X1JyR0lYa3RBTDlsLXFPQ2dBUG02aER6TWh4Zzk2cDdheWxDVnVqU3FmaW1qaWRQVUp3RzZ3YndNOTZRbGpLUGl0WDdmM3JUMnJNWkpRempsWUFmUnNCTlZObVFMUXRB?oc=5",
+      "published": "Thu, 17 Dec 2026 15:25:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية تراهن على الفضاء لترسيخ موقعها في الصناعات المستقبلية"
+      "suggestedTitleAr": "خلف الخبر: شهاب و\"عفريت أحمر\".. مشهد نادر من محطة الفضاء الدولية"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-      "published": "Sun, 20 Dec 2026 16:56:44 GMT",
-      "suggestedTitleEn": "Behind the story: Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGRYZkFhbEJiLUk4Y2xkQnl5Q1E5ek1IcGJybFcwN3ZLdDlRc1B1emNxZS1DOGdPRWpTeDQtbWh4VmNJMDlmbnl4UnF6QlVxZ3NwdFJveEN3ZWZPeXl5YkJwbDFDcEVadHE0TDNZal90bVNUaVoxZU8td01TLVZ4TFBGWUs4VGFXVjFMa0Naa2ktdTBOLU9naHhxWkRDdU1MaS1JZ29vS0pTSWRJUDh2LTl4WllkUm82WUxIa1Frc0k0ZmN2XzJtWg?oc=5",
+      "published": "Sun, 20 Dec 2026 19:44:19 GMT",
+      "suggestedTitleEn": "Behind the story: Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ0RkWDRnelhoWjEza3NndTZBVXRDT1Q3YmdrUjFveFJReEZRS1ZtTVRKal9RQ1lQTjJ0WVV1MTAwYVlVQUpPSnhRV1p6MHhiLWZlbEx5VUNyNUh6Y3Rwank4YTVzOUNzWFUyRlhxek9uQ2hhQnV6d0ZwemFaRERNc05vUENXVHJRRmpRYmREQ0tNRDdJc05vbE1PR0VYYnBLaWxtb0ZYSTBHRmVWd2Y0S2RuOFJ4NkpheUpkRnFROXZuX1U?oc=5",
-      "published": "Sun, 20 Dec 2026 21:15:03 GMT",
-      "suggestedTitleEn": "Behind the story: The New York Times. . A team of historians and researchers have discovered a cargo ship that sank in Lake Superior nearly 150 years ago. https://nyti.ms/49xf1Ti",
+      "title": "Exploring Madagascar’s Untold Past",
+      "source": "Archaeology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
+      "published": "Sun, 20 Dec 2026 21:23:21 GMT",
+      "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
-      "source": "The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU09oNERPNmRhOE1oUEx0MWwySXNqRlI3VWRGLU9sdVBlVk5Fb1lrMDdXUkFXejMyYTRTNHBhV0oyNUNlS3g3OWRUYThrTkdTSnNtcW9tdmtNVDBFNDNvc3lYWk1saWJjVDF3U1NxRUhTZHZ3aHFaMm9HWWRPQVU4cjRVRF9NSmVDVklTZXRpcm00dzU1OFFxNWNTOFFKZm5nb3VBLWFDeDFoNjVheFY3WU02NFhIbU1q?oc=5",
-      "published": "Sun, 20 Dec 2026 20:19:32 GMT",
-      "suggestedTitleEn": "Behind the story: Denis Villeneuve Says He Doesn’t “Judge Filmmakers” Using AI, But Didn’t Use Technology in ‘Dune’ Films",
+      "title": "Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
+      "source": "Warren County Post",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDBRM01xa09RYzVmLVQtOFg0Um85UGhKUEoxMGMtaU0zN1htam1SMjFNZl82VEFHVXNzM2RIRHN5eHYwaGx4MUwxbU1nVWY0RENFZmZLNmVQd21WR2FiWG4yVkZINHFjTlJyY0FISmZjVmFYMWs2VmdrcVltY3REUUp5VXNOU1lLSHlfQlFDRUE3X2I1c1NwQmxrWUFfUl9WVzBzYXVwZmNScW9LRFprU1pjWERQWWFIdGZB?oc=5",
+      "published": "Mon, 21 Dec 2026 01:17:02 GMT",
+      "suggestedTitleEn": "Behind the story: Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Interior Alaska Native organizations generate $1.14B in economic activity",
-      "source": "Tribal Business News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckhWXzBpWWZGZXoybUlEb1JSXzNqUFhUMkdrNkpSZDRROFVlYlFNa3N5ajI1MVdjS3IyclYwVkdZbFBwd3VlNlNWVTRRNmQwVjJpN1h1NEFJaV8zLXJuSFpCR2R5aEVrNmVBRmVtWkljQVVHdnJScU1WWVhfSFh4U1hsNGJMb2UzWTJxbzAwUGhfQTdDa2ZMZTFZTFpyN0x1ZjJyMkpQS2hXNVVKT3FiLS04RmdHVkdKU0xlYTZGdzJwLWM?oc=5",
-      "published": "Sat, 19 Dec 2026 13:20:23 GMT",
-      "suggestedTitleEn": "Behind the story: Interior Alaska Native organizations generate $1.14B in economic activity",
+      "title": "Governor-Elect Phil Weiser Announces Cabinet Appointees For Economic Growth",
+      "source": "Yellow Scene Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDZER2xoVVZiZUhYbWVsOWllVkxMeGs2b0I4RVJRaFJ4bWZvNXlDTThiazc2dHprM25rakRMTzBYX2RWVHlTbk5DcUd6bmM4cEJGNXRQUXFYUUJabUx6MGluWS01T2hKNWNTTmZzcnctaWxnd2tLQ2pJSm04eWRyTXQ3MENFN0hEQjktSUxRTU8yWkJuVTZkOXhkeXRJTXlFYU9ESWpMc1E3NDRvdm1URA?oc=5",
+      "published": "Sun, 20 Dec 2026 22:42:31 GMT",
+      "suggestedTitleEn": "Behind the story: Governor-Elect Phil Weiser Announces Cabinet Appointees For Economic Growth",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "About the Collection | The changing geopolitics of global energy",
+      "title": "A zoning scheme for multiple environmental needs in a changing climate",
       "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UZFJNbHZmNnJ4UU9uWmZJOGFKbTFtU0pZY3kzWFQzWEZwSlUzSGFqRGsxbllSSWhSNkRIOXk2TUV4QVpXLUJmU0dvNnZJSWJDMVFjVmozU0Riem1kMVpHS1FfZFJwckU3SDhoRm9KTzQ0UUZK?oc=5",
-      "published": "Sun, 20 Dec 2026 17:07:55 GMT",
-      "suggestedTitleEn": "Behind the story: About the Collection | The changing geopolitics of global energy",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRnBkb09PSHptQnRlZzJYcExGSlg2OGdPTFJBdTM0T2dtdEs4X0IzSjZpUzJqdkxTZWtEamVfY2wxR3RtVmJaMGpxM0pUN3UwZzFhTlJkT1VwdFdVRnlj?oc=5",
+      "published": "Mon, 21 Dec 2026 03:39:26 GMT",
+      "suggestedTitleEn": "Behind the story: A zoning scheme for multiple environmental needs in a changing climate",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Alteronce Gumby and John Campbell Explore the World Through a Different Lens in Tubi’s ‘COLOR’",
-      "source": "Black Girl Nerds",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUDFUQ3l2cjFyZDBqeU5WRGdBSWk2Z0JwV0c5Ujc2ZXBSTzdGY0l3VFNQZ0w3azdaR2VqTUFwd1JfX3JTSVpMU0ZKVW5BZkZmTWhodERPRV9peDU2T0daZjczXzRzYUZ6YnpkM19vUW0xUVNMbGFNcEY2Y0F1TFZ1Nm1HclhFd3FvSzRRREZyOXZKLWpCaUxReU16SjhDeF93aTVuVWZxbHMtUHFYelc2X0NVbzU1RE9HTm44?oc=5",
-      "published": "Sun, 20 Dec 2026 17:43:25 GMT",
-      "suggestedTitleEn": "Behind the story: Alteronce Gumby and John Campbell Explore the World Through a Different Lens in Tubi’s ‘COLOR’",
+      "title": "Top 10 Cultural Moments of 2026",
+      "source": "The Harvard Crimson",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdG1YZHVIQTVLcGozend0cmNhakFmT29fNG9qaEM2MDNiQ0NYc2tNNGhINjZNYW9Kb3IyVVZkZ2plVlM2X0tRUGU5UlVxQjFlZU1BOTdlMjczb3hJNkxOTm91OHdnVmJDQ3RNREN3d3U0b2FkMFE5ZjRyMHdIVmM3MTZCSWtibWF2dDRmckxkZ3UwU0NEY3ctZjluOA?oc=5",
+      "published": "Mon, 21 Dec 2026 04:25:26 GMT",
+      "suggestedTitleEn": "Behind the story: Top 10 Cultural Moments of 2026",
       "suggestedTitleAr": ""
     },
     {
