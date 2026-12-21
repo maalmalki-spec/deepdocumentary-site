@@ -1,19 +1,13 @@
 {
-  "generatedAt": "2026-12-21T05:38:11+00:00",
+  "generatedAt": "2026-12-21T21:03:00+00:00",
   "site": "https://deepdocumentary.com",
-  "status": "issues",
+  "status": "healthy",
   "checked": {
     "pages": 18,
     "assets": 37,
     "links": 3
   },
-  "issues": [
-    {
-      "kind": "asset",
-      "url": "https://deepdocumentary.com/assets/documentary-series.css",
-      "status": 503
-    }
-  ],
-  "issueCount": 1,
+  "issues": [],
+  "issueCount": 0,
   "limitations": "Public URLs only; authentication, newsletter delivery, and gameplay are not tested."
 }
