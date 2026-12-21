@@ -1,9 +1,9 @@
 {
   "counts": {
-    "arab": 10,
-    "global": 10
+    "arab": 9,
+    "global": 9
   },
-  "updatedAt": "2026-12-21T05:40:26.077567+00:00",
+  "updatedAt": "2026-12-21T15:21:10.295781+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -41,18 +41,6 @@
       "published": "Tue, 15 Dec 2026 10:23:26 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: حد هيفليك.. قصة العلم وهو يطارد وهم الخلود"
-    },
-    {
-      "category": "technology",
-      "categoryAr": "التقنية والذكاء الاصطناعي",
-      "categoryEn": "Technology & AI",
-      "region": "arab",
-      "title": "الذكاء الاصطناعي يختصر طريق بناء التطبيقات",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVDkzWVhVZERWYWt0VnE4RWZBXzFHd01WTjZWVGp4aWVjNkFHdktDdVlxWndqcTBpdnZLZGhzNllwM05QWm1PbHZERWs2MGNBbFpDZk1CdkpnQlZuY1NtcDdEa3JEMktCMl81aWJhOHFaWHJwUTVvV2FUaTNwUFJjQ3NMa25qanBIUEZQTGRmTThoemtwamo0cFBZV0R0NWU3TlJRV3FkTDM4YlRGZDhmUjRCb1JMWVJBQU5wd2hiQjhfMnRkSUlKVWE2SFEzcXQ3Q0dXRHptdkRUY2UyeWFtYjFOZW9UOHVwanlObV9GNkRzeC1YWERVZlVqYll4SWlSdG1UaDF1Rkp4aWxyTXV1Mjd2VUtEZl85QjhxeXFMWk9JNjZCeHpHVUw2cDhNMkJtbzhfRmkzSEcydw?oc=5",
-      "published": "Sat, 19 Dec 2026 16:39:30 GMT",
-      "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يختصر طريق بناء التطبيقات"
     },
     {
       "category": "economy",
@@ -131,23 +119,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVGRYZkFhbEJiLUk4Y2xkQnl5Q1E5ek1IcGJybFcwN3ZLdDlRc1B1emNxZS1DOGdPRWpTeDQtbWh4VmNJMDlmbnl4UnF6QlVxZ3NwdFJveEN3ZWZPeXl5YkJwbDFDcEVadHE0TDNZal90bVNUaVoxZU8td01TLVZ4TFBGWUs4VGFXVjFMa0Naa2ktdTBOLU9naHhxWkRDdU1MaS1JZ29vS0pTSWRJUDh2LTl4WllkUm82WUxIa1Frc0k0ZmN2XzJtWg?oc=5",
-      "published": "Sun, 20 Dec 2026 19:44:19 GMT",
-      "suggestedTitleEn": "Behind the story: Neither at war nor at peace, NATO weighs security needs on eastern flank as new challenges loom",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "history",
-      "categoryAr": "التاريخ والآثار",
-      "categoryEn": "History & archaeology",
-      "region": "global",
-      "title": "Exploring Madagascar’s Untold Past",
-      "source": "Archaeology Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
-      "published": "Sun, 20 Dec 2026 21:23:21 GMT",
-      "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+      "published": "Mon, 21 Dec 2026 13:51:00 GMT",
+      "suggestedTitleEn": "Behind the story: Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +131,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gck9pNV9IcFc1RUtWSUs1RWpIR2JXOUFlLUMxN1A2QjlLOHhScVoxRTB2VlNObkU0MUw3Rkg5SFNCcXF1Tk5YWi1yeDNNZ3luLUJONUdGNktWVjMwZmwwR2JHUVlqTFZ2U2NuYjJaQQ?oc=5",
-      "published": "Sun, 20 Dec 2026 13:44:25 GMT",
-      "suggestedTitleEn": "Behind the story: Scientists may have found a way to stop Parkinson’s in its tracks",
+      "title": "What AI in colorectal cancer care means for drug developers",
+      "source": "Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHdOMTZrWV80ejA1cTFZVVQzbkJROWNOU2hNVnNreFpLR3VKSzhJYkV4cjFkUzFOVEt1LV9ONld3WUZhOWFCYklsRDhJMnNPWW9LdVFNbmdpOFUwaFg3NDBNVUxtWFlyOHVwX0FhVXRGNmgtLTd6bWlMNUs2eHBNUmhFMmdSSVdxSVdwSU83dGhDRkJHWDk3SGVzODQ2ZjNf?oc=5",
+      "published": "Mon, 21 Dec 2026 15:15:05 GMT",
+      "suggestedTitleEn": "Behind the story: What AI in colorectal cancer care means for drug developers",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +143,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
-      "source": "Warren County Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDBRM01xa09RYzVmLVQtOFg0Um85UGhKUEoxMGMtaU0zN1htam1SMjFNZl82VEFHVXNzM2RIRHN5eHYwaGx4MUwxbU1nVWY0RENFZmZLNmVQd21WR2FiWG4yVkZINHFjTlJyY0FISmZjVmFYMWs2VmdrcVltY3REUUp5VXNOU1lLSHlfQlFDRUE3X2I1c1NwQmxrWUFfUl9WVzBzYXVwZmNScW9LRFprU1pjWERQWWFIdGZB?oc=5",
-      "published": "Mon, 21 Dec 2026 01:17:02 GMT",
-      "suggestedTitleEn": "Behind the story: Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
+      "title": "VIEWPOINT: To Contain AI Agents, Look To Biotechnology World",
+      "source": "National Defense Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTlRNkZEYmpONkQwRDZtZ2QxZ3BWcVpKbUxIcEhXRGFMUDRCbTlvU1dhWVhCRXdubUpiQm9YZTFFakV5V1pJUWRCUzBPbDVqOFkxblZPTjBQTjV1eUhFcGZhY2NWeVBLTF9nRHdvUUFWSENfalJhdkRhREVCNXFFa3dTWm5MMFhkTk1YZGU0NVlwMExFVHRtTU9nSURUSFp6RkNFam9vUU9zZFN3UmktSndEU2gwRnlBaWc?oc=5",
+      "published": "Mon, 21 Dec 2026 13:25:53 GMT",
+      "suggestedTitleEn": "Behind the story: VIEWPOINT: To Contain AI Agents, Look To Biotechnology World",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +155,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Governor-Elect Phil Weiser Announces Cabinet Appointees For Economic Growth",
-      "source": "Yellow Scene Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDZER2xoVVZiZUhYbWVsOWllVkxMeGs2b0I4RVJRaFJ4bWZvNXlDTThiazc2dHprM25rakRMTzBYX2RWVHlTbk5DcUd6bmM4cEJGNXRQUXFYUUJabUx6MGluWS01T2hKNWNTTmZzcnctaWxnd2tLQ2pJSm04eWRyTXQ3MENFN0hEQjktSUxRTU8yWkJuVTZkOXhkeXRJTXlFYU9ESWpMc1E3NDRvdm1URA?oc=5",
-      "published": "Sun, 20 Dec 2026 22:42:31 GMT",
-      "suggestedTitleEn": "Behind the story: Governor-Elect Phil Weiser Announces Cabinet Appointees For Economic Growth",
+      "title": "Circular Economy Act: Key regulatory changes proposed for businesses",
+      "source": "Hogan Lovells Cadwalader",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmF5Z29qWkF5a3ppTHNWc1FDTlBXTnBlZHZKcW5KenViZ0dIa0Q2dlN3ODZRZkZ4cnFsMzhWbGtpMFJ0anp3RUhmODhWd3UwM0dFZWZaRUVXbUVoLVVBNFZyUy03OTlnVHRZMHFtN0NUTTZjRUxaTUVjcXRMN0pNZEY3SEFfV0gybW11T3M4cnlKeEQwanpuTGc3UHR0Qzc1QXh1QW9R?oc=5",
+      "published": "Mon, 21 Dec 2026 12:37:09 GMT",
+      "suggestedTitleEn": "Behind the story: Circular Economy Act: Key regulatory changes proposed for businesses",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +179,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Psychology Says Crying at a Holiday Movie Is a Sign of Empathy, and a Study Found It Changes How Much We Give",
+      "title": "Psychology Says People Who Still Hang Their Childhood Ornaments Every Christmas Aren't Being Sentimental for Nothing",
       "source": "graziamagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZFpsS1Z4ZVZVZXM3c3BTMlJTY1gwalJqUEs1bDJZMXp6SUxGZV85TjhQSHBDZmMwMDdPaVM0UEMxZGxFcFBYZk9BWXk5bW1oQllkNXhON2tCdGh0U3FheG1vd0pVbllsWV9WUUVFX2lsYWUzcl9BVWN2ZW54aTFfWlNfOHlveFlnYjNnM2xIY1U5dHVuZ0ZzT1EwWDNEdVlmdWhpN2w0eWdWTVBWTkRvanFMYnBFSXZ3NHNBQUliclVMWTVYZGJ6ck5XeUplVXpCOUZlQ3ZxMktsXzU3NTgyMF84MVVvVlItRlE?oc=5",
-      "published": "Sun, 20 Dec 2026 16:01:16 GMT",
-      "suggestedTitleEn": "Behind the story: Psychology Says Crying at a Holiday Movie Is a Sign of Empathy, and a Study Found It Changes How Much We Give",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOanJrYkI0dk9wX3BlVkpBQTY4VUVVZ1lBX1ZEUUxlenNHalZvblIwRFZwdnZiUlhMdkZqMkdpVXNoemlzSmRNRjlpMHpHOGlWVVRZZmNBUzlaa3g0b0ZzQnNMamV5Q3NDLXpod2VDai02RGZud0FMbnJTMDhFNkZZaWUwYUJyNHpxRE1udTFObVhxTEZCYncxaE1MS0hCSXlMS2p5NHpLZEdYRXNIc2dhanM2VzZZdDJlS3Y0S0NPSzhQUTJBMTRicU5uRG5KUmVWS2dxbDdjUE1WanM1VzlIOTdaMWcySVpZMm9ubHk4QUtSb0k?oc=5",
+      "published": "Mon, 21 Dec 2026 14:08:59 GMT",
+      "suggestedTitleEn": "Behind the story: Psychology Says People Who Still Hang Their Childhood Ornaments Every Christmas Aren't Being Sentimental for Nothing",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +203,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Keith Lockhart’s History Mystery for Dec. 20, 2026",
-      "source": "Delco Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNenotTWs3TW1tY244RnZvN0UzbEhpYmxIcjkxU2c1Q0pqbjU1c1BWQjVST1ByTjVJRjVJdlFlZUtIaGJNQXlfOW1HUzVmTHBXYi04VldnSE1Lak5zVEloUTZYZXBsZnFoZVpqRzVha0RMMm80S2lzdlRMRl9kczN3c1JYTGdxdi1zNmpwQWJfYw?oc=5",
-      "published": "Sun, 20 Dec 2026 12:16:20 GMT",
-      "suggestedTitleEn": "Behind the story: Keith Lockhart’s History Mystery for Dec. 20, 2026",
+      "title": "HBO's 2-Season Detective Show Is a Perfect Matlock & Bosch Mashup",
+      "source": "Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11YnJqa0Q2VVZWY2Fudy1kQWJPWG80ZGl6anJwMnYyZzhob2ZHNDNNQUhKN1U1SGlrdjJJQ0lkS3VwanEwMDZzNXZfdXl2N2hSa2hpMThEb25tSlpOTHR1dy14V0FmWkJ4ZWFkaXIzcEREWnM?oc=5",
+      "published": "Mon, 21 Dec 2026 02:30:11 GMT",
+      "suggestedTitleEn": "Behind the story: HBO's 2-Season Detective Show Is a Perfect Matlock & Bosch Mashup",
       "suggestedTitleAr": ""
     },
     {
@@ -239,13 +215,20 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "title": "Astronomers discover pulsar system with unusually elongated orbit",
       "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hdXJYcGk2cHdpb2puZzFhQURDemhITDUwa1R0bFR1M3g2S2hZT0xZbGZKM2xqb3NLMXVlUnJ4V0lMQUloaC01NGRXM0I4Q3hjLUt3S3QxUlNvamVzQ0s0anhsUnZTcENnQjJXbDBrcGtZNS1DNVU2NUtYTk40UQ?oc=5",
-      "published": "Sun, 20 Dec 2026 20:30:01 GMT",
-      "suggestedTitleEn": "Behind the story: Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYjVwYmM1TU1pTzZwcG9LY0M4Q3FYWHktVFZ4LXNiM3N5VWh5a3J0MGkzcWFzV2xldndpT0hxcFRSeG5iTGZUYmdEeTN6SGNXeWFCUkd6LXUwZ1FtcFhieVBGVmM4M3o0U0pPX0dOYzBiQmJpNEl1V0ZYOGZqS1g0d0w0UzNpdw?oc=5",
+      "published": "Mon, 21 Dec 2026 12:40:02 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover pulsar system with unusually elongated orbit",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/world: HTTP Error 429: Too Many Requests",
+    "ar/history: HTTP Error 429: Too Many Requests",
+    "ar/technology: HTTP Error 429: Too Many Requests",
+    "ar/technology: HTTP Error 429: Too Many Requests",
+    "ar/space: HTTP Error 429: Too Many Requests",
+    "en/history: HTTP Error 429: Too Many Requests"
+  ]
 }
