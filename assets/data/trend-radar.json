@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-22T00:35:54.774707+00:00",
+  "updatedAt": "2026-12-22T14:00:06.277698+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "السعودية.. القبض على وافد مصري لمضايقته أحد المارة بطريق عام",
+      "title": "أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlA4WmhaVTRPTWlaUjVKd1l3Nk9xQ0tvdWp4a3BJT25NZkFhUncyZmtyUVpYckhOTXdaZlVHaFQtQ3RDWXd1cGJWZDMwbmlJTEFUOE5FTEtBMVY5OWllTmNtYWdnRDM4SGR5d2Y0Wk1CcWFqeG8wT2ZvZ04yQU9ieC00QUs1SFhlTW9veEZBMWFVdkdjbUE?oc=5",
-      "published": "Wed, 16 Dec 2026 04:18:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkVIT1YxYmdPNUkzSXRXamxkREEtVUNaWE9IcGN6clhQajlXLXJ2cW9xNW9DN0VoeDF4dDJvaW9DeFo5VE1FTU5Fd1hfUmtvbXJ4QjltUkFTd3c0ZTlHN25hZ3JBQlJic240R1lBVTVCNDdHVVY0Z3JMZV8wbE9IZ2QyZW0tcHZsQ25lUWdNVUQtb3k5S1RJUGk2Y1hXUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 05:13:36 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية.. القبض على وافد مصري لمضايقته أحد المارة بطريق عام"
+      "suggestedTitleAr": "خلف الخبر: أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة",
+      "title": "رواية إسرائيلية تربط آثار مصر بالنبي يوسف.. وحواس \"خزعبلات\"",
       "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQU2FwWkEzV0traE9JRFpJTTFlSWlOVnNOODhiN2Z1UU9jSHpiVENLTHNWcXo1dWFMdVRLcGs0WW9JWFE2d09SX2N3ajRnMWRyTUk5Rkc3RnFMZ0tMSWxYRlBUU0dUb2tGdUV4ZE5CSF9TLV9XMjRCYnlGend5MTF2Wl9TNmZnb0V5YnlxQ2M2R1pheHA4V3JtX0s2UVNzbkUtWGc2U2xVOFF4alhHUXNWOVlXUWo2SU40ay1SZVhJR3FVVEhmejJkNXRHY3lCT2NHbUVaWXYwNFVoQnVUQ09EcmxSSXJuTFhJX3lIV09vTjlKalZjUHRxSV9DUWx5NzlKTUpoc2J5OW94WTEtTlFWSnlabENfWmhVQmxVZ0VkMW5kcFdQQm9LYzNtUHVpeklPeFJ4OUJTa0VDamNhYUpDT3gxNGVDd3QtSFZMUUhKUEx0NXIyMGk1N3hVS0xJdlBUZ201RDlLajdDXzNORDBVY2djdjYxZEQySlRoeXc2Vkd5Vk9GYkpxUjlYVzl1U092TFpfdlJIbkp6aC1nRW1HSEtsVW9RNWx4bGlhRFBVdU1pdEM5VENHTm11N0J0bnlrTmxBcEpPY2l3NGpad2dFUUhGUU42djBRVkZhTnVZYXpjVFlrRXh0aS02d0FQSmdwYnJ3VTloVHQ4WEt1d0V6YzRNV01sekZKUVRLa3RNYlZZUFIxZnlrMzJaTk9tVU85ZHMtaThmN1FJNVBvYXNuUzZqcmlaSXY0Q3cxaHZzaXVJV3BkV0V5LXZzQdIB0ARBVV95cUxQQXN3YlNnbEc5UmY0STFqZi1aVjdXQVRIMnJpbGNac096ZFJ0TFkwTE9qR0VTYkVyQkU3azAxUHl5NDAzNkpTVUFmdGplMG5uNmxlc2h5aTBDZ25McU8yQ2l1LVlqeUZZdFhvTkdNbDQteVAtdENKY3NhUmpfOHVKdm9LY29hdVlvcVdpVWZjdHQ4Y1JZbVhEZ2JfUjlpRzJNV002UUd1bFZJMm5jVkRkdUJMYzR0T3lMcENmdkRCUURnU3dvdU92SzF1UjBVVmFPUVltME4xQ2Z6eFlSbjFGWDczM2FxNHRNYTh4aENRbzlqMkZqUDdIZ1Y1NVZIRlhlTGlkVDBOZnBmVWFJR2FyT2IzUjBIWUpRMXBRRDBvRGFYcU13WnVUdjBDbWgwYXkySVNXcllsSVhyNU40eXA5bWM4QnBtZ3BhUDlROU9fenQzd3VSeER2TTZSekRGQUtzNnhCR2UyVWVVVTNHLW1HT3NERVFjT08tM2w5OVBPYkwyQXhVSjdpRjN0c01OTVFzbzFBeVYxa2RIV3pCRFpnZ0RHSE01SGZwelUyaVNvYlIza3EyS245VlZ6UGxtWVhUSVJ6YVZ2eWRWaEpfa1pDUkFXdE41WkdlVU0yMlZKM1NGWXI1aV8yNXBqdE5XQTRMUzRrc01XMjNLOGRSZ01SSXpUSktOWkx1enpscmdwV2JheTZQMnZWSjBuYWhwS0FYMWQ5cnlydW9sdThPTnZWSWtoTXZxNEVSVFdFLXptcVVac3FrOWh2UHQxemFRcE5C?oc=5",
-      "published": "Sun, 20 Dec 2026 10:02:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQWVhHVU9zVHhfTEdfT3Q0MkJHY18tbjlqdWRpZEMzcEZMRGtiaXVtd1FfV29EWThFdFh2TzEzR1pnZnpTc1FBWlJTWFZCSUo1TFZ3MmlUUTh1T1lzdC1ucnhiNUFxWldsVmd2SG9PckN0MzZRVl9iZ3ZkVjhEdjBPVjh6Z3lQanBYcDU2NFd4c3VKbkdxeUtqTmxwUGYwd1puN3hNMlktVzZCQWtwdmZmLXNiRjRNdTdyTjhaaFJqOEM1RVhnX2p5UFJFNEdrcEZNRUQ2a0M1Ty1lamp0VGJ6VDBHaTlDb3lwVU1adlFpekExZXBaSDgxMjdzQU8yTWdxVXRTQ0xQblZnOFhWVDB5SEhhbk9RZDVMSDFZd0lBWnRONDRrYlAyWnZlQ3o2c2NGZGNQMVRETTJfc3Myd0NHSmNKeDVIa2NaT1dBd1oyUUh3aDkwcFhaY2ZJMDBicWRyTHJYOWg5TmdmUG9ubFRZTXh3bEx5bDQ2Q2lNYmphZzRBcFpoWEtFck0wVzBiZV9adzdOc1MyNHJrcDE3RXRtNVRuYmtUajVtem42MkRpMzhWd2FiVDV6MGI2eVRuTFdqUnFweVNVbXNYTHlsNGdIWmpBTU9lTjVxVC1NX3B6OW1QR0JrSTZycFFyV2fSAfIDQVVfeXFMT0hDRVNibGl3OVVMNHN5MDFKUlBNOE56Q080VlViQ1pBTlMzSVVUQmRrZHR4Q194RzhLcjNZcXduTFM0bHVhMnNpaTZUQUFXSXVNeEdMZ2UtREk2bGVia2YyQlc3cmQwN2FnYThsZXRpWDBpNjB3ZFdFYzhlbFJ3MDd3b0drTWZDSzRfYVZubXc2ZkJLQWs5V2V0VXdBUGQ3MS1UdHpoY0ZkTUdNQ3ROQjVEcVdkNEk3MmJiRWhaVW04akF3c1hRaHVTOWtCUU9CYVhtOEpuZ2lBRGNFeWxscFg1a2FPTE1hR2VoN2ZSMV9mLUh2SnNIRDZEVDlJdjVtX0FMSC0wVURkOXlwY29XQU1qOXFRbXFfV281N243T0RyTmptSmtmNmVCX2YtQ21jWHhDdGg1UXptNmk1LXBnb1c3d0RzMmR2T3lxV3NRZ21hN1pzYUdkUHV2ZTJON2NKVnJFRURCSGhBaDNWU3JoOWtnbW1icVNieFYzbnBhQXRCV3p4T0c0X3NSVnBkbFktUGhiOEdGWVBCc0IwejRFS3lyelktVHF5UUZHQlpROVNMeEVyeUpEenpFMlc5UHMyUjNva294VTZ0T2RlT1d3SW9sMUhVRGZ3eFE1SVhjWGZHOTdWQk8zTl9RNlFiOC1ZSXNB?oc=5",
+      "published": "Tue, 22 Dec 2026 05:41:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة"
+      "suggestedTitleAr": "خلف الخبر: رواية إسرائيلية تربط آثار مصر بالنبي يوسف.. وحواس \"خزعبلات\""
     },
     {
       "category": "science",
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي",
+      "title": "8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcmlDSmNRc1N5djJDZzlLS0dQdGFrNUJvU044Q0lsOERldUF3bGhOU3RmQWNyLXpBVEMwcWhwTXJrM2RPMXdidnNSR0RkckExaFFpb2JJYnFWODYtWjk3Sks5a1RER0piYWpiZFRNZWRzNHhWVk5Vd1pmcXVtalpPTzBFRDk3eWstcjI5eEdZMmFad2lrM1QxdEg5ZGVfVVdVTEtWa3BGOGlfNjNoY0xPTmgwUzRqV29zeXVicVJrZW5wb2MzRTlHM3F4MlpLU0VaRk9xWkRXUWJPUkg2T1lGdncxd19JTzZiUWZQSDl6M3VmR3RvNVlnTVlMLVE3WUctRF9lWDZEWEE3S3pMRDlYZkdYTTJaTVpoUG5jZHNHR0NTS3M3NGFyeUxQT2FEaHFBaVpQX0lVRlFDdTBxSjlyeEpsZ1hZdjBhUnJFVTVlWUlZUjc5Sm1jWUFn?oc=5",
-      "published": "Fri, 18 Dec 2026 16:50:40 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOVDlnU0VIUXFROEJ1MjUzNjhRcHBjNFRJQWMybjNuYzBFa1BTMzRlVnk1cXZNQXdYMUdvbkhWbThKSXJ5TlVYek9KbmxyVk1WRzBBTk0zR251TDdxaUxoSTBQV0Z3d25yb3V2QVA3R0c0eWh4eU5mRUtIV0ZXSHUxdU4xdnNJSEdJUUQ1MzJIcXlxT185SW9FOWRzc28xckIxTmZodlpGdUFmOWs5Y1Z5dG01QURCZzVrZVBncy1wajZqRTJ3MTVJR09fdG9JMFI4dVoxLTVnMkdKVi1WZmlTYllLSVZRYm9sUDQxcnZpbjJkWmIyRHdONzRudUtTQ2JHd0ZzeE5CdFVPbEoxUTY1d0hrazJqb0Z6NDNlVk5jVjJyVVBORXh4NHZ3bkVlLVZoNzF6X2Zuajcyb2ZyTVA1OVFLMHhFM3J0QVhLb1lWaHJWaTFnNkhSQXE3RQ?oc=5",
+      "published": "Wed, 16 Dec 2026 04:30:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي"
+      "suggestedTitleAr": "خلف الخبر: 8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027"
     },
     {
       "category": "environment",
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "عشاق الفلك على موعد مع ظاهرة قمرية لم تحدث منذ يناير 2018",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZ0h3Q1ZUajl5WnZ0NHZ3cXhvTWx6MEdkVm1rSE4yS0lLNUMwTTlFWENhcnM1UkxRcEpHNEZ2d21hVnFlcFJ0dUJoWDZUWHItdG1Pbmg1cW1CbkVvazNkYmFjUlpPbXpBREVtS1pDbEg4Rzcwb3pHd0c0REpVTkVtb21xdkl0VElDOVQ4STFYOFVDbWJzS3FUQnljX1RrVmlLbjhNUl9QNzF4TU9EUkFvYmt6T2lqcUlDWW5vZEJWX3ZjMFVLdzQ3QlVHX3I5cFEtS1ZVZ05EUTZmNjRIRFNjbVBsSy02NWtPWjdrNnZfTXlWQ05uLTVXOXVlR3FiaXdwZmxwNXVURFJkOXRpQ3BwNVpVR3VySTlIcnJ2WDhscVY3LVcyY0pScVJzNUszc1lSNVAxcEhZRUVuWW1ZZklMWmxodHpiTURNOF91dlE4RF9pVnFSQlBfa3RhUHp2VFdkQ0dlTkl1M3M2N1ZXNEozZGZNU0RGZVlwbkJrakk0Tl9GQ0VLWnhSQTlxZEZUcHozNnlzN2E1cW1kYWQ1a3NfTEtSXzl2aWlVVnJ2bXRMelVoX0RJSDF1U0ZNUmrSAcIDQVVfeXFMUExhaWZHWjlxUFQ1cVowa2hKZFRaNkxfbzNWdXJRdXR3NzlpQ3Z0cjFxaUFrMWhJNTBfQ0w1aktycUdmbW91SDJRdk9mYVZqWUItRnVyV29hZE40XzVZYURrQlY5dDJvbnM1YjZUUklyTUVydGNDZnRtbDlydXBUTWpKVmdhRjNsb3NTTVZJWWduMzFFRFpONFREVEV3X1F3dmpNaG9zM0czcWQ2Z0p3YlZfUnN2S3I5SjJJcHRtWnN2dVJRTi1uRWVMRUx2MEpyUXY1eTV4WjhQSlFpeXpJM1FxZG9Da3ZobDVkRXFOVU1OZnBNQzNnUDdxc1ZiaGlrakNnYVg2WjNfNWhTX2tCdXhwcXByQTVpUWJBVjR2NnRwcE5VbXF4UHVxY0lSZ1cycWszSVRDYy14em9ISGJEQmpGanFZTnhqYWQ3VTRyRUV3RFAwLURKMm5YbXBKV01nTVNVLWhOVEJTcGhST1Q1LWd3VHFiakRfSkhBQnJ6Y1FOaEJJQU9zWHdCXy1ERlhLcXR3ZHE0bVlYVG44RklHakFndDAzX1hkNXBkNkY0Mms4cnVkdkhTSndxS2tHeUJxNDZn?oc=5",
-      "published": "Sun, 20 Dec 2026 13:07:00 GMT",
+      "title": "مدير ناسا: الفضاء لم يعد آمنا ورواده يحتاجون للحراسة",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNY3BmMXg3akVlZlVGNDZKZVVHX1hwQWVISmVBWE8yLWc1M3FfSHJ3SVFoZTdSM3ZxalpBWVNXcHZ3YWZyTG1FTmlMdklxYl9EeDd3YXFTQXRKTEtaZlRUT05faDhTLUxsRmdLeDJieTEzSzUyc3RWVkotZmczZTVfX3RoclBBSGR6V3N6TUVtRzlGZnlnS3ZjT1QtNW1HM3VfSXl5QlZieGR4UnRzdlp4bUVuUm5lY0FUNVJaYTJGLThEUDJqNjFtbFYydTl0REx6QXprWG1kdXFuM3BNUjV5NHM1TnBzTTV1VDlvM1hqSXptVlpwQUl6dHJic0N6WC1senFweGU5QWlBSDBRQUtyT050NVE3d0Q1T0Myb3BVMFhuUjk3WHM5VnhEdzJ1WXlPSzJ5c3ZzLWhncFE?oc=5",
+      "published": "Tue, 22 Dec 2026 12:42:07 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: عشاق الفلك على موعد مع ظاهرة قمرية لم تحدث منذ يناير 2018"
+      "suggestedTitleAr": "خلف الخبر: مدير ناسا: الفضاء لم يعد آمنا ورواده يحتاجون للحراسة"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-      "published": "Mon, 21 Dec 2026 16:34:49 GMT",
-      "suggestedTitleEn": "Behind the story: Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkF2Uk9Jd0U1LUhzVGVJaHFfRG5YM3ZRQXd4Qk9tQmNWZ2I4TDVuS0tWVHJ2d0lhOVhzeE5wNWNZMVJIb0xyeUFJMGtRdENvc0xuLVg4MWpnVlhVOGNqb19pTmdxd3UxTUxpWUJWSmVRN3pRTzVKVlI4WjdBWmxWc2lfVE4wS3I5azktMWJwMA?oc=5",
+      "published": "Tue, 22 Dec 2026 09:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "The New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft that officials say belonged to the wife and son of King Rameses II.",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG1ULWUyZ3FWMmE2VWExNVY3S2RXblV4ZENHUlFIOThRbjFoUldkY2ZKUlI1bVNJQmhzckJzQWx4QXNuSkt3MzBMdWtMNTdIajI0cnozX1pJcVF2TUNlY3E0YXhselM1dWI1QVNHT1YwMUp2Ujg2OEtwQk94QmJrSXNEcm5Ud0kzdGlIZjJlcVM5aWZERENsQ2F3YTNsY3dkYXA5WmU2N2NOVkR6a1c0U1VYMzFseDJQY0hUUks2WQ?oc=5",
-      "published": "Mon, 21 Dec 2026 23:25:03 GMT",
-      "suggestedTitleEn": "Behind the story: The New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft that officials say belonged to the wife and son of King Rameses II.",
+      "title": "Saqqara Reveals Its Secrets Once Again... A New Archaeological Discovery Opens Another Chapter in the History of Ancient Egypt",
+      "source": "Sada Elbalad English",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGhHMFZneWRMWVMxcjZDOGxFSHVoS2NIUDhIRkI1STNld3NHcVQzWVkyR1RhVThoSHdMTmR3bkdReUxmcVgyaDdIUFZvNnBHU21pQ19VeGEyd3hzSUdCSHBkY2djLVFsdHhRQjNnaVozbmdnZlRhalVPNlozQ2psc3JhWG1GblYzUU9DNVhhTXRQZktRTFJzVlNEeWExWVF4ZFF1WVdTQ0VKdlFEbFg2ZjN4MDEzSXlicGJ5aURkR19fYi1ibVp1UERVc1d1dGZIU2wwQkIyQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 19:22:42 GMT",
+      "suggestedTitleEn": "Behind the story: Saqqara Reveals Its Secrets Once Again... A New Archaeological Discovery Opens Another Chapter in the History of Ancient Egypt",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87",
-      "source": "Johns Hopkins University",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMGNKU01xVmMyNjZCLUVhNGxOQmtHZ0kzbnJmUGc1X3pubkNmSHFuQkdxZWpsVHk3R05vYm5Ib2c1QXdrRFdPeHF5OTBONkRMUWhtT3ZkRXN6S3lqWUJjLWIzVDdvUEdLc2hSbkNsTEc5c0J3bHUxOVZ4aw?oc=5",
-      "published": "Mon, 21 Dec 2026 20:15:00 GMT",
-      "suggestedTitleEn": "Behind the story: Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87",
+      "title": "China's biotech rise is changing the economics of drug development",
+      "source": "Drug Discovery News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtfdjVFRXFJNERvVi16R1dGS0w4dGNnbXJvWEFhVW9wUkFXZmlpUEJKQ0dfekhzM3JKaDgxNDR6aHRMVm5XN19kTlhnWmZ5NHEtVmpVLWstbkE1VlE3ZHZ0ZGIyVGcyTjd4aFczS01Db0pUeW9Cb21oVnVtaWNybkNySFpiQ01lQkFIeThiQndHbDdYSXp6TWpucDJ5RmhIODZoSklnbnlrQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 11:59:20 GMT",
+      "suggestedTitleEn": "Behind the story: China's biotech rise is changing the economics of drug development",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "UH Manoa leads project to improve disaster response using AI technology",
-      "source": "Hawaii News Now",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMl9VdWJBS0JvTEM4c0ZBcFlyTmx2YjlHYnJrUEJzdWU5U2oxdmUzYmlsRm03dW9scnhEWG5BaElycHA0UG9aQjR5TGlhbUd2b1ZvaXRDLXNJemFYQk5heUhxcE9MMktaYUV5MnRnYkhUdTNjaklOQzl2aHpHUzBFX2dRazU0Y1BPeHdWM0ZZUHplTnRJRkh3dEVVVkRURmIyZVJwT08xNnVCbFJxZnFZ0gHDAUFVX3lxTE1ld19FTXREVlZIVkxMa2JUOG9QYWtXUEp5UFVTLTcxMXFHZzFUbDZ1M3FPS0s1cWtlWjlwVWtLMEc2WkV2aFdmRnAtUlhuZUltVFJQYkVCcXZ3ZHNzVmFCVnBxMzdQbG41TkZLLXdhTTJ1ZW05STE4clZfbWxmRHcydnp1NnM5ZVg4T1RwZDZZOTNGWVBrRi16NkVuSzNVZUd5NmZNLWM1cUxJSWdfYmdaNTkyQWpOdE1vSUFhVGVZYXYyOA?oc=5",
-      "published": "Mon, 21 Dec 2026 22:08:00 GMT",
-      "suggestedTitleEn": "Behind the story: UH Manoa leads project to improve disaster response using AI technology",
+      "title": "How are people with Parkinson’s using AI technology?",
+      "source": "Parkinson's Europe",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhVVEzcl9HbUl6cWJhempfS2puT21lel84Y2lWUmVlUjlrNGk1NUczZDYtNm1iX2tiY1AwRFRucndIYmpiWDhQNzNXTFJLOEpTSEx1UmxlalRjUS1uYlB2NTZhMDJRZGFVdW52OFBrVEQzSE4zUzliYWRn?oc=5",
+      "published": "Tue, 22 Dec 2026 09:44:42 GMT",
+      "suggestedTitleEn": "Behind the story: How are people with Parkinson’s using AI technology?",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "A zoning scheme for multiple environmental needs in a changing climate",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRnBkb09PSHptQnRlZzJYcExGSlg2OGdPTFJBdTM0T2dtdEs4X0IzSjZpUzJqdkxTZWtEamVfY2wxR3RtVmJaMGpxM0pUN3UwZzFhTlJkT1VwdFdVRnlj?oc=5",
-      "published": "Mon, 21 Dec 2026 03:39:26 GMT",
-      "suggestedTitleEn": "Behind the story: A zoning scheme for multiple environmental needs in a changing climate",
+      "title": "2026 in Review: Turning ambition into action",
+      "source": "UNEP Finance Initiative",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjUwYURzSFVBa05yaWVUeVNNeFFiT2o1RHZFbGRqaEhPa2RhcllJZlRFampYRUU0TUJQV242LUlWejJicTNGUVROMk0zMm5UYkhtX01yb1RGbFlXc2hMRGw3WE54TWZrMGdmZjNvb29xYndhVnpGeURkNzlvdDgzNEplN0c4RVZ5Q08yVWpudw?oc=5",
+      "published": "Tue, 22 Dec 2026 11:36:26 GMT",
+      "suggestedTitleEn": "Behind the story: 2026 in Review: Turning ambition into action",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Saying Yes to Opportunity: UA Little Rock Graduate Leaves a Legacy of Learning and Leadership",
-      "source": "University of Arkansas at Little Rock",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWk9MOTdvZEw5eWo5bDBzZkg4T0ZScVlWYnZxYzF4WEcyTENiLWlCWmpPaHNld3ZrdlRabk1RSXJRc1gxMFdBY0NyWlJ3UXVPcWVuTnhVLWNrOTd6Qi1KUlpyakk5MHhZWHVPOXItS2gxNmpTVEF2dUcwdWYwUm53cTItd0VwT1BZaEc4MGlsY1dKNm4ySUJOLU93MGRsVkRFdTNjZlBETk03Z2R6MEZXclNobEFHUnc0VVFwQXo3VUVZSnUt?oc=5",
-      "published": "Mon, 21 Dec 2026 18:48:21 GMT",
-      "suggestedTitleEn": "Behind the story: Saying Yes to Opportunity: UA Little Rock Graduate Leaves a Legacy of Learning and Leadership",
+      "title": "ChatGPT stores intimate information about its users",
+      "source": "Max-Planck-Gesellschaft",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0ZHTG5HSEZORFAzUXp3cmoxVm5ySl9kOUF5R0FNZmxSWTdiV21lMzhvVl81UGRhX0R2WXRqeGdtUlhvQ2xlZVJIMExWa2wxekRfOUJqcmNIRHp5eXZxZW1oZDJTb2hVWjlsOVNnM3c0MzhhLWlQdkVQVFFWdmpkWU9oUEdSWEJySHlGWjNsUFo?oc=5",
+      "published": "Tue, 22 Dec 2026 10:13:33 GMT",
+      "suggestedTitleEn": "Behind the story: ChatGPT stores intimate information about its users",
       "suggestedTitleAr": ""
     },
     {
@@ -216,7 +216,7 @@
       "categoryEn": "Culture & arts",
       "region": "global",
       "title": "Remembering Frankie Valli’s life and iconic musical career",
-      "source": "artscanvas.org",
+      "source": "Canvas",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjkwem5abmtLcmVFWm9rS3hUVTVfYU55QnJmUUQ0WkpVbEh4VU5vUC13cEpiajViYi1JeDZLamF4WW9RdnpqOGowdXpuWWFtSm9uOGs1ZlBrZkVUZS1URzVwOGVELVJ5U0VnS3VEUFdlbVc5TUdiSi1lLTZzSVYweTh2QUtLTXJIcFNHUmJZMA?oc=5",
       "published": "Mon, 21 Dec 2026 23:15:12 GMT",
       "suggestedTitleEn": "Behind the story: Remembering Frankie Valli’s life and iconic musical career",
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Why Orthodox Christmas Is in January",
-      "source": "History.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iUjNWbXpMTHRuZWlCT1JKVTZsMFB5alRPTE1lZjBBRUp4ZDJ6UnFwQUVvcEZvemxJcUZoN1F6RndibjUteEtmTGlZcHhmZUtTZ2Rvbi1mZ2JOaW45X1pJQQ?oc=5",
-      "published": "Mon, 21 Dec 2026 22:06:54 GMT",
-      "suggestedTitleEn": "Behind the story: Why Orthodox Christmas Is in January",
+      "title": "Scarlett Johansson Faces an Unsettling Mystery in The Exorcist: Martyrs",
+      "source": "dscene magazine",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE5kZFg5dUZNQjBSWkhKbVpjc010ZmJ6MjFzTVQ4cmZMVTZCYWM4RElObENqVTgzN3hvelFxQ2UyakE0R0tNd2psVURqcTVXdkJSb2kxS0djdG5kdnlxYmVfZmg5bjdVN2VlZ21Sc1pvUE92U1QxVzhDajUxRXhQYkpB?oc=5",
+      "published": "Tue, 22 Dec 2026 11:16:35 GMT",
+      "suggestedTitleEn": "Behind the story: Scarlett Johansson Faces an Unsettling Mystery in The Exorcist: Martyrs",
       "suggestedTitleAr": ""
     },
     {
@@ -239,16 +239,13 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Astronomers discover pulsar system with unusually elongated orbit",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYjVwYmM1TU1pTzZwcG9LY0M4Q3FYWHktVFZ4LXNiM3N5VWh5a3J0MGkzcWFzV2xldndpT0hxcFRSeG5iTGZUYmdEeTN6SGNXeWFCUkd6LXUwZ1FtcFhieVBGVmM4M3o0U0pPX0dOYzBiQmJpNEl1V0ZYOGZqS1g0d0w0UzNpdw?oc=5",
-      "published": "Mon, 21 Dec 2026 12:40:02 GMT",
-      "suggestedTitleEn": "Behind the story: Astronomers discover pulsar system with unusually elongated orbit",
+      "title": "This newly discovered ancient star is a mysterious Christmas present for astronomers",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0xobTNQcmZaNy01eVNEWTlrTmYyYm04NVd6T3UtQ0JXd29LU3lfUGctVGxZRHRoNm1JU1ZtX1VzR2tqd3RJZXo1U1l3VWdVVlpGREUyWVYtdnQxVEZHcEpRUGpYUnJUVndfNnhiR01MTVZoaVJITkZ2d29ySkdkazY5WjF4UVBWX0EzWm9aejMtVW5VUkdKZVAzdkxnV1JwWF9BelhCVHR3bkRsSHFKdXVzYjJUYzU5cHlvLXFVOA?oc=5",
+      "published": "Tue, 22 Dec 2026 13:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: This newly discovered ancient star is a mysterious Christmas present for astronomers",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/space: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
