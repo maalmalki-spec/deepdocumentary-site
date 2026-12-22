@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-22T14:00:06.277698+00:00",
+  "updatedAt": "2026-12-22T23:06:17.192423+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات",
+      "title": "الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkVIT1YxYmdPNUkzSXRXamxkREEtVUNaWE9IcGN6clhQajlXLXJ2cW9xNW9DN0VoeDF4dDJvaW9DeFo5VE1FTU5Fd1hfUmtvbXJ4QjltUkFTd3c0ZTlHN25hZ3JBQlJic240R1lBVTVCNDdHVVY0Z3JMZV8wbE9IZ2QyZW0tcHZsQ25lUWdNVUQtb3k5S1RJUGk2Y1hXUQ?oc=5",
-      "published": "Tue, 22 Dec 2026 05:13:36 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUVBQWM4UU12bTNvRl9fSV9XU0FxWjFpV0tNaV9oNnVzWXdMTWdVSDZDMnVxelFhUWJUT05vTkJ2QnRJdmJwN0VFMDNUeFY3ZUVOb0R6TnBJRTNsMVBNUW1OVEN2ZVAtVWhHXy1KRmtEY2pZRzE4MlMyOVA4T0JuYTU2elhWbm9xNGdxb1FfenA4M1lwZVVqYjFNTDZHSHJOdlZDdm45QVFXTWpfdmR2MlJR?oc=5",
+      "published": "Sat, 19 Dec 2026 13:55:37 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات"
+      "suggestedTitleAr": "خلف الخبر: الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية"
     },
     {
       "category": "history",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\"",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sSWRFN2FGcFpraWlPRmpJUnlaYlFHQldfS3VOLXh6aU1tbHV3WU5aVDdQOXRoel9kSW5zMEN1UEl1Unp3LWc?oc=5",
-      "published": "Sun, 20 Dec 2026 16:27:59 GMT",
+      "title": "حين تصبح الثقافة موضوعاً لنقد ذاتها",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNbENFa1R2WEQ1eEZyOGFzMWNDaHVCbHdFVTlKVnFHeHdCZE84RW9FYkpmSnppay1EZVFFYjhUY1lucXZrMW1mNExiN1JqM3ltTGpHWDhqUC1GaEtYNHBvUHhXSlRfaFlqYXlMUzg0ejNna3hwQ2NKei1GYU1GbS1CUmNKNnZvbGV3VWpoTFNqdFZlZHgzZFE5c2ZVYWtXRHBKYmFvMHlHSm4tdF81RWRPaHBPTzduVGVKYzUwWGJMcHhZLWJFSGpWUURJY0YxZW5uYXVOQmFhYmZwWVRIT0piVTBGWktkQzBaSE1ia3hzcEhxSXBDTlRsWEpvMkZBa3dyRDJkcnZ5eU1FM1RFZlM0MXVtb1h0bG5zelRNWVhIVzRaQ1ZuQThsdmxDejliWHktUEpNMk1xSC0xZk5iTmFIWjV0SG50cE0wdEw1YkNnTHBzcmkwQVM5OXo5Ti1KN3Vhek9EOUdXWXYzM2V0ajFSbHh2Y3NIb1FrQTZYSThPMUVoV0V4ZmMxdzVwd3ZMaHEyMS1rT2dFbjJYY3NMUXd5X1Jucw?oc=5",
+      "published": "Wed, 16 Dec 2026 17:06:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\""
+      "suggestedTitleAr": "خلف الخبر: حين تصبح الثقافة موضوعاً لنقد ذاتها"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMkF2Uk9Jd0U1LUhzVGVJaHFfRG5YM3ZRQXd4Qk9tQmNWZ2I4TDVuS0tWVHJ2d0lhOVhzeE5wNWNZMVJIb0xyeUFJMGtRdENvc0xuLVg4MWpnVlhVOGNqb19pTmdxd3UxTUxpWUJWSmVRN3pRTzVKVlI4WjdBWmxWc2lfVE4wS3I5azktMWJwMA?oc=5",
-      "published": "Tue, 22 Dec 2026 09:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+      "published": "Tue, 22 Dec 2026 14:14:00 GMT",
+      "suggestedTitleEn": "Behind the story: Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Saqqara Reveals Its Secrets Once Again... A New Archaeological Discovery Opens Another Chapter in the History of Ancient Egypt",
-      "source": "Sada Elbalad English",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSGhHMFZneWRMWVMxcjZDOGxFSHVoS2NIUDhIRkI1STNld3NHcVQzWVkyR1RhVThoSHdMTmR3bkdReUxmcVgyaDdIUFZvNnBHU21pQ19VeGEyd3hzSUdCSHBkY2djLVFsdHhRQjNnaVozbmdnZlRhalVPNlozQ2psc3JhWG1GblYzUU9DNVhhTXRQZktRTFJzVlNEeWExWVF4ZFF1WVdTQ0VKdlFEbFg2ZjN4MDEzSXlicGJ5aURkR19fYi1ibVp1UERVc1d1dGZIU2wwQkIyQQ?oc=5",
-      "published": "Mon, 21 Dec 2026 19:22:42 GMT",
-      "suggestedTitleEn": "Behind the story: Saqqara Reveals Its Secrets Once Again... A New Archaeological Discovery Opens Another Chapter in the History of Ancient Egypt",
+      "title": "What 1,000-Year-Old Vessels Reveal About the Ancient Inhabitants of Bello",
+      "source": "ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2U1a2pUV1h4TF9BSzVKSUlWOVdaQ3UyMEEzSkE3UDQ4NjVVSk4tTjZuYk1EeDdka20yT2Rkb2pPN1NzOThNOVBKd0FuX3RSOHI0RldXbjV6S21Hd2YxVWZaeWdGZVhDMEtDQ2dWTEVjQ3J4bHJKMmFuUUlUYzJwX2JDdDZrNmdRUjZOR0JrZGpEeU1NRjltM3ppcUVIV0Jlb3o4?oc=5",
+      "published": "Tue, 22 Dec 2026 22:15:00 GMT",
+      "suggestedTitleEn": "Behind the story: What 1,000-Year-Old Vessels Reveal About the Ancient Inhabitants of Bello",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "China's biotech rise is changing the economics of drug development",
-      "source": "Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtfdjVFRXFJNERvVi16R1dGS0w4dGNnbXJvWEFhVW9wUkFXZmlpUEJKQ0dfekhzM3JKaDgxNDR6aHRMVm5XN19kTlhnWmZ5NHEtVmpVLWstbkE1VlE3ZHZ0ZGIyVGcyTjd4aFczS01Db0pUeW9Cb21oVnVtaWNybkNySFpiQ01lQkFIeThiQndHbDdYSXp6TWpucDJ5RmhIODZoSklnbnlrQQ?oc=5",
-      "published": "Tue, 22 Dec 2026 11:59:20 GMT",
-      "suggestedTitleEn": "Behind the story: China's biotech rise is changing the economics of drug development",
+      "title": "TRI Talks Translational Science Shows Impact of Research in Arkansas",
+      "source": "UAMS News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0ZBcDBpNWY2YmhUSjBBR2piTTJfVUpqOTlJRXByelRCaUpmNkFqRl95bUJTSm1Oc2xzOEJ2bjdrZUJGSnBNQlFQWDZSR1dlMlFCTTZYR2FEU2tHcVRnYjlsY3k4Rm03Vk9RUDRZUlE2eVRXd1kyOUFnTzZvZUV1cmF0V3czYW9DblJUZFFvWVdmcWhlTXJLSF9RWXBEdmhyaHVYdQ?oc=5",
+      "published": "Tue, 22 Dec 2026 15:10:03 GMT",
+      "suggestedTitleEn": "Behind the story: TRI Talks Translational Science Shows Impact of Research in Arkansas",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "How are people with Parkinson’s using AI technology?",
-      "source": "Parkinson's Europe",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhVVEzcl9HbUl6cWJhempfS2puT21lel84Y2lWUmVlUjlrNGk1NUczZDYtNm1iX2tiY1AwRFRucndIYmpiWDhQNzNXTFJLOEpTSEx1UmxlalRjUS1uYlB2NTZhMDJRZGFVdW52OFBrVEQzSE4zUzliYWRn?oc=5",
-      "published": "Tue, 22 Dec 2026 09:44:42 GMT",
-      "suggestedTitleEn": "Behind the story: How are people with Parkinson’s using AI technology?",
+      "title": "Using sensor technology and AI to protect human, animal and environmental health",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXaGRqNkFPb3VpblIwMThscVZHUEF0S2RZdWN5ZElKbE5oVHFfUUxaUy1iUXd4eTN1UTVtbmZVS28yWlBHaHh6dzd0ODRLazlVSmdFb2tsOGZvYTlSaVNKYVN5MWxlYktfMFBsMGVtRHUwZzM0Nm13?oc=5",
+      "published": "Tue, 22 Dec 2026 22:20:01 GMT",
+      "suggestedTitleEn": "Behind the story: Using sensor technology and AI to protect human, animal and environmental health",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "The Economy Feels Lopsided on Main Street. Here Are 3 Marketing Moves That Still Work",
-      "source": "Inc.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWJKcER2UFpVVHhKSERCRXhqSTJ1eklwNmRjdnFhRE9ENF91NDU0Q1NMVXJqM3RGR3BPZGJlMU52LVQzbUdRZmJCdDNKVkpiQ1FOeTdESzNVUHhZTWdjQkR1LU5pUThhTnA3WTZ5V1dEeGVYWVBKUEdEbGhEVERrSmh1X3Y1Q01iRXdCbzFlMkprR2JlX0gzM3lCYVJ6VDduNWFNZ1BB?oc=5",
-      "published": "Mon, 21 Dec 2026 23:06:52 GMT",
-      "suggestedTitleEn": "Behind the story: The Economy Feels Lopsided on Main Street. Here Are 3 Marketing Moves That Still Work",
+      "title": "Spanberger unveils economic development plan focused on business growth, affordability",
+      "source": "Virginia Mercury",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbkxmNU5YZDdjQkYtcHNLRnEtVGtxZmlaVnhod3BnN0hKZHlFZ2tqekF6ZjVJbWlVby16T2t6RGRGRnllaXozcnIxWWVzXzVLWnBoeG1VaTNIMlN2VmFSRWZDdUxCTW1FcVdlOVYyaF9vRk1ZOWd1d1IwU1pFMnU5RlV1c29wSkpWazVFSVlpUVhSMFVQSVlyOF82N283UDd3MlBpRVFQZ1JRZ2haMHZGdmsyT20yWEZGWUE4eEFDM3JvTUU?oc=5",
+      "published": "Tue, 22 Dec 2026 19:07:40 GMT",
+      "suggestedTitleEn": "Behind the story: Spanberger unveils economic development plan focused on business growth, affordability",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "2026 in Review: Turning ambition into action",
-      "source": "UNEP Finance Initiative",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjUwYURzSFVBa05yaWVUeVNNeFFiT2o1RHZFbGRqaEhPa2RhcllJZlRFampYRUU0TUJQV242LUlWejJicTNGUVROMk0zMm5UYkhtX01yb1RGbFlXc2hMRGw3WE54TWZrMGdmZjNvb29xYndhVnpGeURkNzlvdDgzNEplN0c4RVZ5Q08yVWpudw?oc=5",
-      "published": "Tue, 22 Dec 2026 11:36:26 GMT",
-      "suggestedTitleEn": "Behind the story: 2026 in Review: Turning ambition into action",
+      "title": "A zoning scheme for multiple environmental needs in a changing climate",
+      "source": "Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRnBkb09PSHptQnRlZzJYcExGSlg2OGdPTFJBdTM0T2dtdEs4X0IzSjZpUzJqdkxTZWtEamVfY2wxR3RtVmJaMGpxM0pUN3UwZzFhTlJkT1VwdFdVRnlj?oc=5",
+      "published": "Mon, 21 Dec 2026 12:36:50 GMT",
+      "suggestedTitleEn": "Behind the story: A zoning scheme for multiple environmental needs in a changing climate",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "ChatGPT stores intimate information about its users",
-      "source": "Max-Planck-Gesellschaft",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0ZHTG5HSEZORFAzUXp3cmoxVm5ySl9kOUF5R0FNZmxSWTdiV21lMzhvVl81UGRhX0R2WXRqeGdtUlhvQ2xlZVJIMExWa2wxekRfOUJqcmNIRHp5eXZxZW1oZDJTb2hVWjlsOVNnM3c0MzhhLWlQdkVQVFFWdmpkWU9oUEdSWEJySHlGWjNsUFo?oc=5",
-      "published": "Tue, 22 Dec 2026 10:13:33 GMT",
-      "suggestedTitleEn": "Behind the story: ChatGPT stores intimate information about its users",
+      "title": "What Critics Get Wrong About Positive Psychology",
+      "source": "Psychology Today",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGdsUEh2eHdYS1R2TWRhdTlXckZOSXdBUUtDSGU3UEJIM3BhempBaGZaeWVXSm5KNll3TGNheDg0ZkdwbXhTOVZQY1Z4QlZia094RElnLU5POXJyM2o3Wm1QWjlrX0FmODJxVnoxbUtEZDlnell0ek9qM3RPTUsyRU96MlZxMTV5b2RmMHlTeUkwYndvTDJoR0dnd2VWWmlKSHQ4RFdhLS10SUI1QjBCQ3R4RlZ0dw?oc=5",
+      "published": "Tue, 22 Dec 2026 20:23:43 GMT",
+      "suggestedTitleEn": "Behind the story: What Critics Get Wrong About Positive Psychology",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Remembering Frankie Valli’s life and iconic musical career",
-      "source": "Canvas",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjkwem5abmtLcmVFWm9rS3hUVTVfYU55QnJmUUQ0WkpVbEh4VU5vUC13cEpiajViYi1JeDZLamF4WW9RdnpqOGowdXpuWWFtSm9uOGs1ZlBrZkVUZS1URzVwOGVELVJ5U0VnS3VEUFdlbVc5TUdiSi1lLTZzSVYweTh2QUtLTXJIcFNHUmJZMA?oc=5",
-      "published": "Mon, 21 Dec 2026 23:15:12 GMT",
-      "suggestedTitleEn": "Behind the story: Remembering Frankie Valli’s life and iconic musical career",
+      "title": "As Civic Leaders Struggle Over Plans for the New Haven Green, Arts May Help Determine the Answer",
+      "source": "Arts Council of Greater New Haven",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWU5HTWpLX3phVUpHVFUzRHh5SnpELUtZZzhGVVVCWncwZHNRcUN2R0NWbjVMT2I2ZlNJTFhKVEtzMHE0dzIyLV95VHkyVlQ0Q2VkQ0FBRWFlakgzSlhNUERuMFFON0w4Uk55aW52T0hpM2x6NTEwcjVWV1FseW9XUU5qcGlZTmFZb0ZwTmJpZVZGeFJaaUtmT21jQXlteTZtcndMZXV5cHdaaEJxSUFMWUVRMjI0V2liQkkwLXZPSWxYa1Z3VzlmWWtHbW45Ym5nbl9rX2VLRzFMYWFN0gHsAUFVX3lxTFBoOE9IQ0MtTThNRHZsckh5a0tFRm8zeURsVGZfX2xqclRYcGg2TVVLaktWdGdHT0JFajdOSW5UcFhfRUg3UHQ4ckJDcnVyRjlKSklWOE12NEstcTVGTGJkTW95YTVYYVdUY0ZDODVKaHNWS0laWndNTEJJeUJial9DM2xoSmxBZzI3V19sZ1ZRdVNQWWxaakNoTEpkVjNDN3QxUmZiNVBzMFJrc2gtLUROZVhjcGNsQmZSdldPWkxfcWpubGM2SjFGdnhDRmdNTWVxY0tMTmVKSHlHYnpQWHhvRnRzby1MX0xQbldD?oc=5",
+      "published": "Tue, 22 Dec 2026 14:11:06 GMT",
+      "suggestedTitleEn": "Behind the story: As Civic Leaders Struggle Over Plans for the New Haven Green, Arts May Help Determine the Answer",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Scarlett Johansson Faces an Unsettling Mystery in The Exorcist: Martyrs",
-      "source": "dscene magazine",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE5kZFg5dUZNQjBSWkhKbVpjc010ZmJ6MjFzTVQ4cmZMVTZCYWM4RElObENqVTgzN3hvelFxQ2UyakE0R0tNd2psVURqcTVXdkJSb2kxS0djdG5kdnlxYmVfZmg5bjdVN2VlZ21Sc1pvUE92U1QxVzhDajUxRXhQYkpB?oc=5",
-      "published": "Tue, 22 Dec 2026 11:16:35 GMT",
-      "suggestedTitleEn": "Behind the story: Scarlett Johansson Faces an Unsettling Mystery in The Exorcist: Martyrs",
+      "title": "The Crimson Scarf by Peter G Thompson",
+      "source": "Crime Fiction Lover",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWFjOXFHOE9ueU5KbXpSOUtRU2tHMy1OZVZ3Rk5yVzc2VTB3cV9BZDhTMDlFLUNEbFNwNHREb1hOczlDQkFRcEtyQmtCT0JNblBsV2tEQXVhTUV5ekYyakw0SVk2Y2FWNGkyMlJ1SW92SlJNX05aLXdpb05rQ1BIMk9B?oc=5",
+      "published": "Tue, 22 Dec 2026 14:57:32 GMT",
+      "suggestedTitleEn": "Behind the story: The Crimson Scarf by Peter G Thompson",
       "suggestedTitleAr": ""
     },
     {
