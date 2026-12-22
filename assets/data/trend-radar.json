@@ -1,9 +1,9 @@
 {
   "counts": {
-    "arab": 9,
-    "global": 9
+    "arab": 10,
+    "global": 10
   },
-  "updatedAt": "2026-12-21T15:21:10.295781+00:00",
+  "updatedAt": "2026-12-22T00:35:54.774707+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية",
+      "title": "السعودية.. القبض على وافد مصري لمضايقته أحد المارة بطريق عام",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUVBQWM4UU12bTNvRl9fSV9XU0FxWjFpV0tNaV9oNnVzWXdMTWdVSDZDMnVxelFhUWJUT05vTkJ2QnRJdmJwN0VFMDNUeFY3ZUVOb0R6TnBJRTNsMVBNUW1OVEN2ZVAtVWhHXy1KRmtEY2pZRzE4MlMyOVA4T0JuYTU2elhWbm9xNGdxb1FfenA4M1lwZVVqYjFNTDZHSHJOdlZDdm45QVFXTWpfdmR2MlJR?oc=5",
-      "published": "Sat, 19 Dec 2026 13:55:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlA4WmhaVTRPTWlaUjVKd1l3Nk9xQ0tvdWp4a3BJT25NZkFhUncyZmtyUVpYckhOTXdaZlVHaFQtQ3RDWXd1cGJWZDMwbmlJTEFUOE5FTEtBMVY5OWllTmNtYWdnRDM4SGR5d2Y0Wk1CcWFqeG8wT2ZvZ04yQU9ieC00QUs1SFhlTW9veEZBMWFVdkdjbUE?oc=5",
+      "published": "Wed, 16 Dec 2026 04:18:49 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية"
+      "suggestedTitleAr": "خلف الخبر: السعودية.. القبض على وافد مصري لمضايقته أحد المارة بطريق عام"
     },
     {
       "category": "history",
@@ -35,12 +35,24 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "حد هيفليك.. قصة العلم وهو يطارد وهم الخلود",
+      "title": "نجوم تفوق الشمس كتلة بـ100 مرة تكشف أسرار الكون المبكر",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTWhnckltU25KcmV5Zkd0bkpjeG03NXMtbE9KZTZVSXVzRjlOTGdwZGh2dnVBN0MyNllQNlVlcVBLazFSUHBqbnV3V0VWUzlkUzNuUmtQMThzRjVGRXNNRTdISDR2TjZtZ0F6eHc2NEVKSndmbEpldy0zVGdmU1k4dDVWU0NoU2M0NXh6RGJxekkwZEJTd08zYmVNS3pZaDQ1bC01WlVlQUdzTGprTDgyeEQ5ckFhUENONkRsOXVQWUhBZmRTSUNZZFRkeEhmdUFaMW80RG1acHVrYnEyc0huQlpmOGhqZG5ldFlXR2NMZkRJaGFCM3J2amlrQUdSelh3NFRZYndWTDRtQ3pBWUZLVU0zdnhGMVRuZVJQeHBHMTdMRm5HaThHOWk3SGRNOWRoZ2RSYUxPcko?oc=5",
-      "published": "Tue, 15 Dec 2026 10:23:26 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPMV83V09kcmplRW9GZi1sUnVKMURlNjdmRWNHSjhPS3ZQc21XeU1ZMHM0SjZoLTRGR3hxQnYzbWhLWXlTRkF3cUdIdUxreUlWendGRldHTTdXVHBIbEVWU0dhOW45UF83bDI5elRndHRwS2lneFhMQlpCMDFBSTIwdFJEOUl0Z3BPYjdEbmE5YVgwQ09PYlpxYmxzWE14Sm5tSEt0Qnl2eEZOZk53VkRRSC1KUEV5cHluRXlFWGoyT2dfal9qaUVZczZoM2hGRlRmVEhzSTl3TGo2bmo2RXRYbGRQWnprS2VmX0w3aUhQOVFrYzdJWWppX2V4OHlSeHdwRGZwN3JrRS1CX3FzVHVGOUUwT2Mtd0Jtdmh6alA3S0o0WjBRMkd4UFpvUXVYUDRiTnhFYXhISThMM2dpZ0J3dGpyUzgxY3NmU21wcG5rcnJaX2tCTFpGaml3?oc=5",
+      "published": "Sun, 20 Dec 2026 13:08:12 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: حد هيفليك.. قصة العلم وهو يطارد وهم الخلود"
+      "suggestedTitleAr": "خلف الخبر: نجوم تفوق الشمس كتلة بـ100 مرة تكشف أسرار الكون المبكر"
+    },
+    {
+      "category": "technology",
+      "categoryAr": "التقنية والذكاء الاصطناعي",
+      "categoryEn": "Technology & AI",
+      "region": "arab",
+      "title": "الذكاء الاصطناعي يختصر طريق بناء التطبيقات",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVDkzWVhVZERWYWt0VnE4RWZBXzFHd01WTjZWVGp4aWVjNkFHdktDdVlxWndqcTBpdnZLZGhzNllwM05QWm1PbHZERWs2MGNBbFpDZk1CdkpnQlZuY1NtcDdEa3JEMktCMl81aWJhOHFaWHJwUTVvV2FUaTNwUFJjQ3NMa25qanBIUEZQTGRmTThoemtwamo0cFBZV0R0NWU3TlJRV3FkTDM4YlRGZDhmUjRCb1JMWVJBQU5wd2hiQjhfMnRkSUlKVWE2SFEzcXQ3Q0dXRHptdkRUY2UyeWFtYjFOZW9UOHVwanlObV9GNkRzeC1YWERVZlVqYll4SWlSdG1UaDF1Rkp4aWxyTXV1Mjd2VUtEZl85QjhxeXFMWk9JNjZCeHpHVUw2cDhNMkJtbzhfRmkzSEcydw?oc=5",
+      "published": "Sat, 19 Dec 2026 16:39:30 GMT",
+      "suggestedTitleEn": "",
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يختصر طريق بناء التطبيقات"
     },
     {
       "category": "economy",
@@ -59,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / صندوق البيئة يواصل أعمال مبادرتي \"التعليم والابتكار\" و\"استدامة وعي\" بالمدينة المنورة",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nZmJmdGZ3UWpkRkd0VFotd0YyQVFCZkNjMUJJdXJ5RThsNUViZmZzcXg0VjVOdUY0X3BCTzVXYlRNS1NrMHc?oc=5",
-      "published": "Wed, 16 Dec 2026 11:35:24 GMT",
+      "title": "البيئة في فكر الأمير محمد بن سلمان (64)",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOVlVyODJvdEFnaXRnVkkwMXp1NXZpZkdhaTdPYnVncWYwa0h3M1JJaHJYQU5aLTlOYnVjMnh0Tmg2QVBMMXE5d0I0Q3l5cGFfSGZsUWZYbUhKSWlSV21kSXR6c0c0QXhrZE5OV1R1RUZiNTRneG9MOWFrNTQ2S1BmanlrQXN2YlZXVnJvdEMtRmpvSFkyUVZxdWZjYll6TVdJWGNpOExiU010eVNJdS1aQXkySkRPTHdlNHhWbjFDc29UNlVhYnZvZFA5cUVVUVBpZWVCLUo4bDA3VkdiUnNjczBzN1JQZ0hSTHExZzNJWGlvS2FWTEJQWTBaODJubl95Vi1XY2syRFo5TGVxNXZOUG4weUdFNi15RkdSc2J6RzkwOGp0UFY4cVpURm56dmZESGJYLWd0ZGxYc2EyRmk1RTF1NE9CVXfSAcwCQVVfeXFMTS1Ma1NleTlxTU9DVzdha19mUE5GTnEzTkZ3NUNaUnFfVVd0OVk5V1NETGdHckowV0YzNzRLaHlTcU04SHVxTDN2V0dzRXRob0hZQklORXdWUkczMlVPN0JQeWZLWG8yM1lwY0ROSVZhVFlwcEFaSzFjNllaemVQejZrY29od0dJU0ExZTh0bGFNRHgtRHl6R1ZMOFV2d0h6R2J4RXpyZTNIcXBFYk92REJ5M2FmYTNLSmJ1VXcwOFFPZkR0bTJaWGRtTzFsYmV6RTdpUGF5dWlGQUgyR3JKVnZsLUN1SHMxVFU2b056eVZkckdCQmNJc21ySlUzRlU5dkhVc0xVclRzamxaSDdCN3FKeUdEMWNQNXgzbm9UMjFZd2NFcV9GaXEzU1V1bzdPMEdWX2ZvUC1LQ2NNaVY1czRid1lxNjFVVWRuanI?oc=5",
+      "published": "Mon, 21 Dec 2026 07:55:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / صندوق البيئة يواصل أعمال مبادرتي \"التعليم والابتكار\" و\"استدامة وعي\" بالمدينة المنورة"
+      "suggestedTitleAr": "خلف الخبر: البيئة في فكر الأمير محمد بن سلمان (64)"
     },
     {
       "category": "society",
@@ -107,23 +119,35 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "شهاب و\"عفريت أحمر\".. مشهد نادر من محطة الفضاء الدولية",
+      "title": "عشاق الفلك على موعد مع ظاهرة قمرية لم تحدث منذ يناير 2018",
       "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOSkd6WWRPbnBNd080U2x3UF9GYUpWdWc5MFZRZnJVV3JNTG1UNERRTGx5TEp6el9qTzRMMkhXejdsVTM4UGFweWRFNmplaFk3NmxBZHEteHRBRkJTbGFleVBHZ3hCcWhKOXNsVnNxTFFraFBPM20wWjVPNUVJSU9iTnVwOFBlTjNDZHp1TkhETHQyMTRmeThBa3VpZXV3T1VfSkVFakpmUDNuSVFwNFpmTWp1NjllWjhlSDM1bHRxNXlrYUtweXJlV3BfUU54SHFqUHdVWkFfcW51UEEyaW12MUROWVpBYnh1RDlnQ0twamJ0S01vTUdQSG9aNlpUQjhJUlFIQjhfMFpLUjlyelB5d2RhTDk1N25SaFlPWjNTWDZ1RXBud0FLdnJSSmIxT1EydmNRUXQxNjlvYVN0UVRCeU01UXlXQ09jeXMxRUdrSWFXMHlxQXBUUnZETXJ6dmEyWUd6TFJDZ2VRUC1KRmo4bXI4VHF3Z9IB-wJBVV95cUxQSlZUMFhHTnpEUVJBdF9OekN6WUlZOW52Mlg0bnk3dUZPVjFuNmpOZlFmLVpUYURpSkVUVk9GZl9zS2FYcXpsbnhka1Y3SnFNNHN2aFVyNFQtbGNXcUZzTTM5UlVMemtPTWRRenVVcW1heUp1OVRnNnRhNG91XzA3RkVEajFsamowejQtV1BzQVBDRU9OUWZtY01zTy1IbzRxNWpKWHVYTVczcmNzMDM4dktuQ0xwUHVzMV9La2FKSjR3d0ZEUHNScFBpWUZNYW1TQkxBczU2TjUxZHk5VnduUG5LMDJXVDRxREJhWXRCVmJyOEV3Q19fN2d4QUtOUmhHdzNtel9jSG1YeHQ4V0tSRFdGVElZbXZsWTE0X1JyR0lYa3RBTDlsLXFPQ2dBUG02aER6TWh4Zzk2cDdheWxDVnVqU3FmaW1qaWRQVUp3RzZ3YndNOTZRbGpLUGl0WDdmM3JUMnJNWkpRempsWUFmUnNCTlZObVFMUXRB?oc=5",
-      "published": "Thu, 17 Dec 2026 15:25:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOZ0h3Q1ZUajl5WnZ0NHZ3cXhvTWx6MEdkVm1rSE4yS0lLNUMwTTlFWENhcnM1UkxRcEpHNEZ2d21hVnFlcFJ0dUJoWDZUWHItdG1Pbmg1cW1CbkVvazNkYmFjUlpPbXpBREVtS1pDbEg4Rzcwb3pHd0c0REpVTkVtb21xdkl0VElDOVQ4STFYOFVDbWJzS3FUQnljX1RrVmlLbjhNUl9QNzF4TU9EUkFvYmt6T2lqcUlDWW5vZEJWX3ZjMFVLdzQ3QlVHX3I5cFEtS1ZVZ05EUTZmNjRIRFNjbVBsSy02NWtPWjdrNnZfTXlWQ05uLTVXOXVlR3FiaXdwZmxwNXVURFJkOXRpQ3BwNVpVR3VySTlIcnJ2WDhscVY3LVcyY0pScVJzNUszc1lSNVAxcEhZRUVuWW1ZZklMWmxodHpiTURNOF91dlE4RF9pVnFSQlBfa3RhUHp2VFdkQ0dlTkl1M3M2N1ZXNEozZGZNU0RGZVlwbkJrakk0Tl9GQ0VLWnhSQTlxZEZUcHozNnlzN2E1cW1kYWQ1a3NfTEtSXzl2aWlVVnJ2bXRMelVoX0RJSDF1U0ZNUmrSAcIDQVVfeXFMUExhaWZHWjlxUFQ1cVowa2hKZFRaNkxfbzNWdXJRdXR3NzlpQ3Z0cjFxaUFrMWhJNTBfQ0w1aktycUdmbW91SDJRdk9mYVZqWUItRnVyV29hZE40XzVZYURrQlY5dDJvbnM1YjZUUklyTUVydGNDZnRtbDlydXBUTWpKVmdhRjNsb3NTTVZJWWduMzFFRFpONFREVEV3X1F3dmpNaG9zM0czcWQ2Z0p3YlZfUnN2S3I5SjJJcHRtWnN2dVJRTi1uRWVMRUx2MEpyUXY1eTV4WjhQSlFpeXpJM1FxZG9Da3ZobDVkRXFOVU1OZnBNQzNnUDdxc1ZiaGlrakNnYVg2WjNfNWhTX2tCdXhwcXByQTVpUWJBVjR2NnRwcE5VbXF4UHVxY0lSZ1cycWszSVRDYy14em9ISGJEQmpGanFZTnhqYWQ3VTRyRUV3RFAwLURKMm5YbXBKV01nTVNVLWhOVEJTcGhST1Q1LWd3VHFiakRfSkhBQnJ6Y1FOaEJJQU9zWHdCXy1ERlhLcXR3ZHE0bVlYVG44RklHakFndDAzX1hkNXBkNkY0Mms4cnVkdkhTSndxS2tHeUJxNDZn?oc=5",
+      "published": "Sun, 20 Dec 2026 13:07:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: شهاب و\"عفريت أحمر\".. مشهد نادر من محطة الفضاء الدولية"
+      "suggestedTitleAr": "خلف الخبر: عشاق الفلك على موعد مع ظاهرة قمرية لم تحدث منذ يناير 2018"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
-      "published": "Mon, 21 Dec 2026 13:51:00 GMT",
-      "suggestedTitleEn": "Behind the story: Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
+      "published": "Mon, 21 Dec 2026 16:34:49 GMT",
+      "suggestedTitleEn": "Behind the story: Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "history",
+      "categoryAr": "التاريخ والآثار",
+      "categoryEn": "History & archaeology",
+      "region": "global",
+      "title": "The New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft that officials say belonged to the wife and son of King Rameses II.",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeG1ULWUyZ3FWMmE2VWExNVY3S2RXblV4ZENHUlFIOThRbjFoUldkY2ZKUlI1bVNJQmhzckJzQWx4QXNuSkt3MzBMdWtMNTdIajI0cnozX1pJcVF2TUNlY3E0YXhselM1dWI1QVNHT1YwMUp2Ujg2OEtwQk94QmJrSXNEcm5Ud0kzdGlIZjJlcVM5aWZERENsQ2F3YTNsY3dkYXA5WmU2N2NOVkR6a1c0U1VYMzFseDJQY0hUUks2WQ?oc=5",
+      "published": "Mon, 21 Dec 2026 23:25:03 GMT",
+      "suggestedTitleEn": "Behind the story: The New York Times. . Archaeologists in Egypt have unveiled a 3,200-year-old burial shaft that officials say belonged to the wife and son of King Rameses II.",
       "suggestedTitleAr": ""
     },
     {
@@ -131,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "What AI in colorectal cancer care means for drug developers",
-      "source": "Drug Discovery News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHdOMTZrWV80ejA1cTFZVVQzbkJROWNOU2hNVnNreFpLR3VKSzhJYkV4cjFkUzFOVEt1LV9ONld3WUZhOWFCYklsRDhJMnNPWW9LdVFNbmdpOFUwaFg3NDBNVUxtWFlyOHVwX0FhVXRGNmgtLTd6bWlMNUs2eHBNUmhFMmdSSVdxSVdwSU83dGhDRkJHWDk3SGVzODQ2ZjNf?oc=5",
-      "published": "Mon, 21 Dec 2026 15:15:05 GMT",
-      "suggestedTitleEn": "Behind the story: What AI in colorectal cancer care means for drug developers",
+      "title": "Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87",
+      "source": "Johns Hopkins University",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IMGNKU01xVmMyNjZCLUVhNGxOQmtHZ0kzbnJmUGc1X3pubkNmSHFuQkdxZWpsVHk3R05vYm5Ib2c1QXdrRFdPeHF5OTBONkRMUWhtT3ZkRXN6S3lqWUJjLWIzVDdvUEdLc2hSbkNsTEc5c0J3bHUxOVZ4aw?oc=5",
+      "published": "Mon, 21 Dec 2026 20:15:00 GMT",
+      "suggestedTitleEn": "Behind the story: Solomon Snyder, pioneering Johns Hopkins neuroscientist, dies at 87",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "VIEWPOINT: To Contain AI Agents, Look To Biotechnology World",
-      "source": "National Defense Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZTlRNkZEYmpONkQwRDZtZ2QxZ3BWcVpKbUxIcEhXRGFMUDRCbTlvU1dhWVhCRXdubUpiQm9YZTFFakV5V1pJUWRCUzBPbDVqOFkxblZPTjBQTjV1eUhFcGZhY2NWeVBLTF9nRHdvUUFWSENfalJhdkRhREVCNXFFa3dTWm5MMFhkTk1YZGU0NVlwMExFVHRtTU9nSURUSFp6RkNFam9vUU9zZFN3UmktSndEU2gwRnlBaWc?oc=5",
-      "published": "Mon, 21 Dec 2026 13:25:53 GMT",
-      "suggestedTitleEn": "Behind the story: VIEWPOINT: To Contain AI Agents, Look To Biotechnology World",
+      "title": "UH Manoa leads project to improve disaster response using AI technology",
+      "source": "Hawaii News Now",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMl9VdWJBS0JvTEM4c0ZBcFlyTmx2YjlHYnJrUEJzdWU5U2oxdmUzYmlsRm03dW9scnhEWG5BaElycHA0UG9aQjR5TGlhbUd2b1ZvaXRDLXNJemFYQk5heUhxcE9MMktaYUV5MnRnYkhUdTNjaklOQzl2aHpHUzBFX2dRazU0Y1BPeHdWM0ZZUHplTnRJRkh3dEVVVkRURmIyZVJwT08xNnVCbFJxZnFZ0gHDAUFVX3lxTE1ld19FTXREVlZIVkxMa2JUOG9QYWtXUEp5UFVTLTcxMXFHZzFUbDZ1M3FPS0s1cWtlWjlwVWtLMEc2WkV2aFdmRnAtUlhuZUltVFJQYkVCcXZ3ZHNzVmFCVnBxMzdQbG41TkZLLXdhTTJ1ZW05STE4clZfbWxmRHcydnp1NnM5ZVg4T1RwZDZZOTNGWVBrRi16NkVuSzNVZUd5NmZNLWM1cUxJSWdfYmdaNTkyQWpOdE1vSUFhVGVZYXYyOA?oc=5",
+      "published": "Mon, 21 Dec 2026 22:08:00 GMT",
+      "suggestedTitleEn": "Behind the story: UH Manoa leads project to improve disaster response using AI technology",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Circular Economy Act: Key regulatory changes proposed for businesses",
-      "source": "Hogan Lovells Cadwalader",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSmF5Z29qWkF5a3ppTHNWc1FDTlBXTnBlZHZKcW5KenViZ0dIa0Q2dlN3ODZRZkZ4cnFsMzhWbGtpMFJ0anp3RUhmODhWd3UwM0dFZWZaRUVXbUVoLVVBNFZyUy03OTlnVHRZMHFtN0NUTTZjRUxaTUVjcXRMN0pNZEY3SEFfV0gybW11T3M4cnlKeEQwanpuTGc3UHR0Qzc1QXh1QW9R?oc=5",
-      "published": "Mon, 21 Dec 2026 12:37:09 GMT",
-      "suggestedTitleEn": "Behind the story: Circular Economy Act: Key regulatory changes proposed for businesses",
+      "title": "The Economy Feels Lopsided on Main Street. Here Are 3 Marketing Moves That Still Work",
+      "source": "Inc.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWJKcER2UFpVVHhKSERCRXhqSTJ1eklwNmRjdnFhRE9ENF91NDU0Q1NMVXJqM3RGR3BPZGJlMU52LVQzbUdRZmJCdDNKVkpiQ1FOeTdESzNVUHhZTWdjQkR1LU5pUThhTnA3WTZ5V1dEeGVYWVBKUEdEbGhEVERrSmh1X3Y1Q01iRXdCbzFlMkprR2JlX0gzM3lCYVJ6VDduNWFNZ1BB?oc=5",
+      "published": "Mon, 21 Dec 2026 23:06:52 GMT",
+      "suggestedTitleEn": "Behind the story: The Economy Feels Lopsided on Main Street. Here Are 3 Marketing Moves That Still Work",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Psychology Says People Who Still Hang Their Childhood Ornaments Every Christmas Aren't Being Sentimental for Nothing",
-      "source": "graziamagazine.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOanJrYkI0dk9wX3BlVkpBQTY4VUVVZ1lBX1ZEUUxlenNHalZvblIwRFZwdnZiUlhMdkZqMkdpVXNoemlzSmRNRjlpMHpHOGlWVVRZZmNBUzlaa3g0b0ZzQnNMamV5Q3NDLXpod2VDai02RGZud0FMbnJTMDhFNkZZaWUwYUJyNHpxRE1udTFObVhxTEZCYncxaE1MS0hCSXlMS2p5NHpLZEdYRXNIc2dhanM2VzZZdDJlS3Y0S0NPSzhQUTJBMTRicU5uRG5KUmVWS2dxbDdjUE1WanM1VzlIOTdaMWcySVpZMm9ubHk4QUtSb0k?oc=5",
-      "published": "Mon, 21 Dec 2026 14:08:59 GMT",
-      "suggestedTitleEn": "Behind the story: Psychology Says People Who Still Hang Their Childhood Ornaments Every Christmas Aren't Being Sentimental for Nothing",
+      "title": "Saying Yes to Opportunity: UA Little Rock Graduate Leaves a Legacy of Learning and Leadership",
+      "source": "University of Arkansas at Little Rock",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWk9MOTdvZEw5eWo5bDBzZkg4T0ZScVlWYnZxYzF4WEcyTENiLWlCWmpPaHNld3ZrdlRabk1RSXJRc1gxMFdBY0NyWlJ3UXVPcWVuTnhVLWNrOTd6Qi1KUlpyakk5MHhZWHVPOXItS2gxNmpTVEF2dUcwdWYwUm53cTItd0VwT1BZaEc4MGlsY1dKNm4ySUJOLU93MGRsVkRFdTNjZlBETk03Z2R6MEZXclNobEFHUnc0VVFwQXo3VUVZSnUt?oc=5",
+      "published": "Mon, 21 Dec 2026 18:48:21 GMT",
+      "suggestedTitleEn": "Behind the story: Saying Yes to Opportunity: UA Little Rock Graduate Leaves a Legacy of Learning and Leadership",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Top 10 Cultural Moments of 2026",
-      "source": "The Harvard Crimson",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdG1YZHVIQTVLcGozend0cmNhakFmT29fNG9qaEM2MDNiQ0NYc2tNNGhINjZNYW9Kb3IyVVZkZ2plVlM2X0tRUGU5UlVxQjFlZU1BOTdlMjczb3hJNkxOTm91OHdnVmJDQ3RNREN3d3U0b2FkMFE5ZjRyMHdIVmM3MTZCSWtibWF2dDRmckxkZ3UwU0NEY3ctZjluOA?oc=5",
-      "published": "Mon, 21 Dec 2026 04:25:26 GMT",
-      "suggestedTitleEn": "Behind the story: Top 10 Cultural Moments of 2026",
+      "title": "Remembering Frankie Valli’s life and iconic musical career",
+      "source": "artscanvas.org",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjkwem5abmtLcmVFWm9rS3hUVTVfYU55QnJmUUQ0WkpVbEh4VU5vUC13cEpiajViYi1JeDZLamF4WW9RdnpqOGowdXpuWWFtSm9uOGs1ZlBrZkVUZS1URzVwOGVELVJ5U0VnS3VEUFdlbVc5TUdiSi1lLTZzSVYweTh2QUtLTXJIcFNHUmJZMA?oc=5",
+      "published": "Mon, 21 Dec 2026 23:15:12 GMT",
+      "suggestedTitleEn": "Behind the story: Remembering Frankie Valli’s life and iconic musical career",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "HBO's 2-Season Detective Show Is a Perfect Matlock & Bosch Mashup",
-      "source": "Comic Book Resources",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11YnJqa0Q2VVZWY2Fudy1kQWJPWG80ZGl6anJwMnYyZzhob2ZHNDNNQUhKN1U1SGlrdjJJQ0lkS3VwanEwMDZzNXZfdXl2N2hSa2hpMThEb25tSlpOTHR1dy14V0FmWkJ4ZWFkaXIzcEREWnM?oc=5",
-      "published": "Mon, 21 Dec 2026 02:30:11 GMT",
-      "suggestedTitleEn": "Behind the story: HBO's 2-Season Detective Show Is a Perfect Matlock & Bosch Mashup",
+      "title": "Why Orthodox Christmas Is in January",
+      "source": "History.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iUjNWbXpMTHRuZWlCT1JKVTZsMFB5alRPTE1lZjBBRUp4ZDJ6UnFwQUVvcEZvemxJcUZoN1F6RndibjUteEtmTGlZcHhmZUtTZ2Rvbi1mZ2JOaW45X1pJQQ?oc=5",
+      "published": "Mon, 21 Dec 2026 22:06:54 GMT",
+      "suggestedTitleEn": "Behind the story: Why Orthodox Christmas Is in January",
       "suggestedTitleAr": ""
     },
     {
@@ -225,10 +249,6 @@
   ],
   "errors": [
     "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/history: HTTP Error 429: Too Many Requests",
-    "ar/technology: HTTP Error 429: Too Many Requests",
-    "ar/technology: HTTP Error 429: Too Many Requests",
-    "ar/space: HTTP Error 429: Too Many Requests",
-    "en/history: HTTP Error 429: Too Many Requests"
+    "ar/space: HTTP Error 429: Too Many Requests"
   ]
 }
