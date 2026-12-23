@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 10
+    "global": 5
   },
-  "updatedAt": "2026-12-22T23:06:17.192423+00:00",
+  "updatedAt": "2026-12-23T06:00:08.019629+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية",
+      "title": "أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSUVBQWM4UU12bTNvRl9fSV9XU0FxWjFpV0tNaV9oNnVzWXdMTWdVSDZDMnVxelFhUWJUT05vTkJ2QnRJdmJwN0VFMDNUeFY3ZUVOb0R6TnBJRTNsMVBNUW1OVEN2ZVAtVWhHXy1KRmtEY2pZRzE4MlMyOVA4T0JuYTU2elhWbm9xNGdxb1FfenA4M1lwZVVqYjFNTDZHSHJOdlZDdm45QVFXTWpfdmR2MlJR?oc=5",
-      "published": "Sat, 19 Dec 2026 13:55:37 GMT",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYkVIT1YxYmdPNUkzSXRXamxkREEtVUNaWE9IcGN6clhQajlXLXJ2cW9xNW9DN0VoeDF4dDJvaW9DeFo5VE1FTU5Fd1hfUmtvbXJ4QjltUkFTd3c0ZTlHN25hZ3JBQlJic240R1lBVTVCNDdHVVY0Z3JMZV8wbE9IZ2QyZW0tcHZsQ25lUWdNVUQtb3k5S1RJUGk2Y1hXUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 05:13:36 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الحوثيون يعلّقون بعد استهداف محطة الكهرباء في جازان السعودية"
+      "suggestedTitleAr": "خلف الخبر: أمريكا تعلن عن صفقة بيع أسلحة محتملة مع السعودية.. وتكشف قيمتها ونوع المعدات"
     },
     {
       "category": "history",
@@ -35,12 +35,12 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "نجوم تفوق الشمس كتلة بـ100 مرة تكشف أسرار الكون المبكر",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPMV83V09kcmplRW9GZi1sUnVKMURlNjdmRWNHSjhPS3ZQc21XeU1ZMHM0SjZoLTRGR3hxQnYzbWhLWXlTRkF3cUdIdUxreUlWendGRldHTTdXVHBIbEVWU0dhOW45UF83bDI5elRndHRwS2lneFhMQlpCMDFBSTIwdFJEOUl0Z3BPYjdEbmE5YVgwQ09PYlpxYmxzWE14Sm5tSEt0Qnl2eEZOZk53VkRRSC1KUEV5cHluRXlFWGoyT2dfal9qaUVZczZoM2hGRlRmVEhzSTl3TGo2bmo2RXRYbGRQWnprS2VmX0w3aUhQOVFrYzdJWWppX2V4OHlSeHdwRGZwN3JrRS1CX3FzVHVGOUUwT2Mtd0Jtdmh6alA3S0o0WjBRMkd4UFpvUXVYUDRiTnhFYXhISThMM2dpZ0J3dGpyUzgxY3NmU21wcG5rcnJaX2tCTFpGaml3?oc=5",
-      "published": "Sun, 20 Dec 2026 13:08:12 GMT",
+      "title": "علوم وتقنيات / رئيس جامعة جازان يفتتح معرض عام الذكاء الاصطناعي بالمدينة الطبية الجامعية",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBUczk4NnctYmRaeTVRLU1TTldER3I2X2R2RDI5WUpzOF81UlpjUGotc2tVV3p4YW9lR2pISTVrR2pfUHNzS1E?oc=5",
+      "published": "Tue, 22 Dec 2026 18:36:46 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: نجوم تفوق الشمس كتلة بـ100 مرة تكشف أسرار الكون المبكر"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / رئيس جامعة جازان يفتتح معرض عام الذكاء الاصطناعي بالمدينة الطبية الجامعية"
     },
     {
       "category": "technology",
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027",
+      "title": "بين أعباء الحرب وتقلص الموارد.. أزمة متفاقمة تحاصر اقتصاد السودان",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOVDlnU0VIUXFROEJ1MjUzNjhRcHBjNFRJQWMybjNuYzBFa1BTMzRlVnk1cXZNQXdYMUdvbkhWbThKSXJ5TlVYek9KbmxyVk1WRzBBTk0zR251TDdxaUxoSTBQV0Z3d25yb3V2QVA3R0c0eWh4eU5mRUtIV0ZXSHUxdU4xdnNJSEdJUUQ1MzJIcXlxT185SW9FOWRzc28xckIxTmZodlpGdUFmOWs5Y1Z5dG01QURCZzVrZVBncy1wajZqRTJ3MTVJR09fdG9JMFI4dVoxLTVnMkdKVi1WZmlTYllLSVZRYm9sUDQxcnZpbjJkWmIyRHdONzRudUtTQ2JHd0ZzeE5CdFVPbEoxUTY1d0hrazJqb0Z6NDNlVk5jVjJyVVBORXh4NHZ3bkVlLVZoNzF6X2Zuajcyb2ZyTVA1OVFLMHhFM3J0QVhLb1lWaHJWaTFnNkhSQXE3RQ?oc=5",
-      "published": "Wed, 16 Dec 2026 04:30:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQNENPSGZMZ2hFTE5BUzVPSTg3ZV9lQzR6ZjQ2bzY2Sjc0eENvdk9vUW9hT1VVdm9UT3ZkMjFnM1hmdGs3cUZ6V2J3Tlg0QXRoQTFvXzBaQlcyV2VZa1pkelZFV19ScU1nSk1IT00yUDlrMVBpZllTcUd1YXVfNjMtMlhqYm9qYzlicVNFRlpoeXNXOWR0cDNENHNPU1VRR3dVa3N0aW02MG5BR2Y1VHhadGF2V3RSMUlVZVBDRGVzeFRrTUtPOS1vbU5SMHV4cF9mdXR3b21vbzVHalhzQkhzUHRuTU1xZ2FrWUY3bEhhb3ltUzd2YnhwY2dVc05halJMMnVDYXNwdDRhVnVWRGk4NUVVLUE5TWl2Vkw3MkhBdV9SSXFNTk9fcUdubnlSNFNzaXJQZ19Ob0FkR0p1YjJqa0haMzZPUnYzWkE?oc=5",
+      "published": "Wed, 16 Dec 2026 19:33:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 8 سيناريوهات قد تقلب الاقتصاد العالمي في 2027"
+      "suggestedTitleAr": "خلف الخبر: بين أعباء الحرب وتقلص الموارد.. أزمة متفاقمة تحاصر اقتصاد السودان"
     },
     {
       "category": "environment",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "حين تصبح الثقافة موضوعاً لنقد ذاتها",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNbENFa1R2WEQ1eEZyOGFzMWNDaHVCbHdFVTlKVnFHeHdCZE84RW9FYkpmSnppay1EZVFFYjhUY1lucXZrMW1mNExiN1JqM3ltTGpHWDhqUC1GaEtYNHBvUHhXSlRfaFlqYXlMUzg0ejNna3hwQ2NKei1GYU1GbS1CUmNKNnZvbGV3VWpoTFNqdFZlZHgzZFE5c2ZVYWtXRHBKYmFvMHlHSm4tdF81RWRPaHBPTzduVGVKYzUwWGJMcHhZLWJFSGpWUURJY0YxZW5uYXVOQmFhYmZwWVRIT0piVTBGWktkQzBaSE1ia3hzcEhxSXBDTlRsWEpvMkZBa3dyRDJkcnZ5eU1FM1RFZlM0MXVtb1h0bG5zelRNWVhIVzRaQ1ZuQThsdmxDejliWHktUEpNMk1xSC0xZk5iTmFIWjV0SG50cE0wdEw1YkNnTHBzcmkwQVM5OXo5Ti1KN3Vhek9EOUdXWXYzM2V0ajFSbHh2Y3NIb1FrQTZYSThPMUVoV0V4ZmMxdzVwd3ZMaHEyMS1rT2dFbjJYY3NMUXd5X1Jucw?oc=5",
-      "published": "Wed, 16 Dec 2026 17:06:00 GMT",
+      "title": "ثقافي / \"كتاب الرياض\" يناقش مكانة المجلس السعودي في التراث الثقافي غير المادي",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1tU05PWWRQTDRMSEs2VlJLVEFoMjQwUW1tS3hnd18wX2NaX21vSGZQUWNOQnlBRTNjV3BfWVlJeW1XVlpuNWc?oc=5",
+      "published": "Thu, 17 Dec 2026 15:45:04 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: حين تصبح الثقافة موضوعاً لنقد ذاتها"
+      "suggestedTitleAr": "خلف الخبر: ثقافي / \"كتاب الرياض\" يناقش مكانة المجلس السعودي في التراث الثقافي غير المادي"
     },
     {
       "category": "mystery",
@@ -131,35 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
-      "published": "Tue, 22 Dec 2026 14:14:00 GMT",
-      "suggestedTitleEn": "Behind the story: Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "history",
-      "categoryAr": "التاريخ والآثار",
-      "categoryEn": "History & archaeology",
-      "region": "global",
-      "title": "What 1,000-Year-Old Vessels Reveal About the Ancient Inhabitants of Bello",
-      "source": "ColombiaOne.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNb2U1a2pUV1h4TF9BSzVKSUlWOVdaQ3UyMEEzSkE3UDQ4NjVVSk4tTjZuYk1EeDdka20yT2Rkb2pPN1NzOThNOVBKd0FuX3RSOHI0RldXbjV6S21Hd2YxVWZaeWdGZVhDMEtDQ2dWTEVjQ3J4bHJKMmFuUUlUYzJwX2JDdDZrNmdRUjZOR0JrZGpEeU1NRjltM3ppcUVIV0Jlb3o4?oc=5",
-      "published": "Tue, 22 Dec 2026 22:15:00 GMT",
-      "suggestedTitleEn": "Behind the story: What 1,000-Year-Old Vessels Reveal About the Ancient Inhabitants of Bello",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "science",
-      "categoryAr": "العلوم والصحة",
-      "categoryEn": "Science & health",
-      "region": "global",
-      "title": "TRI Talks Translational Science Shows Impact of Research in Arkansas",
-      "source": "UAMS News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ0ZBcDBpNWY2YmhUSjBBR2piTTJfVUpqOTlJRXByelRCaUpmNkFqRl95bUJTSm1Oc2xzOEJ2bjdrZUJGSnBNQlFQWDZSR1dlMlFCTTZYR2FEU2tHcVRnYjlsY3k4Rm03Vk9RUDRZUlE2eVRXd1kyOUFnTzZvZUV1cmF0V3czYW9DblJUZFFvWVdmcWhlTXJLSF9RWXBEdmhyaHVYdQ?oc=5",
-      "published": "Tue, 22 Dec 2026 15:10:03 GMT",
-      "suggestedTitleEn": "Behind the story: TRI Talks Translational Science Shows Impact of Research in Arkansas",
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxjSlFrZDVocS1oSkpWRXNyMkN1Nzl4ZnRUOTYyYTgzSDdhZ2h3ajhXQlEwLUFyLTAwQzVDeE9reUlsX2ZOR1BLblBVM0t5b2RRMUtGSWMzSnhkcElmYWVyQWJyR1pJaE5oVDdHTEpNdU9jNHE0MjMxbWthZnJKbmlfYlNPaERIVC1COTB0bzFQYXVQ?oc=5",
+      "published": "Tue, 22 Dec 2026 22:55:00 GMT",
+      "suggestedTitleEn": "Behind the story: Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
       "suggestedTitleAr": ""
     },
     {
@@ -167,23 +143,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Using sensor technology and AI to protect human, animal and environmental health",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXaGRqNkFPb3VpblIwMThscVZHUEF0S2RZdWN5ZElKbE5oVHFfUUxaUy1iUXd4eTN1UTVtbmZVS28yWlBHaHh6dzd0ODRLazlVSmdFb2tsOGZvYTlSaVNKYVN5MWxlYktfMFBsMGVtRHUwZzM0Nm13?oc=5",
-      "published": "Tue, 22 Dec 2026 22:20:01 GMT",
-      "suggestedTitleEn": "Behind the story: Using sensor technology and AI to protect human, animal and environmental health",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "economy",
-      "categoryAr": "الاقتصاد والأعمال",
-      "categoryEn": "Economy & business",
-      "region": "global",
-      "title": "Spanberger unveils economic development plan focused on business growth, affordability",
-      "source": "Virginia Mercury",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbkxmNU5YZDdjQkYtcHNLRnEtVGtxZmlaVnhod3BnN0hKZHlFZ2tqekF6ZjVJbWlVby16T2t6RGRGRnllaXozcnIxWWVzXzVLWnBoeG1VaTNIMlN2VmFSRWZDdUxCTW1FcVdlOVYyaF9vRk1ZOWd1d1IwU1pFMnU5RlV1c29wSkpWazVFSVlpUVhSMFVQSVlyOF82N283UDd3MlBpRVFQZ1JRZ2haMHZGdmsyT20yWEZGWUE4eEFDM3JvTUU?oc=5",
-      "published": "Tue, 22 Dec 2026 19:07:40 GMT",
-      "suggestedTitleEn": "Behind the story: Spanberger unveils economic development plan focused on business growth, affordability",
+      "title": "US and China Compete for Leadership in Artificial Intelligence (AI) (Technology Policy Brief #177)",
+      "source": "USRESIST NEWS",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOek9QMWhzbFhNZnUzTlAxY255NWpFQ1ctZ1AtMlNraWxZLTYtcXJTd1FxMFdmV0dLZV94MlRaRThLa2x3emtyc29hYnY0Sk82Zm1mcUEwY251WFVKeWlOQXlnZjNIQUdER0hiQ0F4bjFfU19kd3l1UVpwelJIbERLUDY5OV9ZTW05X1VXYnVvdGFuTnZuSXFsRTl1MFBoa1Bibm5rWU9xTUVPVktHNWU2Tkd4V2Vva0ozUU14Q2xNRFQ1NktvWk9sRWtqWklsd2M?oc=5",
+      "published": "Tue, 22 Dec 2026 17:30:30 GMT",
+      "suggestedTitleEn": "Behind the story: US and China Compete for Leadership in Artificial Intelligence (AI) (Technology Policy Brief #177)",
       "suggestedTitleAr": ""
     },
     {
@@ -191,23 +155,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "A zoning scheme for multiple environmental needs in a changing climate",
+      "title": "Assessing the climate drivers of global electricity demand",
       "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mRnBkb09PSHptQnRlZzJYcExGSlg2OGdPTFJBdTM0T2dtdEs4X0IzSjZpUzJqdkxTZWtEamVfY2wxR3RtVmJaMGpxM0pUN3UwZzFhTlJkT1VwdFdVRnlj?oc=5",
-      "published": "Mon, 21 Dec 2026 12:36:50 GMT",
-      "suggestedTitleEn": "Behind the story: A zoning scheme for multiple environmental needs in a changing climate",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "society",
-      "categoryAr": "الإنسان والمجتمع",
-      "categoryEn": "Society",
-      "region": "global",
-      "title": "What Critics Get Wrong About Positive Psychology",
-      "source": "Psychology Today",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGdsUEh2eHdYS1R2TWRhdTlXckZOSXdBUUtDSGU3UEJIM3BhempBaGZaeWVXSm5KNll3TGNheDg0ZkdwbXhTOVZQY1Z4QlZia094RElnLU5POXJyM2o3Wm1QWjlrX0FmODJxVnoxbUtEZDlnell0ek9qM3RPTUsyRU96MlZxMTV5b2RmMHlTeUkwYndvTDJoR0dnd2VWWmlKSHQ4RFdhLS10SUI1QjBCQ3R4RlZ0dw?oc=5",
-      "published": "Tue, 22 Dec 2026 20:23:43 GMT",
-      "suggestedTitleEn": "Behind the story: What Critics Get Wrong About Positive Psychology",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40SzJnM05lR2pMQ0x5LUV6TlJ4UTBQU1VKeGV1XzZJVDVyNE13YWJkOUxuUHM0WmRrOE9fc2RXeWtrdHJUNVU1Ty1sTXNOcVN2aVVUUTM3dFBFeTdIRE1J?oc=5",
+      "published": "Wed, 23 Dec 2026 00:22:03 GMT",
+      "suggestedTitleEn": "Behind the story: Assessing the climate drivers of global electricity demand",
       "suggestedTitleAr": ""
     },
     {
@@ -220,18 +172,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWU5HTWpLX3phVUpHVFUzRHh5SnpELUtZZzhGVVVCWncwZHNRcUN2R0NWbjVMT2I2ZlNJTFhKVEtzMHE0dzIyLV95VHkyVlQ0Q2VkQ0FBRWFlakgzSlhNUERuMFFON0w4Uk55aW52T0hpM2x6NTEwcjVWV1FseW9XUU5qcGlZTmFZb0ZwTmJpZVZGeFJaaUtmT21jQXlteTZtcndMZXV5cHdaaEJxSUFMWUVRMjI0V2liQkkwLXZPSWxYa1Z3VzlmWWtHbW45Ym5nbl9rX2VLRzFMYWFN0gHsAUFVX3lxTFBoOE9IQ0MtTThNRHZsckh5a0tFRm8zeURsVGZfX2xqclRYcGg2TVVLaktWdGdHT0JFajdOSW5UcFhfRUg3UHQ4ckJDcnVyRjlKSklWOE12NEstcTVGTGJkTW95YTVYYVdUY0ZDODVKaHNWS0laWndNTEJJeUJial9DM2xoSmxBZzI3V19sZ1ZRdVNQWWxaakNoTEpkVjNDN3QxUmZiNVBzMFJrc2gtLUROZVhjcGNsQmZSdldPWkxfcWpubGM2SjFGdnhDRmdNTWVxY0tMTmVKSHlHYnpQWHhvRnRzby1MX0xQbldD?oc=5",
       "published": "Tue, 22 Dec 2026 14:11:06 GMT",
       "suggestedTitleEn": "Behind the story: As Civic Leaders Struggle Over Plans for the New Haven Green, Arts May Help Determine the Answer",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "mystery",
-      "categoryAr": "الغموض والتحقيقات",
-      "categoryEn": "Mystery & investigations",
-      "region": "global",
-      "title": "The Crimson Scarf by Peter G Thompson",
-      "source": "Crime Fiction Lover",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWFjOXFHOE9ueU5KbXpSOUtRU2tHMy1OZVZ3Rk5yVzc2VTB3cV9BZDhTMDlFLUNEbFNwNHREb1hOczlDQkFRcEtyQmtCT0JNblBsV2tEQXVhTUV5ekYyakw0SVk2Y2FWNGkyMlJ1SW92SlJNX05aLXdpb05rQ1BIMk9B?oc=5",
-      "published": "Tue, 22 Dec 2026 14:57:32 GMT",
-      "suggestedTitleEn": "Behind the story: The Crimson Scarf by Peter G Thompson",
       "suggestedTitleAr": ""
     },
     {
