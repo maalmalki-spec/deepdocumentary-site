@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-24T13:52:57.069191+00:00",
+  "updatedAt": "2026-12-24T22:54:40.217363+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -47,24 +47,24 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "هل ينجح قانون عمره آلاف السنين في حل معضلة الذكاء الاصطناعي؟",
+      "title": "الذكاء الاصطناعي يختصر طريق بناء التطبيقات",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQkFVcVFOeDZWSjRySW5LU3dlel9mbm51bzRDUE8tY1pXU3JNNFRoSlg3dGcxOEVOWlQ2Q1gwaHFNeC15aEVKNlZ2a3BqT1cyRHBYRTc1cWUxQ1JtNTdMeHN0Y0VQYy05cWVKUnZLRFkwblg2Y1Y0UmRNcHRZYVhVejkwWlhLdEZoamdsUUtPTVhTbWMxa0xSeko0UHFDQ21xeFdsRDgzR3F6TEE4Q2hlSzZaOURZcjZXUDRkRjBNeWtORzNDdkk0YTFyUmloU2hUbHBkOVBKY2NhdER2ano3c00xWEEtOS1yS1h3WnFUd2hDSWNldk1BWDBKT2hQdmlpX1dPMmJpZ1RGYXRiaXp2cWdpdmU0bmRya0V5eEJCcWJfcDBWVGVYM1dSOXZRb0RoZC1UVXZLNUtBR2FERm1ieDZveTlxQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 18:05:52 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVDkzWVhVZERWYWt0VnE4RWZBXzFHd01WTjZWVGp4aWVjNkFHdktDdVlxWndqcTBpdnZLZGhzNllwM05QWm1PbHZERWs2MGNBbFpDZk1CdkpnQlZuY1NtcDdEa3JEMktCMl81aWJhOHFaWHJwUTVvV2FUaTNwUFJjQ3NMa25qanBIUEZQTGRmTThoemtwamo0cFBZV0R0NWU3TlJRV3FkTDM4YlRGZDhmUjRCb1JMWVJBQU5wd2hiQjhfMnRkSUlKVWE2SFEzcXQ3Q0dXRHptdkRUY2UyeWFtYjFOZW9UOHVwanlObV9GNkRzeC1YWERVZlVqYll4SWlSdG1UaDF1Rkp4aWxyTXV1Mjd2VUtEZl85QjhxeXFMWk9JNjZCeHpHVUw2cDhNMkJtbzhfRmkzSEcydw?oc=5",
+      "published": "Sat, 19 Dec 2026 16:39:30 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل ينجح قانون عمره آلاف السنين في حل معضلة الذكاء الاصطناعي؟"
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يختصر طريق بناء التطبيقات"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "الاقتصاد الأمريكي ينمو 4.3% في الربع الثالث",
+      "title": "تحولات أربعة في 2027.. هكذا ستتغير خريطة الثروة والنفوذ في المنطقة",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRWJRNmlUYmNiMlA0TXdjbUppeFlwTmQxN0JXZGszR0Z2ZC02bDlwcjNqOVdxbzYxS19hRDJmM2tYajBNWUxKdmkxbFVHYzNqckhPLUlTYjBQM0g0TkZzc3JQb1hFOWsyYUlzYS00cUtrcWpyMXJrb1pVYllqcmFQaTJ3UmpyYU9STlVoWHBlekJZMF9IdGR0UEU2YXZIWVg3Q0otUEgtWmFmbkozTkhrT2duVkRYYUhBUXVYR0toSjJXV3dhUlFpdTZJc1hrLTJEVmxRYU1pb2hTSEdDSWF3WGkyZzFHUVlnc1BlVmZ4WHp5UTNfcWlrTGVudlBNQ2NwWVNpR2JSQm4ta040YmRXLVk4bUpadnB1aDhpMW9uWGRQREJETDRYWUd6S0dvaUZnamQzcml0c0Z6dS1zZUE?oc=5",
-      "published": "Wed, 23 Dec 2026 17:07:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNNlRzWFJFSEpud0F1UTdBaEVjWlY1VnBQRnl0Vllqa1U0dGxBUlQ5TVA2bUwxanZ2ZzAtWEc5eFVyTG92ekdrVU5EcEVDSml1VmVFVWhUX0JleVNQZThhbE1IUUF4M1MtVHU0Vmt2WllpZFRfQnQzYWFvLXRZRGZsTGtaZWNZQVhTU0lzRVlNaHdTd0kydmhBS2piMUE4U2kzWFFBaUVZU0MtNi1KU2lHZVJLMnR0NWxSNGM2YWxUdlB5a3BDdHRwaHd1QV8yMExqcEFOcXB6YklCRUNMMEJhUnJ0dlZOMGZ0MExsMTd1MzgzSy10MFR3WWpORkRUODlXbG85TlUxLUl4QzRXYkJ0UzlxeHdCZE8yRmU5S1Bna0pXaDUxdEFIVnRIM01zbGlBLUJ1NmMzM3ZrWUpxQ1ExVGo3NG5KQjQ?oc=5",
+      "published": "Wed, 23 Dec 2026 12:48:51 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الاقتصاد الأمريكي ينمو 4.3% في الربع الثالث"
+      "suggestedTitleAr": "خلف الخبر: تحولات أربعة في 2027.. هكذا ستتغير خريطة الثروة والنفوذ في المنطقة"
     },
     {
       "category": "environment",
@@ -83,12 +83,12 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "الأمين العام يستقبل مفوض حقوق الإنسان والعمل الإنساني والعلاقات مع المجتمع المدني الموريتاني",
-      "source": "Organisation of Islamic Cooperation — OIC",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE95dmVOTFhkNTRuV1drNnR6S25LQmZyZ09qY0RkT0FrbjNlbU9GNm1UZUFiM0JJQXJ2RThieG04MnFxOXYzUEd2M0VIeUs?oc=5",
-      "published": "Sat, 19 Dec 2026 09:12:00 GMT",
+      "title": "\"المجتمع الطبية\": تعيين حمد السريع عضوا في لجنة المراجعة",
+      "source": "صحيفة مال",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPUVFtX3ZRdkw5R2RGbk9RX19kN0tFaFFVRXJEUEhGQW04VHBUYUtfTVU5ZEk2UXZOOEtsak1qYURtQkVNZ1JYVVhoRlZEalBSQUViVUU5S3hTck5mTnhwQ21uY0xnYmRRZVY2ZlFvVzMyakhhU0EtXzNzYzZreEc1d0JjU0pGS2VjRGk3MGJlNV9WVmZ0dGlUU0pvYkNzV0VHY09yZGNVd1RXQTYwZlJsS3dBSjNucnEzYTFobzNwNmJmTGxyQkNOTlFwaHJ5U0laSTZjRWdmUjE2Sk9pTVhPc2JiMnBpYkM0cGVmSnhuVmJ1MjZHRWtSQ18xYkZtVUFNVDNiTkRwekNVWmpzOG44YzNlMEExWG9YOVZSZ3NJTWJZQ1Q0aWlQdV9CaXJaSl9LZEdrazREaVJOdVhWYTN0ZHZRQWhiZURNdlAwNmxNWnE5MGJodEc0dTlKTDdMVFc1UW1RUnlvUTlzMUh0SUxLZ3VuczlyRXZxU28xNkFZaldBelRPeDhIZHktbDhQbzFxcW55dlVXRHhvb193Y2R4UHdvRHEzVDRPWWlodkprMDZ3TXdVMFdOY0Nn?oc=5",
+      "published": "Mon, 21 Dec 2026 12:59:45 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الأمين العام يستقبل مفوض حقوق الإنسان والعمل الإنساني والعلاقات مع المجتمع المدني الموريتاني"
+      "suggestedTitleAr": "خلف الخبر: \"المجتمع الطبية\": تعيين حمد السريع عضوا في لجنة المراجعة"
     },
     {
       "category": "culture",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز وصية محمد منير.. ماذا ترك الكنج؟",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tN0IzWks0SUFpVXdxUGJpNEJmR3RmMlcwS1M5R1hRbDVjNW1HUkdUd0lCWlNnRlN2OXVCaGcycTJWS2tZUGM3Vk1WZU9xYldWMDhDONIBVEFVX3lxTE0zSjRnc1dSajZtZ3pKTWxVZGYxenpGNzNnVVZLX0FMZXloaHBwQ0lEbDJ6UWkyUndfWkhrajJqZmg1WXd3UTV3T2E3WHlPQml5dWVsdg?oc=5",
-      "published": "Wed, 23 Dec 2026 03:09:00 GMT",
+      "title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQW5DS195aU9KTXFaU3l5YlJ5ZThPeUJuSHR3d2NoUG95S3hoUmN2eUFLR2lBWmVYcXRTWHRyR19CMk4temZyM0FRYTU1RkZkNzVlNFNSOFQwZHFOVGlNc3B6R01GZHRwam9UcmZ1V2ZTZFhqOGxrX21LLXExclRIck9jR3lRMVlLbzdMNjlEXzVTZm9RXzRGdGhreVB4bmZzel84ekdtOW1xRzhfYlUzWVdhUUtlVUJlWGFFSmhXZDIyTlZvRE1BeEtOelBLYXBNYnN4ekRSVTVkWWpyUmFuNy1jMlp5b2hLTTV2WjVRNUNlelZxWWJnNVRKM1VKWFdrYjRKbGZsa0NNQkNvaE1rYS1YVFdpdlFkQkxjY0pnel9TT3M1RC1iUVN2VFZKbEJ0N1kzMmdrakVGS29XUGZaZVowYw?oc=5",
+      "published": "Sun, 20 Dec 2026 12:29:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز وصية محمد منير.. ماذا ترك الكنج؟"
+      "suggestedTitleAr": "خلف الخبر: لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-      "published": "Thu, 24 Dec 2026 12:51:53 GMT",
-      "suggestedTitleEn": "Behind the story: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZUUJEd2dnVWhXNDd1dHh5VlBYUzFXMV96SFYza0hsTXJzZHJlNk1mSjlUUW1EOE1FQ0V4NDZiZG5LYlJEOXFpdTQ0Q3lJdTNqR2RHZWxtRTA?oc=5",
+      "published": "Thu, 24 Dec 2026 12:22:55 GMT",
+      "suggestedTitleEn": "Behind the story: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Egypt’s Saqqara Discovery: What Archaeologists Found Near the Burial Site of Ramses II’s Son",
-      "source": "The Voice of Africa",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXR2bVhxUGwtZTBMQzB1cTlacFRSQ05BbDZWeTlSNlJoalY5WjlXbEpfamd5YjRmMzdnZS05ZGZHVElJU3BPVFAtbVZqanZ2TlNTZEFRdG9WS0xyNGxiTDJ1RlpYSE5ZNGdoRDlTMVdGeWEzXzZ3V3BZaWFFckRXSFpPVFRuZUIzUWlRamJrV2pfZlU?oc=5",
-      "published": "Thu, 24 Dec 2026 03:51:42 GMT",
-      "suggestedTitleEn": "Behind the story: Egypt’s Saqqara Discovery: What Archaeologists Found Near the Burial Site of Ramses II’s Son",
+      "title": "Exploring Madagascar’s Untold Past",
+      "source": "Archaeology Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNXzJWVGpNR09lVEp4NTVONWtyYVhLUGdad0hfOHZ5NzlvUWhHSHFjcmNRTUNfYlhCemNqenY3OUxBbEpDT0VPbjFLMU9NVjNGT0E1MDJDM19Sc19aR1lSYTBvcGZDMGxsTG90QVFKaEZnMUdhcUNBT29HbG1fWV9ob0FEM3RYZXFWMldnRk5B?oc=5",
+      "published": "Thu, 24 Dec 2026 18:40:03 GMT",
+      "suggestedTitleEn": "Behind the story: Exploring Madagascar’s Untold Past",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Resistance arteries as an overlooked source of drug targets",
-      "source": "Drug Target Review",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmNFUDAzZGtBdHE2Nk9DWWRXSFBEaHR6V3Q3V2RFS1AwWnp6ZUQ5Umg4NFpxem8tbEtoTlNIVmp0UHRITjR2X09TQ3Y1aEFPeVJCV09PRU5uSnJOQTQ1eXQwc2xmc1NmVVh5VnFYc2RYbzBjVWowYjQ0WGxiYU9KdWF6V2JsSE5QVFctVHVaZXJUNFRGMEZoenBpQzd2UzNXcVZSYUpFZ3FLTXFuc3o1X0JZQQ?oc=5",
-      "published": "Thu, 24 Dec 2026 08:26:15 GMT",
-      "suggestedTitleEn": "Behind the story: Resistance arteries as an overlooked source of drug targets",
+      "title": "New window into the human brain could unlock personalized treatments for depression",
+      "source": "EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jZG9uZ3c4QUZrNlJzYktqRTVTbGRFejVFaFFqSDJWWFRMSzFNckdITGJybTNmMW92d2lyNFlHNnBHRHI4cVcxRVpDTktwNnhUcjRuME1pSmdUVDN6?oc=5",
+      "published": "Thu, 24 Dec 2026 17:56:44 GMT",
+      "suggestedTitleEn": "Behind the story: New window into the human brain could unlock personalized treatments for depression",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "AI is giving people an extreme case of future shock",
-      "source": "MIT Technology Review",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp?oc=5",
-      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: AI is giving people an extreme case of future shock",
+      "title": "Canadian officials advise residents to keep cash on hand as AI technology increases the risk of digital cyberattacks. See link below ⬇️ 📸 Geoff Robins, AFP via Getty Images",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVgtXzZvTjVJRFo3alg4eEJfLVNCQ2JaU3NvTkxVNkRzLUdpakpFbjB1RGVzRUJDeF80UDlWNHdJOE1MLW9HM1V3LXFmWGxBMUh3UnNrLWNMSV9jSThyeThnaVYtSmo2ZFQ2dTE0WlFUY0VFN2lKNHZxTW4zR1ZYdTR1SkFEenJrbXdkZzQtOHBYVFJhaVJVOVN4djBtNkw2ZERyUmlZa1Q2WlFsNlNuTWVhZW1UNW5WcUZfTVhhTDlOLTRkbWJmSFZjVGo2b3VRWTg5d3FBZlJTSTlQanBj?oc=5",
+      "published": "Thu, 24 Dec 2026 22:00:15 GMT",
+      "suggestedTitleEn": "Behind the story: Canadian officials advise residents to keep cash on hand as AI technology increases the risk of digital cyberattacks. See link below ⬇️ 📸 Geoff Robins, AFP via Getty Images",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "How advertising and commerce shaped Christmas traditions",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanh2NVJ2SjIyT2pTMHBHb29mRW82MW1nWlV6ZVBpUXlONmRLSDF2SkNLdTJHWHl6dC1UZ1lJRUo2b2ptTXdib3Q1RUd5dVBwR3gxc3haaWgxTnplS19jVHU3Z21uZkstVWx0YUJBWWJCTVdQeENSYmNBaGM2WVl6REtDTWVjYmh2c3phcUVETVVmcXJkX2lMaU1OM0tkbVXSAaQBQVVfeXFMTjlQNi13Wk1ROWt3YmpLcGRMa0dkT2wxRUN2U1dLemh5bG5hOW5LRVBYbHI2Q3ZjZGVqd1I3TTBEVVRfaGZQbTBpUlllbzVzUHVCclJuY2stak15cUt1REZHVU9UUVRSVHgzWTJrV1BQVFF4bGJYTkVnV2F1U3FMWGEtM29zTEN4blRUMEdESEFsSUNpN05GYkdTTkJBQUlCbTFZd3c?oc=5",
-      "published": "Thu, 24 Dec 2026 13:07:30 GMT",
-      "suggestedTitleEn": "Behind the story: How advertising and commerce shaped Christmas traditions",
+      "title": "Business Conditions Monthly October 2026: Growth Without Hiring",
+      "source": "The Daily Economy",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekVzVDlCWV9zWndpUVVqT3dYXzlsOFRpWE45azZqMlVidV9oVUdOYzNxNzJDdW5BTWlxbHAxSV9fOGFtZjdaSDdjTHA2NjN0OGZjS3BOREtQSzJYRE5QSm1KOFhyeDdxZ1RPcjBfT1V4YXFrZ1pyRlc2OWNVY2RaTU9leTJvakNrX3kySjY0Ni1CV1pia0lNZ2RuQUt5MnpM?oc=5",
+      "published": "Thu, 24 Dec 2026 14:59:36 GMT",
+      "suggestedTitleEn": "Behind the story: Business Conditions Monthly October 2026: Growth Without Hiring",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Director Mike Leigh's 'Tender Loving Care' is his most generous and heartfelt film",
-      "source": "WBUR",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU50M2preEVKUHdaYjNOaGlxM3NPUC1CSWVjb0NwdGtPaDlKUGJsM0dwcjFRUVlyelZfclNlOW9MVEp2VnpsR3dhQkRWWGNPRkVLLVJsVnM0em9NVGlDVFlPZ1dLSE5KTVA1SF93Uk9YNUVTUzh4d3ZWc3pjc0RyZE1mWm8?oc=5",
-      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Director Mike Leigh's 'Tender Loving Care' is his most generous and heartfelt film",
+      "title": "The Year in Review: Arts & Culture Stories That Moved Us in 2026",
+      "source": "South Seattle Emerald",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVhmWGxsbEI1Qmk4UkdfdGgzdWptZE1yakYwOGlQMG9COGN6VXFTVlpOdnNsTzNlUUQwLVhsMHoyOHhMZF9ydVBLa0dlN1Ftb3ltRmxZZkNxM2l6a1gyYnNBdWJZRlJ2N0U3UFFsaEZZSFUxT05TRkQ1ZG9sMFBCSGZGQ3EtaWlSakFCSTZsX080eV9yNW9PUGV3cFI5M051QXhwUTN4Q0RydkV0R25VS2NVYndPWWFU0gHGAUFVX3lxTE1XWG1WWmVVZk1YRGlRVER2SktVSTVnbGo1dHAzdlU5N2FZU3VnaEpWYmdUSGd5V2lsbzZFQWR5VmJ2Vm9nQ1BnOWhjaEJnaWRuZkt1WG1tclE3RHE1UzFKNDV3dWtqOGNFZmk4Ul9pMTdRU3d1N2xuR2oxV1lYXzYwU3FXaUJwd1hndm5RdVk2SjRaYWVHWHhRVEJwdFVORDFQbGJzMHhrakplN2FUMWNUdmdIcmVGY3hjaWtva0hEUERDSXNHQQ?oc=5",
+      "published": "Wed, 23 Dec 2026 15:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: The Year in Review: Arts & Culture Stories That Moved Us in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "DNA test unearths centuries-old family mystery",
-      "source": "Murphy Monitor",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPekdKME5NVEFwcm03Yjd4d2h1ejFtMldpX3d3UlpuNm1UbE5UTmpEdGl6cmlJcFpEcTgzQWhqWjl3dVlKR2lkdlZrWmxic2RGZUpkNEVCdHVocGtaQkZSOGZrTi11ekJiNHZlQ3duOUtfVG5XLVZkdnpUOVJRclhBdklENGtnLUxoU2gtNQ?oc=5",
-      "published": "Thu, 24 Dec 2026 12:02:23 GMT",
-      "suggestedTitleEn": "Behind the story: DNA test unearths centuries-old family mystery",
+      "title": "Shroud of Turin draws Miami Catholics deeper into their faith",
+      "source": "Archdiocese of Miami",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrMEhZUENvNGhiVGZVa0RfZzRpVEVUUTVlS0c0SkpEQjJXSXl4N1ltUmE2eTFlcDJQUE5aMnpYdktGQ013dENTVXFPX3p6RTdkTEdJUVZPVno2amQxc3RXZURrZnVqdnB1TTNJZUJDVHo3SzBVc3NkYnJ1WVU?oc=5",
+      "published": "Wed, 23 Dec 2026 21:39:02 GMT",
+      "suggestedTitleEn": "Behind the story: Shroud of Turin draws Miami Catholics deeper into their faith",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "IPAC Continues to Transform Science and Exploration after 40 Years of Discovery",
-      "source": "Caltech",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGhqOWtjdG05cm9rNjdlM19OQlFyRHR4WTdTQ0R5YkExSHI4SzQ0Zm5RcTBiLVdSbjlNYVg2RmRiWTliM090V2l0d3p0cmNKV21VQ1FWc3FKMEtFbE5Ia2lVWTAyeV83dHhrMUF3cVdVc2pvVlZEa0JzY1hhZm43dXRxaXlCZFBDUHBibF9NUzhQaG9sYWxULVRPUU9reTRQMEdUSzZ5MTVzUHgtRlNJY3ViZF8?oc=5",
-      "published": "Wed, 23 Dec 2026 21:51:49 GMT",
-      "suggestedTitleEn": "Behind the story: IPAC Continues to Transform Science and Exploration after 40 Years of Discovery",
+      "title": "Astronomers discover most chemically primitive galaxy so far",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuTW13aHQyX0c2aDREUDluTDZDNnhwX3BEUEtUM3BaTlI5c25zTkY4bzV4XzJldXctSC1ROV91cHljQmlaQ0NWNkE1amJ0UEo2TUpTcGNmeGtIQnU1T29PazVITDMyaDhnVi1TdkZsdXVURnJpUXRDaS1aME4?oc=5",
+      "published": "Thu, 24 Dec 2026 20:18:09 GMT",
+      "suggestedTitleEn": "Behind the story: Astronomers discover most chemically primitive galaxy so far",
       "suggestedTitleAr": ""
     }
   ],
