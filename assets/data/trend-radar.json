@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-24T06:04:04.393448+00:00",
+  "updatedAt": "2026-12-24T13:52:57.069191+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -61,7 +61,7 @@
       "region": "arab",
       "title": "الاقتصاد الأمريكي ينمو 4.3% في الربع الثالث",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNSkpKUEVzY0JHNHVUX0JVWFRDdEItVkxWM3kwdjJqc2lxbkxzWmRLM2JYVFUySlpmWGxkU2dfWk5Vdlg4VGJETjU4VWlCVDhXY3gxRGRCak5OYmlMblFtSVVWc3hQR21jOGpSR0FvWUh4V0ttZVZrcFotR2QxYmVYMk9rS0xmaktCTkdQTXlZWkNWc09ieTRObFdPWV9QUXNQNlF6Z0VSU2hUTVFzaXBsWHh6SjZHd1VLNEFYZzJDY09QWlZ4VHdKaV95NWNyLTVfWHRIUHJ5bE5fa1JSOXlQS2RMMTFEaEgwZGt3Z0Y0R3RIQVV3Nk01WGVON0FGWUtJWHBEdW4teEZNVER3M2JLRnk0cFo5LThtR2JxTU1zVkZUYTZOZE05bUdkZzJNdHZzYXppdGUwUFk3eko2?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNRWJRNmlUYmNiMlA0TXdjbUppeFlwTmQxN0JXZGszR0Z2ZC02bDlwcjNqOVdxbzYxS19hRDJmM2tYajBNWUxKdmkxbFVHYzNqckhPLUlTYjBQM0g0TkZzc3JQb1hFOWsyYUlzYS00cUtrcWpyMXJrb1pVYllqcmFQaTJ3UmpyYU9STlVoWHBlekJZMF9IdGR0UEU2YXZIWVg3Q0otUEgtWmFmbkozTkhrT2duVkRYYUhBUXVYR0toSjJXV3dhUlFpdTZJc1hrLTJEVmxRYU1pb2hTSEdDSWF3WGkyZzFHUVlnc1BlVmZ4WHp5UTNfcWlrTGVudlBNQ2NwWVNpR2JSQm4ta040YmRXLVk4bUpadnB1aDhpMW9uWGRQREJETDRYWUd6S0dvaUZnamQzcml0c0Z6dS1zZUE?oc=5",
       "published": "Wed, 23 Dec 2026 17:07:11 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: الاقتصاد الأمريكي ينمو 4.3% في الربع الثالث"
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\"",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sSWRFN2FGcFpraWlPRmpJUnlaYlFHQldfS3VOLXh6aU1tbHV3WU5aVDdQOXRoel9kSW5zMEN1UEl1Unp3LWc?oc=5",
-      "published": "Sun, 20 Dec 2026 14:27:04 GMT",
+      "title": "تكريماً لمسيرته.. وزارة الثقافة المصرية تعلن إقامة تمثالٍ لمحمد منير",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fMzRBU0UzdG96V2J6bHgyM29HS0VlWmtudTJJR09EWUh1em53dzM2QUMyQWN3MUJ6bFU4UnYyRF9uNE1DaXFockUwSUZ0ZDhxRlMtYWR30gFUQVVfeXFMTnI5NE5LbWw1ZE0zUXJiQWJuUlZLd1Z4OUdsRVpVVmItZ0FCMHY2MVNEekxuMG1hVXpiVUF0cThMR0pURGRUVnAyTTJvNE4wYmpFcV9U?oc=5",
+      "published": "Thu, 24 Dec 2026 05:11:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ثقافي / بيت الثقافة بنجران ينظّم برنامج \"ثقافات بين السطور\""
+      "suggestedTitleAr": "خلف الخبر: تكريماً لمسيرته.. وزارة الثقافة المصرية تعلن إقامة تمثالٍ لمحمد منير"
     },
     {
       "category": "mystery",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
-      "source": "USDA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSHVHWUdwdHF6RWxZRjFva0g2STNXSnVLWjBMaEZTblhYS212REh0OFpYZXVja3ptWElfbnprNnl4UTN3SGlGOU5WRW9FODBoUjlLRFo3NmpIVW5CWENaOTdjdER6eU5YNWlfczhBZkxmQjhFM092c1haWEdNTXZBMHZHTzZRRlBmYVg1RWVjckdpdms1QlMyTnphTXplNXFhTGFhR2hwZU1SVmdUWnl3dTNHcEQ2TGpkV1pIYjYtU1JCeWNsWTB3Y2U3M3Z0OFFmR005b19iSkd3cDZJQ2FxQzdSYTQ0V0VEZWUtY2s2N01PSEE?oc=5",
-      "published": "Wed, 23 Dec 2026 14:45:00 GMT",
-      "suggestedTitleEn": "Behind the story: USDA Announces Site Location for New World Screwworm Sterile Insect Dispersal Facility in Douglas, Arizona",
+      "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "published": "Thu, 24 Dec 2026 12:51:53 GMT",
+      "suggestedTitleEn": "Behind the story: EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Egypt Saqqara Discovery Linked to Ramses II’s Son",
+      "title": "Egypt’s Saqqara Discovery: What Archaeologists Found Near the Burial Site of Ramses II’s Son",
       "source": "The Voice of Africa",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXR2bVhxUGwtZTBMQzB1cTlacFRSQ05BbDZWeTlSNlJoalY5WjlXbEpfamd5YjRmMzdnZS05ZGZHVElJU3BPVFAtbVZqanZ2TlNTZEFRdG9WS0xyNGxiTDJ1RlpYSE5ZNGdoRDlTMVdGeWEzXzZ3V3BZaWFFckRXSFpPVFRuZUIzUWlRamJrV2pfZlU?oc=5",
       "published": "Thu, 24 Dec 2026 03:51:42 GMT",
-      "suggestedTitleEn": "Behind the story: Egypt Saqqara Discovery Linked to Ramses II’s Son",
+      "suggestedTitleEn": "Behind the story: Egypt’s Saqqara Discovery: What Archaeologists Found Near the Burial Site of Ramses II’s Son",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "The 26 Coolest Scientific Achievements of 2026",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
-      "published": "Wed, 23 Dec 2026 15:01:00 GMT",
-      "suggestedTitleEn": "Behind the story: The 26 Coolest Scientific Achievements of 2026",
+      "title": "Resistance arteries as an overlooked source of drug targets",
+      "source": "Drug Target Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYmNFUDAzZGtBdHE2Nk9DWWRXSFBEaHR6V3Q3V2RFS1AwWnp6ZUQ5Umg4NFpxem8tbEtoTlNIVmp0UHRITjR2X09TQ3Y1aEFPeVJCV09PRU5uSnJOQTQ1eXQwc2xmc1NmVVh5VnFYc2RYbzBjVWowYjQ0WGxiYU9KdWF6V2JsSE5QVFctVHVaZXJUNFRGMEZoenBpQzd2UzNXcVZSYUpFZ3FLTXFuc3o1X0JZQQ?oc=5",
+      "published": "Thu, 24 Dec 2026 08:26:15 GMT",
+      "suggestedTitleEn": "Behind the story: Resistance arteries as an overlooked source of drug targets",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
-      "published": "Thu, 24 Dec 2026 05:17:54 GMT",
-      "suggestedTitleEn": "Behind the story: From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "title": "AI is giving people an extreme case of future shock",
+      "source": "MIT Technology Review",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp?oc=5",
+      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: AI is giving people an extreme case of future shock",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Business leaders share projections on Hawaiʻi's economic outlook",
-      "source": "Hawaii Public Radio",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWtrY0hOZXFFTmRDUmtyQkpUM3JnVndRdHpnbHp0Qjk4aXZ3eTZNSGF6bldVZW5vZ1FWSV9VNjdMMzRfcnhudVdUYnV2THQxeXdiUUs1R2hsMnBTaE9UcXF4V3hBZmxmQXIxVDFjbF92ZDVGd0VmbkJVVXFRV3h4cmJ3bVNrU2N5ZG9saDNaenQxZnFlZlNvdkhFak9JVGFyTXJ4RmZNNXBJZFFyOEJaeDlTUlRtNURuMTA3WjBISUVWUQ?oc=5",
-      "published": "Thu, 24 Dec 2026 01:19:00 GMT",
-      "suggestedTitleEn": "Behind the story: Business leaders share projections on Hawaiʻi's economic outlook",
+      "title": "How advertising and commerce shaped Christmas traditions",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPanh2NVJ2SjIyT2pTMHBHb29mRW82MW1nWlV6ZVBpUXlONmRLSDF2SkNLdTJHWHl6dC1UZ1lJRUo2b2ptTXdib3Q1RUd5dVBwR3gxc3haaWgxTnplS19jVHU3Z21uZkstVWx0YUJBWWJCTVdQeENSYmNBaGM2WVl6REtDTWVjYmh2c3phcUVETVVmcXJkX2lMaU1OM0tkbVXSAaQBQVVfeXFMTjlQNi13Wk1ROWt3YmpLcGRMa0dkT2wxRUN2U1dLemh5bG5hOW5LRVBYbHI2Q3ZjZGVqd1I3TTBEVVRfaGZQbTBpUlllbzVzUHVCclJuY2stak15cUt1REZHVU9UUVRSVHgzWTJrV1BQVFF4bGJYTkVnV2F1U3FMWGEtM29zTEN4blRUMEdESEFsSUNpN05GYkdTTkJBQUlCbTFZd3c?oc=5",
+      "published": "Thu, 24 Dec 2026 13:07:30 GMT",
+      "suggestedTitleEn": "Behind the story: How advertising and commerce shaped Christmas traditions",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "The Year in Review: Arts & Culture Stories That Moved Us in 2026",
-      "source": "South Seattle Emerald",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVhmWGxsbEI1Qmk4UkdfdGgzdWptZE1yakYwOGlQMG9COGN6VXFTVlpOdnNsTzNlUUQwLVhsMHoyOHhMZF9ydVBLa0dlN1Ftb3ltRmxZZkNxM2l6a1gyYnNBdWJZRlJ2N0U3UFFsaEZZSFUxT05TRkQ1ZG9sMFBCSGZGQ3EtaWlSakFCSTZsX080eV9yNW9PUGV3cFI5M051QXhwUTN4Q0RydkV0R25VS2NVYndPWWFU0gHGAUFVX3lxTE1XWG1WWmVVZk1YRGlRVER2SktVSTVnbGo1dHAzdlU5N2FZU3VnaEpWYmdUSGd5V2lsbzZFQWR5VmJ2Vm9nQ1BnOWhjaEJnaWRuZkt1WG1tclE3RHE1UzFKNDV3dWtqOGNFZmk4Ul9pMTdRU3d1N2xuR2oxV1lYXzYwU3FXaUJwd1hndm5RdVk2SjRaYWVHWHhRVEJwdFVORDFQbGJzMHhrakplN2FUMWNUdmdIcmVGY3hjaWtva0hEUERDSXNHQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 15:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: The Year in Review: Arts & Culture Stories That Moved Us in 2026",
+      "title": "Director Mike Leigh's 'Tender Loving Care' is his most generous and heartfelt film",
+      "source": "WBUR",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTU50M2preEVKUHdaYjNOaGlxM3NPUC1CSWVjb0NwdGtPaDlKUGJsM0dwcjFRUVlyelZfclNlOW9MVEp2VnpsR3dhQkRWWGNPRkVLLVJsVnM0em9NVGlDVFlPZ1dLSE5KTVA1SF93Uk9YNUVTUzh4d3ZWc3pjc0RyZE1mWm8?oc=5",
+      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Director Mike Leigh's 'Tender Loving Care' is his most generous and heartfelt film",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Shroud of Turin draws Miami Catholics deeper into their faith",
-      "source": "Archdiocese of Miami",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrMEhZUENvNGhiVGZVa0RfZzRpVEVUUTVlS0c0SkpEQjJXSXl4N1ltUmE2eTFlcDJQUE5aMnpYdktGQ013dENTVXFPX3p6RTdkTEdJUVZPVno2amQxc3RXZURrZnVqdnB1TTNJZUJDVHo3SzBVc3NkYnJ1WVU?oc=5",
-      "published": "Wed, 23 Dec 2026 21:39:02 GMT",
-      "suggestedTitleEn": "Behind the story: Shroud of Turin draws Miami Catholics deeper into their faith",
+      "title": "DNA test unearths centuries-old family mystery",
+      "source": "Murphy Monitor",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPekdKME5NVEFwcm03Yjd4d2h1ejFtMldpX3d3UlpuNm1UbE5UTmpEdGl6cmlJcFpEcTgzQWhqWjl3dVlKR2lkdlZrWmxic2RGZUpkNEVCdHVocGtaQkZSOGZrTi11ekJiNHZlQ3duOUtfVG5XLVZkdnpUOVJRclhBdklENGtnLUxoU2gtNQ?oc=5",
+      "published": "Thu, 24 Dec 2026 12:02:23 GMT",
+      "suggestedTitleEn": "Behind the story: DNA test unearths centuries-old family mystery",
       "suggestedTitleAr": ""
     },
     {
@@ -247,8 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/history: HTTP Error 429: Too Many Requests",
-    "ar/culture: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
