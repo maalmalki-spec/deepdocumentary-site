@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 10
+    "global": 9
   },
-  "updatedAt": "2026-12-25T05:59:17.851302+00:00",
+  "updatedAt": "2026-12-25T13:46:44.400554+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "تحولات أربعة في 2027.. هكذا ستتغير خريطة الثروة والنفوذ في المنطقة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNNlRzWFJFSEpud0F1UTdBaEVjWlY1VnBQRnl0Vllqa1U0dGxBUlQ5TVA2bUwxanZ2ZzAtWEc5eFVyTG92ekdrVU5EcEVDSml1VmVFVWhUX0JleVNQZThhbE1IUUF4M1MtVHU0Vmt2WllpZFRfQnQzYWFvLXRZRGZsTGtaZWNZQVhTU0lzRVlNaHdTd0kydmhBS2piMUE4U2kzWFFBaUVZU0MtNi1KU2lHZVJLMnR0NWxSNGM2YWxUdlB5a3BDdHRwaHd1QV8yMExqcEFOcXB6YklCRUNMMEJhUnJ0dlZOMGZ0MExsMTd1MzgzSy10MFR3WWpORkRUODlXbG85TlUxLUl4QzRXYkJ0UzlxeHdCZE8yRmU5S1Bna0pXaDUxdEFIVnRIM01zbGlBLUJ1NmMzM3ZrWUpxQ1ExVGo3NG5KQjQ?oc=5",
-      "published": "Wed, 23 Dec 2026 12:48:51 GMT",
+      "title": "«فيتش»: اقتصاد السعودية ينمو 8.7% في 2027",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11QWxMRlpUeXBDZ1RSX1NNOFJrX3BrMzNlNW9PMjZWbnpaWUFkLWdURy1pZENPYWtjeklVR2Jjck1GN3F6b3JpdUN3bUk1MmwyRDJ0YdIBVEFVX3lxTFBONnhfMzJSUFRLSnhsRHBod29hZEtiRVE3Rk9TWmdMQW1QX0JCRGt0MWd0NzVPYWRBcUw5U3lhQWxNS3JvZFlVQ3VCWGdUWG9KdHRFTg?oc=5",
+      "published": "Sun, 20 Dec 2026 12:43:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: تحولات أربعة في 2027.. هكذا ستتغير خريطة الثروة والنفوذ في المنطقة"
+      "suggestedTitleAr": "خلف الخبر: «فيتش»: اقتصاد السعودية ينمو 8.7% في 2027"
     },
     {
       "category": "environment",
@@ -119,12 +119,12 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "مدير ناسا: الفضاء لم يعد آمنا ورواده يحتاجون للحراسة",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNY3BmMXg3akVlZlVGNDZKZVVHX1hwQWVISmVBWE8yLWc1M3FfSHJ3SVFoZTdSM3ZxalpBWVNXcHZ3YWZyTG1FTmlMdklxYl9EeDd3YXFTQXRKTEtaZlRUT05faDhTLUxsRmdLeDJieTEzSzUyc3RWVkotZmczZTVfX3RoclBBSGR6V3N6TUVtRzlGZnlnS3ZjT1QtNW1HM3VfSXl5QlZieGR4UnRzdlp4bUVuUm5lY0FUNVJaYTJGLThEUDJqNjFtbFYydTl0REx6QXprWG1kdXFuM3BNUjV5NHM1TnBzTTV1VDlvM1hqSXptVlpwQUl6dHJic0N6WC1senFweGU5QWlBSDBRQUtyT050NVE3d0Q1T0Myb3BVMFhuUjk3WHM5VnhEdzJ1WXlPSzJ5c3ZzLWhncFE?oc=5",
-      "published": "Tue, 22 Dec 2026 12:42:07 GMT",
+      "title": "مهمة إنقاذ عاجلة في الفضاء.. رائدا فضاء يخرجان لإصلاح عطل خطير بالمحطة الدولية",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QMkFsc1REaGp5cWR0N3J3V3FrWVptYTJIZjdxSDZXTlRiRks4SE9RU0VUZXkxcTN0NFpndXBnZmJSN2swY1V5bG9XODc3bloyc0E2ZNIBVEFVX3lxTE1aTURTaFNQSW0wSmhlR3JUU2dTYmtIY2VTV2xQTDFHN0V2ZXBYWGpuY0FLMWFTRFZXMzBzYk1tbjVDMEJqdl9rVFJMelVyVUVJSWQ1bw?oc=5",
+      "published": "Fri, 25 Dec 2026 09:06:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مدير ناسا: الفضاء لم يعد آمنا ورواده يحتاجون للحراسة"
+      "suggestedTitleAr": "خلف الخبر: مهمة إنقاذ عاجلة في الفضاء.. رائدا فضاء يخرجان لإصلاح عطل خطير بالمحطة الدولية"
     },
     {
       "category": "world",
@@ -139,27 +139,15 @@
       "suggestedTitleAr": ""
     },
     {
-      "category": "history",
-      "categoryAr": "التاريخ والآثار",
-      "categoryEn": "History & archaeology",
-      "region": "global",
-      "title": "Massive 2,800-year-old discovery from biblical kings' time uncovered beneath parking lot",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFB3RldHNVZPUUVFWUpzcE8zZXFOeWJQeUxsRGtRSXB6Nzh1OWRvYlB2SndRc3ZULVdzTXEyUWc0TUNFRk1uck9ZcTM5aUhDblJUdFZ4UEJVRGdDTmdiWjB6U1VBX21vSHhjRUpMeVRtU0RaY1BoaFpXODdMdEhOb014MnJTajRIRTVlZXliaHQ1a2x5VTV1Z3g4czI3b24zLWo4Z1pHX1lGNGhCNDBvNmdB0gG3AUFVX3lxTE4zOEhMVjVlY3JkVzZaNmVMbjhYWVZSM0plUEdDbDl4ajRzaWZIc0dCVm9iLTJLR3FmNU1Mb3dwbURwM2psS0FZM3Q2MGR3Rk1FRHhteDdqMGtXN3VRdTMwbDJVZ1BYQWt2LUFVczdNaE82cG9iSXkzZmxZT2dqenpPOFY2NmkwbU4yWENZV3c3LXQwdjM3UTY1bTg4UkZmNmZ3UUFxTGk4Vmo2d0Q4R2JQMGFiQ0VhUQ?oc=5",
-      "published": "Thu, 24 Dec 2026 13:00:54 GMT",
-      "suggestedTitleEn": "Behind the story: Massive 2,800-year-old discovery from biblical kings' time uncovered beneath parking lot",
-      "suggestedTitleAr": ""
-    },
-    {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Statistics Is the Science Through Which Data Become Wisdom",
-      "source": "Issues in Science and Technology",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yQ3pma0x4Z204UjctT0ZpRElSVDgwOURGcW1fQlhlRjFBbVVIQ1V6LUJpNVJ3Vk05OWtwSzFsZUktVWdVcTl6enpjNGZhNjQySDZKQkRXdjZoazg4ODJydzU3Q19CdFU?oc=5",
-      "published": "Thu, 24 Dec 2026 13:36:05 GMT",
-      "suggestedTitleEn": "Behind the story: Statistics Is the Science Through Which Data Become Wisdom",
+      "title": "A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnE1YXN5MDU3bnlYZENoOGNkWGNpUWNkekRKLVNPZFJYWEN4RlN3T3oxVWRUa3lGamxCYjJjcXFhckFZTVJtNGVpOGtlYTZ1SF9xQXVlOHlVS080WXcxYzQ4ek5LS3h1bXlvOWU1Wll3YTZDLTdUTUZYUURwVTVzSkNkQ0x3X19pelVKUDVXMUpvQUpuNzVrdDQ2TGRCUzRoUkFsYzVTTW9OWHdldmdqS3R2eFU?oc=5",
+      "published": "Fri, 25 Dec 2026 08:10:03 GMT",
+      "suggestedTitleEn": "Behind the story: A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +155,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Canadian officials advise residents to keep cash on hand as AI technology increases the risk of digital cyberattacks. See link below ⬇️ 📸 Geoff Robins, AFP via Getty Images",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVgtXzZvTjVJRFo3alg4eEJfLVNCQ2JaU3NvTkxVNkRzLUdpakpFbjB1RGVzRUJDeF80UDlWNHdJOE1MLW9HM1V3LXFmWGxBMUh3UnNrLWNMSV9jSThyeThnaVYtSmo2ZFQ2dTE0WlFUY0VFN2lKNHZxTW4zR1ZYdTR1SkFEenJrbXdkZzQtOHBYVFJhaVJVOVN4djBtNkw2ZERyUmlZa1Q2WlFsNlNuTWVhZW1UNW5WcUZfTVhhTDlOLTRkbWJmSFZjVGo2b3VRWTg5d3FBZlJTSTlQanBj?oc=5",
-      "published": "Thu, 24 Dec 2026 22:00:15 GMT",
-      "suggestedTitleEn": "Behind the story: Canadian officials advise residents to keep cash on hand as AI technology increases the risk of digital cyberattacks. See link below ⬇️ 📸 Geoff Robins, AFP via Getty Images",
+      "title": "Making AI intelligence a collective effort",
+      "source": "CIO",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5",
+      "published": "Fri, 25 Dec 2026 10:02:01 GMT",
+      "suggestedTitleEn": "Behind the story: Making AI intelligence a collective effort",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +179,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Climate, biodiversity and land goals require more coordinated finance",
-      "source": "Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jSU42NjRBdzhwbTlGNUNGZ1JsNWhDUTBUU3dsdzZQdEV3TzR3enlGc2FVaUxORW85clpqSmJNRGF1cW9rV01JalNPbEUzYTh0SzZ3RmMxVV9yTmRxeUhZ?oc=5",
-      "published": "Wed, 23 Dec 2026 06:14:45 GMT",
-      "suggestedTitleEn": "Behind the story: Climate, biodiversity and land goals require more coordinated finance",
+      "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbk9scEMwb0NRV3BQaFNZVm1WODJCaW1mVHlKWHFIbHF0OWlxZzR4dVhONjdEVTJJRVY5eDY4U19EZ2djd0VveHVFVU9LQ2daOUFsNEx2cEZzSGlZWEJGR2pxbTJZTGQ0RExLZXpXb3lsejV1QmFRUVd1NHljV1dwV2F0MHdqdlJBOHQ4UkhFaEVJRE01RUhIWWVOc2VWa1lwMlNBS0ttaTRfUQ?oc=5",
+      "published": "Thu, 24 Dec 2026 17:48:00 GMT",
+      "suggestedTitleEn": "Behind the story: ‘Taking control back’: the local communities prepping for climate catastrophe",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +203,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "The Year in Review: Arts & Culture Stories That Moved Us in 2026",
-      "source": "South Seattle Emerald",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVhmWGxsbEI1Qmk4UkdfdGgzdWptZE1yakYwOGlQMG9COGN6VXFTVlpOdnNsTzNlUUQwLVhsMHoyOHhMZF9ydVBLa0dlN1Ftb3ltRmxZZkNxM2l6a1gyYnNBdWJZRlJ2N0U3UFFsaEZZSFUxT05TRkQ1ZG9sMFBCSGZGQ3EtaWlSakFCSTZsX080eV9yNW9PUGV3cFI5M051QXhwUTN4Q0RydkV0R25VS2NVYndPWWFU0gHGAUFVX3lxTE1XWG1WWmVVZk1YRGlRVER2SktVSTVnbGo1dHAzdlU5N2FZU3VnaEpWYmdUSGd5V2lsbzZFQWR5VmJ2Vm9nQ1BnOWhjaEJnaWRuZkt1WG1tclE3RHE1UzFKNDV3dWtqOGNFZmk4Ul9pMTdRU3d1N2xuR2oxV1lYXzYwU3FXaUJwd1hndm5RdVk2SjRaYWVHWHhRVEJwdFVORDFQbGJzMHhrakplN2FUMWNUdmdIcmVGY3hjaWtva0hEUERDSXNHQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 15:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: The Year in Review: Arts & Culture Stories That Moved Us in 2026",
+      "title": "Arts outlook in 2027: after the avant-garde comes the algorithm",
+      "source": "SWI swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcG5PY1RHTmMwSTFSeVZpVjdnTUd3SjJPMnN6Q21XUmpuN2d1X0l2WVJGR2lHS01mR0x0WmQ0c1BEaHZFcHZ5b3BEZGN6RGh5MVd0M1Y5eGhEbHg5ZXlxSklGWWdoZnlLaDZ5c0lGeDdobGxTQTFIVVBKWXk5aVNSbUFhdU5ZTjhlNE1jVGZrWUZPY20tNUdKZ1ZvWmFJcmU0Mm13bmZR?oc=5",
+      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Arts outlook in 2027: after the avant-garde comes the algorithm",
       "suggestedTitleAr": ""
     },
     {
@@ -239,13 +227,16 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "source": "NASA Science (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZF83MXozbGVsbVBURFFiNjBtQjhYQ2tabVgyWWpuQkdRdWw3QVk5TmhhdHRmSnlJakcxekhIYTZibmNJYXZacE9JZzFQUlBKM2xiSnJLWVpwYlREc0RYSktLNVN5aVFUbHpiTGpFcnVSU2d5YjFHSjhlYkxZcEF4SGJpb29zb1FUbHlIY1MxZXBzZjZIM2hFUGZ5LUVKTG5qajF6TzdvVlFxZHV2bHc?oc=5",
-      "published": "Thu, 24 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "title": "5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjd4N2twM0l0SHNiZXY2dUNIRHY4aUhuZG5MNUM3a1JFdTcycVF3XzdIZ0gtYWJwWHJ5VnF6a29kSnpqdVRaRjFEQXdYWHY1Mm1JRXBUaWVFcFI1cTR1RVE4cHVER0kwQlozQXAwMlZOYm9uYWdwT0Frd1BKWXkyWmpsZnNVanM5SksxX0ZqVzRaMFVTems1OFJzTU13WVNyRGRfOUZBTkxSZ2hhQU1EVlZxQjdHeHFHX0FuVlc0U2RoRFY2OXF0SkJiVllpM0FKcXRSVktXWU5DUGVjLVhFRjJrNjRLM2VPTnliWjNrakhhai1aSDNJdTlGa0VobW92V3c?oc=5",
+      "published": "Fri, 25 Dec 2026 13:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: 5 years of the James Webb Space Telescope! 5 gifts NASA space telescope has given astronomers",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/economy: HTTP Error 429: Too Many Requests",
+    "en/history: HTTP Error 429: Too Many Requests"
+  ]
 }
