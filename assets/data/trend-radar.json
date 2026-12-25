@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 9
+    "global": 10
   },
-  "updatedAt": "2026-12-25T13:46:44.400554+00:00",
+  "updatedAt": "2026-12-25T22:55:07.026378+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,24 +23,24 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة",
+      "title": "رواية إسرائيلية تربط آثار مصر بالنبي يوسف.. وحواس \"خزعبلات\"",
       "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQU2FwWkEzV0traE9JRFpJTTFlSWlOVnNOODhiN2Z1UU9jSHpiVENLTHNWcXo1dWFMdVRLcGs0WW9JWFE2d09SX2N3ajRnMWRyTUk5Rkc3RnFMZ0tMSWxYRlBUU0dUb2tGdUV4ZE5CSF9TLV9XMjRCYnlGend5MTF2Wl9TNmZnb0V5YnlxQ2M2R1pheHA4V3JtX0s2UVNzbkUtWGc2U2xVOFF4alhHUXNWOVlXUWo2SU40ay1SZVhJR3FVVEhmejJkNXRHY3lCT2NHbUVaWXYwNFVoQnVUQ09EcmxSSXJuTFhJX3lIV09vTjlKalZjUHRxSV9DUWx5NzlKTUpoc2J5OW94WTEtTlFWSnlabENfWmhVQmxVZ0VkMW5kcFdQQm9LYzNtUHVpeklPeFJ4OUJTa0VDamNhYUpDT3gxNGVDd3QtSFZMUUhKUEx0NXIyMGk1N3hVS0xJdlBUZ201RDlLajdDXzNORDBVY2djdjYxZEQySlRoeXc2Vkd5Vk9GYkpxUjlYVzl1U092TFpfdlJIbkp6aC1nRW1HSEtsVW9RNWx4bGlhRFBVdU1pdEM5VENHTm11N0J0bnlrTmxBcEpPY2l3NGpad2dFUUhGUU42djBRVkZhTnVZYXpjVFlrRXh0aS02d0FQSmdwYnJ3VTloVHQ4WEt1d0V6YzRNV01sekZKUVRLa3RNYlZZUFIxZnlrMzJaTk9tVU85ZHMtaThmN1FJNVBvYXNuUzZqcmlaSXY0Q3cxaHZzaXVJV3BkV0V5LXZzQdIB0ARBVV95cUxQQXN3YlNnbEc5UmY0STFqZi1aVjdXQVRIMnJpbGNac096ZFJ0TFkwTE9qR0VTYkVyQkU3azAxUHl5NDAzNkpTVUFmdGplMG5uNmxlc2h5aTBDZ25McU8yQ2l1LVlqeUZZdFhvTkdNbDQteVAtdENKY3NhUmpfOHVKdm9LY29hdVlvcVdpVWZjdHQ4Y1JZbVhEZ2JfUjlpRzJNV002UUd1bFZJMm5jVkRkdUJMYzR0T3lMcENmdkRCUURnU3dvdU92SzF1UjBVVmFPUVltME4xQ2Z6eFlSbjFGWDczM2FxNHRNYTh4aENRbzlqMkZqUDdIZ1Y1NVZIRlhlTGlkVDBOZnBmVWFJR2FyT2IzUjBIWUpRMXBRRDBvRGFYcU13WnVUdjBDbWgwYXkySVNXcllsSVhyNU40eXA5bWM4QnBtZ3BhUDlROU9fenQzd3VSeER2TTZSekRGQUtzNnhCR2UyVWVVVTNHLW1HT3NERVFjT08tM2w5OVBPYkwyQXhVSjdpRjN0c01OTVFzbzFBeVYxa2RIV3pCRFpnZ0RHSE01SGZwelUyaVNvYlIza3EyS245VlZ6UGxtWVhUSVJ6YVZ2eWRWaEpfa1pDUkFXdE41WkdlVU0yMlZKM1NGWXI1aV8yNXBqdE5XQTRMUzRrc01XMjNLOGRSZ01SSXpUSktOWkx1enpscmdwV2JheTZQMnZWSjBuYWhwS0FYMWQ5cnlydW9sdThPTnZWSWtoTXZxNEVSVFdFLXptcVVac3FrOWh2UHQxemFRcE5C?oc=5",
-      "published": "Sun, 20 Dec 2026 10:02:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQWVhHVU9zVHhfTEdfT3Q0MkJHY18tbjlqdWRpZEMzcEZMRGtiaXVtd1FfV29EWThFdFh2TzEzR1pnZnpTc1FBWlJTWFZCSUo1TFZ3MmlUUTh1T1lzdC1ucnhiNUFxWldsVmd2SG9PckN0MzZRVl9iZ3ZkVjhEdjBPVjh6Z3lQanBYcDU2NFd4c3VKbkdxeUtqTmxwUGYwd1puN3hNMlktVzZCQWtwdmZmLXNiRjRNdTdyTjhaaFJqOEM1RVhnX2p5UFJFNEdrcEZNRUQ2a0M1Ty1lamp0VGJ6VDBHaTlDb3lwVU1adlFpekExZXBaSDgxMjdzQU8yTWdxVXRTQ0xQblZnOFhWVDB5SEhhbk9RZDVMSDFZd0lBWnRONDRrYlAyWnZlQ3o2c2NGZGNQMVRETTJfc3Myd0NHSmNKeDVIa2NaT1dBd1oyUUh3aDkwcFhaY2ZJMDBicWRyTHJYOWg5TmdmUG9ubFRZTXh3bEx5bDQ2Q2lNYmphZzRBcFpoWEtFck0wVzBiZV9adzdOc1MyNHJrcDE3RXRtNVRuYmtUajVtem42MkRpMzhWd2FiVDV6MGI2eVRuTFdqUnFweVNVbXNYTHlsNGdIWmpBTU9lTjVxVC1NX3B6OW1QR0JrSTZycFFyV2fSAfIDQVVfeXFMT0hDRVNibGl3OVVMNHN5MDFKUlBNOE56Q080VlViQ1pBTlMzSVVUQmRrZHR4Q194RzhLcjNZcXduTFM0bHVhMnNpaTZUQUFXSXVNeEdMZ2UtREk2bGVia2YyQlc3cmQwN2FnYThsZXRpWDBpNjB3ZFdFYzhlbFJ3MDd3b0drTWZDSzRfYVZubXc2ZkJLQWs5V2V0VXdBUGQ3MS1UdHpoY0ZkTUdNQ3ROQjVEcVdkNEk3MmJiRWhaVW04akF3c1hRaHVTOWtCUU9CYVhtOEpuZ2lBRGNFeWxscFg1a2FPTE1hR2VoN2ZSMV9mLUh2SnNIRDZEVDlJdjVtX0FMSC0wVURkOXlwY29XQU1qOXFRbXFfV281N243T0RyTmptSmtmNmVCX2YtQ21jWHhDdGg1UXptNmk1LXBnb1c3d0RzMmR2T3lxV3NRZ21hN1pzYUdkUHV2ZTJON2NKVnJFRURCSGhBaDNWU3JoOWtnbW1icVNieFYzbnBhQXRCV3p4T0c0X3NSVnBkbFktUGhiOEdGWVBCc0IwejRFS3lyelktVHF5UUZHQlpROVNMeEVyeUpEenpFMlc5UHMyUjNva294VTZ0T2RlT1d3SW9sMUhVRGZ3eFE1SVhjWGZHOTdWQk8zTl9RNlFiOC1ZSXNB?oc=5",
+      "published": "Tue, 22 Dec 2026 05:41:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة"
+      "suggestedTitleAr": "خلف الخبر: رواية إسرائيلية تربط آثار مصر بالنبي يوسف.. وحواس \"خزعبلات\""
     },
     {
       "category": "science",
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "arab",
-      "title": "2026.. العام الذي أعاد فيه العلم صياغة أسئلة الكون والحياة والمناخ",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPclVIRUg3bk1DZWdaXzJ4bnphaGJxVjB4QlN1MU5wWmhVWTM1SkRTWDk3UEFFMnJTN1BNVUFDS0dxX3dNTVVKWHBKdTdsbEhuZmJBRFpER3A2SEhlNTBGLWdaZloxR0EtbmE5WHBfMXNlTEJWamZobUEyVjdSc29rTDJTWXB1dkFuTXdwbmY0VVl6b0hHUnNXcWRpQ2VuMEZnTjNBWnQ5UGpsS3Z3eHpRT0ozMW9hZUxtVEZSeVYtRFJRYU41dGN2M1BzVXAwQWlSdlVlZGVCbzdyeDZhaHJUaThydmZPSHhVNEJYS0VyNmhEVzZyamt5VVJMRWpFVExwM2I0Y1dxcjR3bGFEQmxULWNUUzJaSFJWVXhzOGdFTk5UNkJUM09DQmV4b3ZyYWw0b0FrYWJuLUFFVXdFMmNPMkx3T0F2a0JraDl5YW5mYWpiZDYxMzBfa2QydkNNaVk?oc=5",
-      "published": "Wed, 23 Dec 2026 07:35:03 GMT",
+      "title": "علوم وتقنيات / جامعة القصيم تفتح القبول في 18 برنامجًا للدراسات العليا للفصل الدراسي الثاني للعام الجامعي 1448هـ",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5OZUFzaFFPUkNCUmUxZzBXQjZBRjFtY3RjbFZwOFhBUzFUMDdRSDR0aDVxMk9YN1h2WFlEZTd6SFpNcG1VaXc?oc=5",
+      "published": "Fri, 25 Dec 2026 18:16:34 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: 2026.. العام الذي أعاد فيه العلم صياغة أسئلة الكون والحياة والمناخ"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / جامعة القصيم تفتح القبول في 18 برنامجًا للدراسات العليا للفصل الدراسي الثاني للعام الجامعي 1448هـ"
     },
     {
       "category": "technology",
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "«فيتش»: اقتصاد السعودية ينمو 8.7% في 2027",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11QWxMRlpUeXBDZ1RSX1NNOFJrX3BrMzNlNW9PMjZWbnpaWUFkLWdURy1pZENPYWtjeklVR2Jjck1GN3F6b3JpdUN3bUk1MmwyRDJ0YdIBVEFVX3lxTFBONnhfMzJSUFRLSnhsRHBod29hZEtiRVE3Rk9TWmdMQW1QX0JCRGt0MWd0NzVPYWRBcUw5U3lhQWxNS3JvZFlVQ3VCWGdUWG9KdHRFTg?oc=5",
-      "published": "Sun, 20 Dec 2026 12:43:00 GMT",
+      "title": "السيولة النقدية في الاقتصاد السعودي تسجل مستوى تاريخياً جديداً",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQWXVheEZLemkwbndGakFfLTdEaGtvYlBPQnhNMVZuajlzM2hfMTVNZlR6ajFIdGFmV0R3dS1vdFA4SmtsYXRKRHFzY3psVVAybGZmRVBEVDlza24wYk9SVk9OdEpwa1FhOTZSa0tLUTlmd3AybURLejdFeXpNNUJ2bUZtVnVuNkY0RlR0clp6bFQ0Q2o2Q0sxb2ZhbzRLeGVBVVpfNzNGZTlaVmszMzJwdEVjM0w1SGxhcld5Tko2S0xLNUlzbkIwNU5JdHdSLU1McXVTcE1QV1VnM01MUUI2UGR1anlpWEZwVGVIYmFkSl9CMUZJb01xRWdtWklpZHllYXZwZHZ6ZGJEeC1ESEtSeWgxLWFSOGNleEJydXlvM05USlRTaHhPVnNtNExNMzhtTUw1NVBpM2ZjZ0t3bzhTQlNxb1kxTDU5ZkxUekpCQ0tMYWpzS2FVRHBhZ0xlZUpEYTlZUEZvZkZkME5kTlVZdlJUNlFqQVpUZmNPYm16N0l0ZHI5N1NwbllveTlUZEFwRWxlVmY1VjcwRnBMbVlzVFoyd2tkWkcwa0piejZZNnJaX0RlbzNnVW00WVhCX3B2Y25xSEFxeE5KRmdqak95OEc0eU9sSGJMZWNUQnZTZjFxOFRydzZFck1GT0xFZ2NlOHdEVUFEUTJ1QUpBS2Y0VU1PQmtwd9IBiwRBVV95cUxQcFpxZXV5akJudTdreVJiTFJlRTZlWTduVWdzNHhrX1hpYlhHSVU2NGtzLXFNa0dGR0ZRR2tEZVVadnB5UXZSNmd6ZUJXX0NFWF9saklsVUVDVWdnZXF4VlNfUnU1UngxQjFrZllha3pvaURiaHhmWDFMRy1mTnVIS2pGWVRQUFlDcU9EYzROZ2F1MnE1Si1OWXhmd3JhelU5SkZMV0ZfaFJySGV6a1pRSFNsTHotRmRhN3oySk9KRDhJMVl5bVpnS2dkWmRrUmFMc3V4SnZzQVNrM2p4djlGMmJETUlVMEhsVDc0S01XRWRkZmpZcHFxaWFRcjlxLVJLejYzSjEwcEU3X2JaZGctOWhmU0RsRTJUa3hjd3FUeFZ4QnVhQTFtbmYzeG5PYkxSOU12T2drMXZWMUdIYm5ibTBZS2liR0xCXzJnbG9xdnUtbzFkbzY0blhqVjVXVi0ybHdMTmU4bV8yM1VWTjlQWmM4MUJWUHZUbVZZU0ZHMzFkSVBSa19FOExuLXNUbWt2ZVBpR1ZqVDU1SkhDeGx6cW44aU84UmRwQ3dfTWFBeWZDU3F5bjVCNWRKTHdMQTNVeGtqcDZXN1VXQVF3cnlsZ2RPejE4aWtSSG5ucnZTVDd3cDg3dGxQUnBIcml2aDI0TWd6am1rZzJkaU85MGRkQ2V1bDEtNk9GMExz?oc=5",
+      "published": "Fri, 25 Dec 2026 09:40:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: «فيتش»: اقتصاد السعودية ينمو 8.7% في 2027"
+      "suggestedTitleAr": "خلف الخبر: السيولة النقدية في الاقتصاد السعودي تسجل مستوى تاريخياً جديداً"
     },
     {
       "category": "environment",
@@ -131,11 +131,23 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZUUJEd2dnVWhXNDd1dHh5VlBYUzFXMV96SFYza0hsTXJzZHJlNk1mSjlUUW1EOE1FQ0V4NDZiZG5LYlJEOXFpdTQ0Q3lJdTNqR2RHZWxtRTA?oc=5",
-      "published": "Thu, 24 Dec 2026 12:22:55 GMT",
-      "suggestedTitleEn": "Behind the story: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "title": "Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUdnRVFsb1VmUFlRcFpQcGt5U1E4c3FzclJDTDRNT2RaYTIyVDNhRm1TbE1vQ0pOT0tpTGd3bWhlNlo0TDUwUlY1dFdhbkhHem55ZWhVU09VNi1ES1RvM0FpZjNQM0FWVkNaMF8zdllsRDlaM0p0dDZ3TWl1RHEwZVZuWUpTbDZQS3lNODJibw?oc=5",
+      "published": "Fri, 25 Dec 2026 16:51:43 GMT",
+      "suggestedTitleEn": "Behind the story: Inside the Cosseted World of Mar-a-Lago, Trump Holds Washington Realities at Bay",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "history",
+      "categoryAr": "التاريخ والآثار",
+      "categoryEn": "History & archaeology",
+      "region": "global",
+      "title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
+      "source": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGtoN1FTTzYyZHpCY2tyWWdvbjdjXzVJTnlZRGsyRlNESlJjVVZBUUFkRTloNFVfNW1EaDNwdXBSYlE0REctX3VKSGxWdnprOGI3SEw0QmNxbWpKYUNXSDhfTlFXeTZPRkhrbnF5b3RLQWZxUUFxX3djUVJSZHR2VnBMRlV0ZS1LN182dWVlVE56V2xRS0dMQjlOODNpTm5iR2tuT1lOc0xoUkg5cGJYeVpTTmI5VVhr?oc=5",
+      "published": "Fri, 25 Dec 2026 14:30:18 GMT",
+      "suggestedTitleEn": "Behind the story: Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnE1YXN5MDU3bnlYZENoOGNkWGNpUWNkekRKLVNPZFJYWEN4RlN3T3oxVWRUa3lGamxCYjJjcXFhckFZTVJtNGVpOGtlYTZ1SF9xQXVlOHlVS080WXcxYzQ4ek5LS3h1bXlvOWU1Wll3YTZDLTdUTUZYUURwVTVzSkNkQ0x3X19pelVKUDVXMUpvQUpuNzVrdDQ2TGRCUzRoUkFsYzVTTW9OWHdldmdqS3R2eFU?oc=5",
-      "published": "Fri, 25 Dec 2026 08:10:03 GMT",
-      "suggestedTitleEn": "Behind the story: A mind-blowing record in space. A cancer vaccine. A new cat. https://nytimes.visitlink.me/6vVIXR",
+      "title": "Christmas in Cancer Research: Two Nobel Prize-Winning Discoveries That Changed Oncology",
+      "source": "Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lRGFPbTc0aXRWeGFJakd6Q2ZCbFVqYWJ4RWUxYUFxWEtNbk00SHZHWFVKaHhmaGRLSjNua1JxbGZqNDMyaVI2V09FMzRzY19lbUJyenBac1RfcDROUl9Sc21PODl4X0h6ZzBMaUJ4OA?oc=5",
+      "published": "Fri, 25 Dec 2026 18:18:23 GMT",
+      "suggestedTitleEn": "Behind the story: Christmas in Cancer Research: Two Nobel Prize-Winning Discoveries That Changed Oncology",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Making AI intelligence a collective effort",
-      "source": "CIO",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMHc5eFp0RGJvSTR2dUxjd2FIRVk5MmZEV2tNLS1jX2lCc0tDNHkwaHJvYnRYbFRGdmp1djA4S1EwODlaN1FBTUtFQk5Eb19mdU1mTTJQWmFuX2xjMzItS1dIR1l4bGRUY0l3YzFvbzJ4c0dlZktOR1o1cUl1S0pqcHN4TS1CcVZDZGY4?oc=5",
-      "published": "Fri, 25 Dec 2026 10:02:01 GMT",
-      "suggestedTitleEn": "Behind the story: Making AI intelligence a collective effort",
+      "title": "Body, Soul, and … Artificial Intelligence?",
+      "source": "The Banner",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpKS0FsWUVwbFYwSnJXSnMwS1pxUExKb2dTQ0JuWmZjSUZmWFNpb19zQzg2ZVY2X2tpS0VVRVZMQ3gtdHJNR2Rpblk3SnhFTHEwS3ZFV0pzQWpzWlRFOU9PcmI4bWMzMmJvOHFvR1FrYkFTVkRCd0RrZVpfbWZrSUZVT0hvZw?oc=5",
+      "published": "Fri, 25 Dec 2026 12:18:44 GMT",
+      "suggestedTitleEn": "Behind the story: Body, Soul, and … Artificial Intelligence?",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Bad Bunny's Super Bowl Halftime Show Was More Than a Cultural Moment. It Was a Business Wake-Up Call",
-      "source": "Inc.com",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeDBWaVU1S19VTU9jckJHVlg1b1hTcmJ2Y3VfZkVKUTJIY3Qxem1VZVpMSmc5RGtteVg3RnZPU2NzTXpkRUgyM1ptdHpJMFljOXF1dmFVUjVjM3ZXdnNHU1lBVHlRRXJYR1Z6bjZWSkNVN0QxcnFxUmJ6RGMyV2JYMzhFcHBCWGFWU0tVRXRlbFZTTjlsam8xQWpIdFMzaXdydTZhcVBILTJqN3RRTVRzb0NkelNwQ18zbGxzY2NtZWUzRjJIZzVMOXRqXzhSN3I1bDVEeDlvcjl4VkJwMHJUcktn?oc=5",
-      "published": "Fri, 25 Dec 2026 00:14:43 GMT",
-      "suggestedTitleEn": "Behind the story: Bad Bunny's Super Bowl Halftime Show Was More Than a Cultural Moment. It Was a Business Wake-Up Call",
+      "title": "2026 Book of Lists a comprehensive guide to Southeast Wisconsin's economy",
+      "source": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaGxjcU1Nb2xZb0FOQks5b2Z5TmVsSkdFUkZCdG1MVEtjQ0p2N2JKVkNuTVJNekIzcW5aX2pNS1VTb0R5RHRCWWdXOGdraTFsTzZpRzMwOGtPQzREa1NoR2EwSUJSTUN5OUVMZGpQZWx1bjR1cUVHYjFla2loZVJYNDRRenRNSkRHYkNBakd1bGlqZjdjT0tFblJ5MkQ3ZUZJVFlabm0xUXg?oc=5",
+      "published": "Fri, 25 Dec 2026 15:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: 2026 Book of Lists a comprehensive guide to Southeast Wisconsin's economy",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbk9scEMwb0NRV3BQaFNZVm1WODJCaW1mVHlKWHFIbHF0OWlxZzR4dVhONjdEVTJJRVY5eDY4U19EZ2djd0VveHVFVU9LQ2daOUFsNEx2cEZzSGlZWEJGR2pxbTJZTGQ0RExLZXpXb3lsejV1QmFRUVd1NHljV1dwV2F0MHdqdlJBOHQ4UkhFaEVJRE01RUhIWWVOc2VWa1lwMlNBS0ttaTRfUQ?oc=5",
-      "published": "Thu, 24 Dec 2026 17:48:00 GMT",
-      "suggestedTitleEn": "Behind the story: ‘Taking control back’: the local communities prepping for climate catastrophe",
+      "title": "The climate crisis is becoming one more thing for teachers to carry",
+      "source": "Bylines Network",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlJiZWpuaXprT1BILW1ILWJxa3lvbEtGYzNpXzZUVWZqVjNucHgwVmpRRTQ4Z21JQ09jSXZERFRJclB0WFZmWGFzTmd6R3pPQU1mM1EyQ0V3TkhKZkROdDlYV2YzTzdmeWhfdXlyRER5SGtwWi1QaFdQSUY3Tm1ZOTlFQnIwNjA4Ynl4Tlh5aExWVkltd3Z6c3l5QUgwU3RCSWlpNy1idVRYaXl4amJj?oc=5",
+      "published": "Fri, 25 Dec 2026 16:42:00 GMT",
+      "suggestedTitleEn": "Behind the story: The climate crisis is becoming one more thing for teachers to carry",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Ferkauf Hosts Record-Breaking Conference, Showcasing YU's Leadership in Psychological Research",
-      "source": "Yeshiva University",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSWZXaHJocUxvNEMtWUxWYzJQZG4xLVdtS3ZBeU9pNFgyRUhsTnJWN1oyM1VYWVpIM2pmNHdIdWdPTFlpMmgtNG9UN3ZEejJFU1gxb0hacjhJQnpIOHZtUlBoakNzMGJDNWUyYjBiWFkxWlF0NGdlT09SU2x2ckpMZ000OUdvMV9UYmtQa3lIZkR3QWhxSEFUT2JJMHhsVUhRUUdYMEJhUnRBRzhObkNRUnlCZw?oc=5",
-      "published": "Wed, 23 Dec 2026 21:53:40 GMT",
-      "suggestedTitleEn": "Behind the story: Ferkauf Hosts Record-Breaking Conference, Showcasing YU's Leadership in Psychological Research",
+      "title": "When a malfunctioning robot begs not to be reset, ancient social instincts collide with modern tech, new psychology research suggests",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUlZLT3ZOMFZCR0txdmtEeEl1ZGNxYUlMQkVRSEhNbzU0ZHoycEdubHdIMEZ5NnZ1RVhEeHh6N01GT3dJUXlaTjZqQkFlVDJ5TDFHNkU4SUl3R05RSVB5bVhQRGxOMHJRcHNQcFFCa2pBRk5UN0k4WFFBczlkZkloN0hYaTdyZWhURmRwWTI3bkU3SmRhMHhkNGFTSVNtbFhxbHB6RlBIc3p5cVFrdFVVVmFkNEpDUlVNLVBsOFJhZ2hQQ2U3amExeW9EcXZBUWpfQUNqaGdoSVc4U3BEcjdNeXBBbFU2bTllRFJVdQ?oc=5",
+      "published": "Fri, 25 Dec 2026 17:16:27 GMT",
+      "suggestedTitleEn": "Behind the story: When a malfunctioning robot begs not to be reset, ancient social instincts collide with modern tech, new psychology research suggests",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Arts outlook in 2027: after the avant-garde comes the algorithm",
-      "source": "SWI swissinfo.ch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcG5PY1RHTmMwSTFSeVZpVjdnTUd3SjJPMnN6Q21XUmpuN2d1X0l2WVJGR2lHS01mR0x0WmQ0c1BEaHZFcHZ5b3BEZGN6RGh5MVd0M1Y5eGhEbHg5ZXlxSklGWWdoZnlLaDZ5c0lGeDdobGxTQTFIVVBKWXk5aVNSbUFhdU5ZTjhlNE1jVGZrWUZPY20tNUdKZ1ZvWmFJcmU0Mm13bmZR?oc=5",
-      "published": "Fri, 25 Dec 2026 08:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Arts outlook in 2027: after the avant-garde comes the algorithm",
+      "title": "8 Films That Put Art in the Spotlight in 2026",
+      "source": "Artnet News",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQzZvbmQyUzY1N0RYS2kzamtGVGFVWlh0ZU5kYnBnc1hPREhrTmxXbHZRV1BiWVVtblNQeGI2MkdKdTA0SXJtLUloV21IdlVCNzdMcXFfNDQ5dFRzb0VacDVGa3c2UlVjRXRPdlhZS2dNbkhKcUlYNjQ5MnU0Q2JvcUdn0gGKAUFVX3lxTE5BZUtWV1lTMnVXQWZUTGVDdm1hUDNXXzJJM0xidnE4b1UwWVZFT2hxaVZ1VUw5a0pmTzhEWWJCSlItQVBGVDFBVzI5THZFNEpSZEtsUVZkWnZLSWVudlZWYmNDNzVrWW9ITzNJVmtrRTJLM3ZHa1JpcUVzY2NWY1NfblRmSWtBcVhrdw?oc=5",
+      "published": "Fri, 25 Dec 2026 12:23:41 GMT",
+      "suggestedTitleEn": "Behind the story: 8 Films That Put Art in the Spotlight in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Shroud of Turin draws Miami Catholics deeper into their faith",
-      "source": "Archdiocese of Miami",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBrMEhZUENvNGhiVGZVa0RfZzRpVEVUUTVlS0c0SkpEQjJXSXl4N1ltUmE2eTFlcDJQUE5aMnpYdktGQ013dENTVXFPX3p6RTdkTEdJUVZPVno2amQxc3RXZURrZnVqdnB1TTNJZUJDVHo3SzBVc3NkYnJ1WVU?oc=5",
-      "published": "Wed, 23 Dec 2026 21:39:02 GMT",
-      "suggestedTitleEn": "Behind the story: Shroud of Turin draws Miami Catholics deeper into their faith",
+      "title": "Dec. 24: Mecosta County community calendar",
+      "source": "Midland Daily News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3IyQ29EdmVPWW1sRVdybVBFYVNQUENlWmpFY0FNQWRra0s5S2p2X0hFMTlEYl92bUhPdzh6Q0FWQlJlTENUMlBzakZGb0lKd04zQ1pib29HSHlhbHdoS1BwdEFtajYzbTUxU0hObU1HYWhjWThpNG9MWHVVMlUwbTJLc3ZTUDhhS0duVE84ZmZsRGNBQU5SSw?oc=5",
+      "published": "Thu, 24 Dec 2026 10:06:19 GMT",
+      "suggestedTitleEn": "Behind the story: Dec. 24: Mecosta County community calendar",
       "suggestedTitleAr": ""
     },
     {
@@ -235,8 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/economy: HTTP Error 429: Too Many Requests",
-    "en/history: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
