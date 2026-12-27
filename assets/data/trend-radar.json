@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-26T21:49:37.868152+00:00",
+  "updatedAt": "2026-12-27T05:45:29.376301+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\"",
+      "title": "هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWjlMSEJaNm1wblJvVXl2Z0JzVzNWM25OZkt0T2JKcUlSWmpMZms2OUdKVDVkeS02dlJha1FBeW9hNjBrWHhxa3h2RF8wR2FhYlFTRVBzRmQxTUpQWDFkMkprcjloME14cWEyZFhTYVp4T0E4Z1lHekJ3RjZ3bjByRFJGVzluUm13YkxSMmFpbUswN3ZLVk9aTnc2WktvdEQtcUJwbmtmM1kwQ0EycG1CVm5zUEk0MzcyTjdadFN4V19FYTBPalZIV1FNckJIYTJXRlhZYVpuam96Tnc2R0FQdFFnRzByWWl4d0t3OGY1R2ZZblNiNWctbUU3MnlRb21UWk1RcHZ0czJ3M1hINHg3cW54RDNaei1iY2dTZmlCeUFXY3o5QTJLVkk1UmR6VW9MU09PRllhNlBJYVJjaHJOOFc4TS1IYWZTZ3VMNV9fODdGbTJIWks0VThSdFk?oc=5",
-      "published": "Mon, 21 Dec 2026 19:07:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQenJ0UlNvRGU3VDlkMzRYZjl6NUZ5UzM2aWtsWklmQkpGdGEtczVlQ2ZKTnNCY09qVEZxbmpWUk1oMnJvWjNrWHN4T0xudjJ6bEhfYTY5clhSMVB6X3AwTkpiYkpLMkYwZ2pkVldvbkxJTGg4NkZFeUVVY2JWaUtEdjF4a1R5UFFDY3lSWjZWSXhrN1NOX0g0R29jcFdmSmpod0RXTXlwUVBBTGVVcF9DaXJVRlFfRlZ0WmJ4b1QzQllFblJGZmdEcU5KQTE4UFVjWkpFZjFmRTFqcXQ2UHBqa29qWEVZQVJ3TUxuOTI4cjZIQkI3bjZpQTl0TGZ3Tmh1RjJqUkJXdmg5cGFUUnNkWjY1a0VCdmlMM0txY01CM1ZsRllXRG9XaE1MLV9DNXJ6ZXkzMzlLVUt1QQ?oc=5",
+      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\""
+      "suggestedTitleAr": "خلف الخبر: هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟"
     },
     {
       "category": "economy",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز وصية محمد منير.. ماذا ترك الكنج؟",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tN0IzWks0SUFpVXdxUGJpNEJmR3RmMlcwS1M5R1hRbDVjNW1HUkdUd0lCWlNnRlN2OXVCaGcycTJWS2tZUGM3Vk1WZU9xYldWMDhDONIBVEFVX3lxTE0zSjRnc1dSajZtZ3pKTWxVZGYxenpGNzNnVVZLX0FMZXloaHBwQ0lEbDJ6UWkyUndfWkhrajJqZmg1WXd3UTV3T2E3WHlPQml5dWVsdg?oc=5",
-      "published": "Wed, 23 Dec 2026 03:09:00 GMT",
+      "title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQW5DS195aU9KTXFaU3l5YlJ5ZThPeUJuSHR3d2NoUG95S3hoUmN2eUFLR2lBWmVYcXRTWHRyR19CMk4temZyM0FRYTU1RkZkNzVlNFNSOFQwZHFOVGlNc3B6R01GZHRwam9UcmZ1V2ZTZFhqOGxrX21LLXExclRIck9jR3lRMVlLbzdMNjlEXzVTZm9RXzRGdGhreVB4bmZzel84ekdtOW1xRzhfYlUzWVdhUUtlVUJlWGFFSmhXZDIyTlZvRE1BeEtOelBLYXBNYnN4ekRSVTVkWWpyUmFuNy1jMlp5b2hLTTV2WjVRNUNlelZxWWJnNVRKM1VKWFdrYjRKbGZsa0NNQkNvaE1rYS1YVFdpdlFkQkxjY0pnel9TT3M1RC1iUVN2VFZKbEJ0N1kzMmdrakVGS29XUGZaZVowYw?oc=5",
+      "published": "Sun, 20 Dec 2026 12:29:28 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز وصية محمد منير.. ماذا ترك الكنج؟"
+      "suggestedTitleAr": "خلف الخبر: لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Israel's new leader warns against incitement as latest anti-government protest turns violent",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX0N6aXhFREdUT0VYb0Fpajh3aWlMUUFKOVZIRUNOUkVxbTVUVmlwa3ZhRjduUXZfLVU3LXk3Z0FoZm5scjhtUlJwbkZVaDA5engyaHJNNnFybDdIMTMtUGJrS3FRT1FodEJhdTFQRFBVYW5yb0lOSXUxR29EaHRkSjhFZXpTR21sYUNJQ3dWcHc4RVFBTlUxbHVxbk5NNXZNdEJYU3g0dTBMdFdBcVFCaU55b3N5UW1xcG84VVB3?oc=5",
-      "published": "Sat, 26 Dec 2026 21:25:00 GMT",
-      "suggestedTitleEn": "Behind the story: Israel's new leader warns against incitement as latest anti-government protest turns violent",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
+      "published": "Sun, 27 Dec 2026 00:02:46 GMT",
+      "suggestedTitleEn": "Behind the story: Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Three Royal Sarcophagi of Ramses II's Son and Queen Unearthed in a Sealed Saqqara Shaft",
-      "source": "Ancient Origins",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ1M3MUMycXRWUmVCU3pFTHlrQ3RPSzREc09OVG1zc1hpWlV5c3FuS21vb2Z2dEFxelVtVnhpczJjV29lU0t0S1U0bEtDUl9WWEk5NUZLc1J1MmNlOXJnbF9YaFM1S2JkOURRUDlQenhyT1dna0lIdDNiQS1sYkhFdkdGS0pOZXZLZy1yNkFGSy13VHdSQjhRdndHX1JwTVBWOXdzeWRBeEtQVkxpM0VtbXMya2FPX2dfeF9ma0JWUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 19:34:24 GMT",
-      "suggestedTitleEn": "Behind the story: Three Royal Sarcophagi of Ramses II's Son and Queen Unearthed in a Sealed Saqqara Shaft",
+      "title": "An archaeologist on a San Francisco construction site uncovered a staircase under Van Ness Avenue. It led down to a basement sealed since the 1906 earthquake",
+      "source": "Futura, le média qui explore le monde",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMXg2M3BxSWxaaVpVSUg4RGVpUVNOM2h3Y2lHSFJZLXlNN2FMRFNid3BHWGRnUGV1eFhVbDIxQi1EWG9tYUZXVF8xYkNCekhmN0xZeHdJYWNpNzhUMVFINFFRU2NKdVBpbmpFRkRXQnAzcTFPMFhPZmd0NnlRM2k3d24tY1ZQb19DTmo1S2NrVUFoVnRtZ3cwQkxiOUE2UnVPaGdsWUE1SXI3Tk5FZF9RanhobzRmeE91dXlKYXMta09XY0ZXOG1nMDE1ODVvUFUyT1l3MFJCTnpCN3p5VzAwdFhTMHNZRlNxMWsweFRtZEdhMjdvUm0yVWc5Y29FQ2lWLTdRZTk2OHpuVEdBaDM2TWJLOHV6MGhSbk16QkgxSnVEcHotOXFNM3JPTQ?oc=5",
+      "published": "Sat, 26 Dec 2026 12:36:01 GMT",
+      "suggestedTitleEn": "Behind the story: An archaeologist on a San Francisco construction site uncovered a staircase under Van Ness Avenue. It led down to a basement sealed since the 1906 earthquake",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Oxford researchers uncover how brain protein pairs influence severe depression",
-      "source": "News-Medical",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0U5VVhocXRuSnJfOFkzR2xpM1dGakVJV20zNlZVaWJURGU0T2RoSUJfTzNOdmZFUThqY2w5YnpCS1JGUE4zU2lJdFRqQnJoSC1peTBWNWQ4eS1QTjY4TDRwaXhwTnlzZlUwMVN2Q0plcUZueEw4WWgyeFdzM2dNVlY2S2t2Zk5jeEZENjhWOTJCc2ltQlo2VVpSNnRvY2QtYlV2NjdxNW5KaFhCS1FDRll2bk9ldWdiNE51R3lHT1N2a1ZG?oc=5",
-      "published": "Sat, 26 Dec 2026 12:51:00 GMT",
-      "suggestedTitleEn": "Behind the story: Oxford researchers uncover how brain protein pairs influence severe depression",
+      "title": "Autism’s many genetic causes may share a surprising biological connection",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1Z1dSNzhkVTIzREJaUG00QlpIZ3pyS1FnY29jSGZHM1ZmT1JEU2lRVVR1YVBIWW00c3NOS1JaVDJkZFkzeTNud1R0S0tqamw4bndKclI4ZmJzOWlvS1M0T1JQTThmLVdMbXp6VDBoYw?oc=5",
+      "published": "Sun, 27 Dec 2026 00:47:06 GMT",
+      "suggestedTitleEn": "Behind the story: Autism’s many genetic causes may share a surprising biological connection",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "America’s aging population is becoming a major concern for economic forecasters",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSW5TUnFpMUE2cDIxaVg4bFM4ck1ITGtqa2xTX3BUMk9wbnl6QWd3dExONllMT3VjUmhlZkI4YWJDVFNrbkYtblB0Ym5PYkhiYUpCaEhjRGRBVTlfR0FISzZxRDQwUUZ6ZWFLOTdiczZqZ0tuUTBBand5S1JjV25wMXE4TmJHZWdwd0F1WGpycm1mWXVIYVh6Uk55UQ?oc=5",
-      "published": "Sat, 26 Dec 2026 10:15:00 GMT",
-      "suggestedTitleEn": "Behind the story: America’s aging population is becoming a major concern for economic forecasters",
+      "title": "Patty Cannon joins Delaware Prosperity Partnership to lead economic development initiatives",
+      "source": "Delaware LIVE News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUwxRDJGZGRxcjJwMUZ1emxpMlU5SDlIWG1wbkdxNWxZZnp0bFhGM1V2dVFhRWpNX01RNExVVXZQMmVJQ29zUkhEYlM3Ump3X2dqQWhCRUhzZmpMSG9PbEZHa2g4aW9QV0drSThPTTNBcVJBdUJ6T0lXQUNxdXVKTzN3bmlJLVB1Y2N0V2d1NkZSMXptRjlkWUp4dW5HanFXOS1zV2JXQzBEQThTeDlTZWplQjhrVW54?oc=5",
+      "published": "Sat, 26 Dec 2026 17:49:32 GMT",
+      "suggestedTitleEn": "Behind the story: Patty Cannon joins Delaware Prosperity Partnership to lead economic development initiatives",
       "suggestedTitleAr": ""
     },
     {
@@ -206,7 +206,7 @@
       "title": "The Power of Gratitude",
       "source": "Psychology Today",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeS1mVjNEbVFNMVhSSVJwbTJvYkhGSTMtbGFPdHJMS1RNZGdvbDBmT1RJdTh6azlOTUtGS3ZxVlpGR2dNcHhEVTZCY0FqRFRicVZKQldCYWp0eGszTXBwelFjcUo0eHIyanFTNkpvb016VllaWmFMUWNxMnBGN0NBaV9BWFhud3RoSUEw?oc=5",
-      "published": "Sat, 26 Dec 2026 18:16:31 GMT",
+      "published": "Sat, 26 Dec 2026 23:19:40 GMT",
       "suggestedTitleEn": "Behind the story: The Power of Gratitude",
       "suggestedTitleAr": ""
     },
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Carthage College Soviet Art Symposium: Jan. 12 to 14, 2027",
-      "source": "Kenosha.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnFBbzQ4R29QNDZpTTBUSnJ6dlhEM0c0ZU51amZmbTVUMHJyVlBpemZVREVJeWdQbHpyc3hFY1RielFnTEc1NHIxLVdrWmxET0pIakg0Q0l6TkFrWllxMnMxWTc0Zlh2c21OaVlSZDlXdkF4ZzhReHZ0NUNtVUdwTGIyVl8xNmJvZGFNQmxGTkR3UHpKUjBXcXhBUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 15:00:53 GMT",
-      "suggestedTitleEn": "Behind the story: Carthage College Soviet Art Symposium: Jan. 12 to 14, 2027",
+      "title": "A documentary double feature as natural as salt and pepper",
+      "source": "Sacramento News & Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2RhYVVXX2N4TWZKeW5qUTkyMW9EcV9PWXZ1NFZHSlZ0NXEySGxzajduRnd5VF8tOWI4TUhfWnFicXFIMU1tV1d5R28tQjlPVlZUR3Atc3pWY2ZUdXdYNEZJTHBZbGw0Y2hGa0s3b1hZODJoOS1IVnd3eHotUTBxR1BZSTV1UXNTN3VRbjhRSW9HUUNjLWNpZ2R2MldVTFhySmhseTBnLVhQaGtvdUFFS0Ztdw?oc=5",
+      "published": "Sat, 26 Dec 2026 23:41:26 GMT",
+      "suggestedTitleEn": "Behind the story: A documentary double feature as natural as salt and pepper",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The 10 Best Thrillers in the History of Cinema, Ranked",
+      "title": "5 Netflix Mystery Miniseries You Can Watch in One Sitting",
       "source": "Collider",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSRzNBTUFzZXFfVUZOTlhuNmVkMGpUb2J3Zm9BMklBbHBrci1qMndMSDFjYWhRcnBvZWxsRHAwbFlNRjhNY3ZNOVZKOGVSVGNNbUVuag?oc=5",
-      "published": "Sat, 26 Dec 2026 12:47:12 GMT",
-      "suggestedTitleEn": "Behind the story: The 10 Best Thrillers in the History of Cinema, Ranked",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NGoxU1dCazQyQ1NLbTMwUlhUakUydzBuak5YNkxzVnFkTFpDcF8tdDl6cHVKQXhyTFNBNlp5V1VwMi12dDB0bUpLcEhvN0N3Ym1hOTVFdHZ2QTZILTRLWFNOU0FtOXVnbWpMMHZ1ZHlxWnlU?oc=5",
+      "published": "Sat, 26 Dec 2026 18:04:12 GMT",
+      "suggestedTitleEn": "Behind the story: 5 Netflix Mystery Miniseries You Can Watch in One Sitting",
       "suggestedTitleAr": ""
     },
     {
