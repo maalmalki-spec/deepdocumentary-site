@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 9
   },
-  "updatedAt": "2026-12-27T13:16:41.791504+00:00",
+  "updatedAt": "2026-12-27T22:15:58.942626+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "كشف أثري استثنائي في مصر.. اكتشاف 3 توابيت لأحد أبناء رمسيس الثاني ووالدته",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPem1xS2JsV2J1cHBURmtMRzA5d1FZMVdsandKVVlQTnZTSGh0Ty1zREd0VHBUS2ZnMlI0cVVjV2dVX2R6LWFLaHRaaFJ1RmkwS2dGRXZmTk5hVHFNVWdxbEdWZ2Zna21TUlpYa3pkNzFDSE51WWN5Yl9xVjhYcDdHX25sMmtQcFk5dDNnMkx5UkF3REdjUjNoNEJaeE5lV2lueUhQRFRxOWhkVlFyNkp3UmZPU2pLTmI0S0NJM1ZuSEU4MWdSbzY4?oc=5",
-      "published": "Tue, 22 Dec 2026 08:49:31 GMT",
+      "title": "الكشف عن تجمع سكني كبير يعود لعصور ما قبل التاريخ بمصر",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiiARBVV95cUxORm0yeURrdkdkaVp2SmozZ015T1lzSnNHWWRRbjJQTTBPRGpldWxpWmZ4eHREcG9mREd6b3czMXFMaHZyVkVqU3JlVFhhNlpQTWJEMjhTRUNsTHhWZnAzWmRwZEo0TTA1S2tRNmYtZGctTEFkc0U2Nmgwc01zWUxXTTMyVTlMbjdQQjVaUEFoQUJ1bkpJY1ExazBmcnktT0RpRUJxYVNPYlpLNnBGY2NhQWN1aGJBZlNlaGx5SVVmenhUN0FTemlFd25EZHRRRWEwQ2J6bW5SSlBDekV1OTlPXzhIdl9XTEJBbnBJcXhZNGp6NUtaVkdGc0NISjV1Z2hVWmF1cVhGOEpjYmxBRlFqNUZiMXJNV01QVDFmbWhRNW9yWDdDVHk3RlFDTHFmbGNBZUl6MVg3Ym9TVkxIRDlhVUZpdG9PTTJqdkE5YU9FNDFJaGFPVTNBTGVkS0ZsN1hQTHhZNS1PeVpkdnM1bzJHQkFlU2FOcTlhRVlrd3g5UG1wZmN3MkxESjZRWV9iQ0Jmb2ZLOHV1RUlsdm1RU0d2ZVY5S2FXbm05R0FqZnd0MmxMdGhrVVNSSUllcDY4LU00eEp1Skc1eWZFcTR0dXZranlxM3R5eWMyMHVEVVZxd0dkWXdpS2xoRjREXzc5R1h4cFBBU2l4Vk9CV2lvWm9acGppdHcyUnZF?oc=5",
+      "published": "Sun, 27 Dec 2026 17:15:10 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: كشف أثري استثنائي في مصر.. اكتشاف 3 توابيت لأحد أبناء رمسيس الثاني ووالدته"
+      "suggestedTitleAr": "خلف الخبر: الكشف عن تجمع سكني كبير يعود لعصور ما قبل التاريخ بمصر"
     },
     {
       "category": "science",
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟",
+      "title": "دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\"",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQenJ0UlNvRGU3VDlkMzRYZjl6NUZ5UzM2aWtsWklmQkpGdGEtczVlQ2ZKTnNCY09qVEZxbmpWUk1oMnJvWjNrWHN4T0xudjJ6bEhfYTY5clhSMVB6X3AwTkpiYkpLMkYwZ2pkVldvbkxJTGg4NkZFeUVVY2JWaUtEdjF4a1R5UFFDY3lSWjZWSXhrN1NOX0g0R29jcFdmSmpod0RXTXlwUVBBTGVVcF9DaXJVRlFfRlZ0WmJ4b1QzQllFblJGZmdEcU5KQTE4UFVjWkpFZjFmRTFqcXQ2UHBqa29qWEVZQVJ3TUxuOTI4cjZIQkI3bjZpQTl0TGZ3Tmh1RjJqUkJXdmg5cGFUUnNkWjY1a0VCdmlMM0txY01CM1ZsRllXRG9XaE1MLV9DNXJ6ZXkzMzlLVUt1QQ?oc=5",
-      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWjlMSEJaNm1wblJvVXl2Z0JzVzNWM25OZkt0T2JKcUlSWmpMZms2OUdKVDVkeS02dlJha1FBeW9hNjBrWHhxa3h2RF8wR2FhYlFTRVBzRmQxTUpQWDFkMkprcjloME14cWEyZFhTYVp4T0E4Z1lHekJ3RjZ3bjByRFJGVzluUm13YkxSMmFpbUswN3ZLVk9aTnc2WktvdEQtcUJwbmtmM1kwQ0EycG1CVm5zUEk0MzcyTjdadFN4V19FYTBPalZIV1FNckJIYTJXRlhZYVpuam96Tnc2R0FQdFFnRzByWWl4d0t3OGY1R2ZZblNiNWctbUU3MnlRb21UWk1RcHZ0czJ3M1hINHg3cW54RDNaei1iY2dTZmlCeUFXY3o5QTJLVkk1UmR6VW9MU09PRllhNlBJYVJjaHJOOFc4TS1IYWZTZ3VMNV9fODdGbTJIWks0VThSdFk?oc=5",
+      "published": "Mon, 21 Dec 2026 19:07:15 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟"
+      "suggestedTitleAr": "خلف الخبر: دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\""
     },
     {
       "category": "economy",
@@ -71,24 +71,24 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "البيئة في فكر الأمير محمد بن سلمان (64)",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOVlVyODJvdEFnaXRnVkkwMXp1NXZpZkdhaTdPYnVncWYwa0h3M1JJaHJYQU5aLTlOYnVjMnh0Tmg2QVBMMXE5d0I0Q3l5cGFfSGZsUWZYbUhKSWlSV21kSXR6c0c0QXhrZE5OV1R1RUZiNTRneG9MOWFrNTQ2S1BmanlrQXN2YlZXVnJvdEMtRmpvSFkyUVZxdWZjYll6TVdJWGNpOExiU010eVNJdS1aQXkySkRPTHdlNHhWbjFDc29UNlVhYnZvZFA5cUVVUVBpZWVCLUo4bDA3VkdiUnNjczBzN1JQZ0hSTHExZzNJWGlvS2FWTEJQWTBaODJubl95Vi1XY2syRFo5TGVxNXZOUG4weUdFNi15RkdSc2J6RzkwOGp0UFY4cVpURm56dmZESGJYLWd0ZGxYc2EyRmk1RTF1NE9CVXfSAcwCQVVfeXFMTS1Ma1NleTlxTU9DVzdha19mUE5GTnEzTkZ3NUNaUnFfVVd0OVk5V1NETGdHckowV0YzNzRLaHlTcU04SHVxTDN2V0dzRXRob0hZQklORXdWUkczMlVPN0JQeWZLWG8yM1lwY0ROSVZhVFlwcEFaSzFjNllaemVQejZrY29od0dJU0ExZTh0bGFNRHgtRHl6R1ZMOFV2d0h6R2J4RXpyZTNIcXBFYk92REJ5M2FmYTNLSmJ1VXcwOFFPZkR0bTJaWGRtTzFsYmV6RTdpUGF5dWlGQUgyR3JKVnZsLUN1SHMxVFU2b056eVZkckdCQmNJc21ySlUzRlU5dkhVc0xVclRzamxaSDdCN3FKeUdEMWNQNXgzbm9UMjFZd2NFcV9GaXEzU1V1bzdPMEdWX2ZvUC1LQ2NNaVY1czRid1lxNjFVVWRuanI?oc=5",
-      "published": "Mon, 21 Dec 2026 07:55:00 GMT",
+      "title": "بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NMU82eWltbUFyV1FTRXR4a1dRSDJ0TGlWeThPQ090VDZrQ05EdjZ5OEJJRzRCVFFHNXlxQmNIWmh2OFc4V1E?oc=5",
+      "published": "Sat, 26 Dec 2026 10:30:33 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: البيئة في فكر الأمير محمد بن سلمان (64)"
+      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته"
     },
     {
       "category": "society",
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "arab",
-      "title": "\"حوربت بابنتي\".. حكايات من قلب الخيام ترصد تحولات المجتمع الغزّي",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOVjdOX2FvMW5Ja29oRW5NZDE0N0lmSmlweGp2ZDByTUJ0WHZIVk9MWmlqRmxqR1hOdjhCdGlMY0RsdjZtU2Q1b2szWFBEMmxjMUc1MkpCdGNvVXcyNjRBZG1zOEhMcVVFTlh5cEoyTHR3SjFvQVduUjAxbVFtUFhnRWNlNzVVMEMtTVp1SWprQi1FNVZ3M3ZoWVdiaW00d1h5cTFrYmdOSTd0MWp1OWZOT3ZkYWNkeUR3Unphb20xcDBwX2dzeVdUdEZJS0lISUkyc2tqREN4WEZZTjRtQzVpSDd3MEE3Q21yZGUzR2NhUmlSSV82T2RJVVJxR3VDRjdJWm82V2VOdURxTy1JRHN5LTBWNUxKV2d2Ti1tUGhZWjROeF9USnRGZVFiWVJWSjlKZkFycXN2RmxVMVhIYlAtQlgyWnNVczUyVkE?oc=5",
-      "published": "Tue, 22 Dec 2026 07:32:18 GMT",
+      "title": "السودان يصنف إثيوبيا دولةً معتديةً ويطالب المجتمع الدولي بمواجهة العدوان",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNUloRmoweTZoUWpYUXpwOEx3Z1czNE1fRkYyelRVdVhxSVZiT1VvaXptaU9BM08xb1J5TEx1WXlnQ2RZU0ptUkRGRFNXMXkxVnJoSExR0gFUQVVfeXFMT21pdjF3T01jamNUM2N6Q25jMUhHQlA3NnFTSE5kbV9lSWtlZWltM2l5bGJRSVdGZGZGUVJadkRmQmVPcXdQNXVqbXJQa1M4YjZUaWFt?oc=5",
+      "published": "Sun, 27 Dec 2026 16:20:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: \"حوربت بابنتي\".. حكايات من قلب الخيام ترصد تحولات المجتمع الغزّي"
+      "suggestedTitleAr": "خلف الخبر: السودان يصنف إثيوبيا دولةً معتديةً ويطالب المجتمع الدولي بمواجهة العدوان"
     },
     {
       "category": "culture",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز شتوي استمر ثلاثة عقود.. ماذا كشف تشريح دماغ امرأة هولندية؟",
+      "title": "لغز وصية محمد منير.. ماذا ترك الكنج؟",
       "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44eGhNSnRhYW5RLWxuOUl3TWVJVUhqWjhyQ042cEN0NWVUdk9ON3FZdGU5a2o2SmZPbXRsUmJId3hiRWFsenp1YXJGcGVGREMxdE5tMNIBVEFVX3lxTE5Qb2JBMWNTMHVtRmdEclJHcmZmamF1YjcxbW1hc3N6MjE2Z3VRcExOQlpnQWxGNm1qOEVkUW1SaUdITXI3NkYwNkRDMnNTbWlFanFuNw?oc=5",
-      "published": "Sun, 27 Dec 2026 00:06:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tN0IzWks0SUFpVXdxUGJpNEJmR3RmMlcwS1M5R1hRbDVjNW1HUkdUd0lCWlNnRlN2OXVCaGcycTJWS2tZUGM3Vk1WZU9xYldWMDhDONIBVEFVX3lxTE0zSjRnc1dSajZtZ3pKTWxVZGYxenpGNzNnVVZLX0FMZXloaHBwQ0lEbDJ6UWkyUndfWkhrajJqZmg1WXd3UTV3T2E3WHlPQml5dWVsdg?oc=5",
+      "published": "Wed, 23 Dec 2026 03:09:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز شتوي استمر ثلاثة عقود.. ماذا كشف تشريح دماغ امرأة هولندية؟"
+      "suggestedTitleAr": "خلف الخبر: لغز وصية محمد منير.. ماذا ترك الكنج؟"
     },
     {
       "category": "space",
@@ -131,23 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "How Ukraine Is Fighting Russia Around the World",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
-      "published": "Sun, 27 Dec 2026 10:00:59 GMT",
-      "suggestedTitleEn": "Behind the story: How Ukraine Is Fighting Russia Around the World",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "history",
-      "categoryAr": "التاريخ والآثار",
-      "categoryEn": "History & archaeology",
-      "region": "global",
-      "title": "Archaeologists excavating a 17th-century English settlement in Newfoundland discovered 7 Indigenous wampu",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNa2xPXzIxV1g1MGNMMUY2SldhLU5hcXZFS1kyNU4tWlhyc1cxSFUyYlpwWUEtMnlwTWNWeEJjY0hVNHJYOG1LUVJMNDZuVm9CaVNIdVlJTXpjRGVHUWV1bDlZTGhKMHlncTlTLUNWQVp2VGtERjNHNkJ2NHpSak5FeU43VDRLVF9vNkZMdTBPMExzRU56OTJHU3hLOGJpVFFMTm9PTVBONmQtUHduWDJnanpaSzBhXzM2MHBVVjM5WG5RS19ic2Itdi1iUlhnRGItSHdRT2pOaGZ1Z0hodENCNXVvcEYyaTVZWDZQZ1lQQ0ZTb1lUeXhmSWhrLXhobVFHNHcxLVlhbVZyT215c0hpdU9wekpUbWxINmc0al84eEdObk1YdlpFQVBLMWk1cGtZV3lkUmM3dENzTUJhZGozb2F1bzN0RklTYVNZaUpGX2Z3VzE5cFNNT1lybm14SU56T0JHWXBTd0lVSjdqNFBGSXFYT0dBYXppWjJ4Q9IBggNBVV95cUxOSFJqV0ZzZXVWaUlIWU9nZTFfel96TEw4MDZlQ0o1TW4xdWlDUGRTSnJhZGNjczh3MWtndUx6RlRwWXMtc3IweFlpZUY1LVAxMzJsdnZNbnE3Z0ZnUFFRWjhsX0w1UVZJOThucVpSSDc0WWJRempRUU5MN2t1MWVtcS1BOU1nS1NKaXc0eWV2Q2JQRF9VY2ZRNlh1T2hLZDRKQno4MGp6YzRFU291RkhkUlVpQUNNdjJQSEVHSU9SWkstZXhrZGVhWmpiNXNMX3dpMjNyVTZNb0kxUzU1WEpTR0JHNVRFQVVsbG9Gd2x1R3NKWk9vSWhSTGNTRTlsZUNOTk9iejRaYS1Bc3dRZjFJSWZkWFZwVFF6Y3UyNXhQZDhDbVV5dFhJUGQzNGVwY0s4X3BzUXg5Q0tiS0dETTVmRE1IQjAzRXNhNVg0cHc1anJJRmFudjBSUVJXV1k3NGRWakx6R09BbWw4RjQzTXo4cU01azliUUJldjJIZXRnUXJfdw?oc=5",
-      "published": "Sun, 27 Dec 2026 10:30:00 GMT",
-      "suggestedTitleEn": "Behind the story: Archaeologists excavating a 17th-century English settlement in Newfoundland discovered 7 Indigenous wampu",
+      "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5HbU5KMU1BVG12WXE3ZFVldVZqN09VVy1SN05oNVphMm12dWI0QzZqNzRnMENrRVNNdDNzdkQ2dVJwSm1HQW54bWFNUUdubWYtb21Ma3EwbXhSTS1ZZERLbnVSN2RDMHR4OVF0NXQybG1zY1lwcmxmOWYtNXE2UmJLeHRnYkUyZXAwRlZXaG1nejI4eTY4LWJEcmViTFM3NWl2dTRsS1dNQTBZcHhuNjJWXzhFTm45SUcwUDVfWlJfNGht?oc=5",
+      "published": "Sun, 27 Dec 2026 19:29:30 GMT",
+      "suggestedTitleEn": "Behind the story: Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +143,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Blocking just one protein supercharges the immune system against cancer",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5",
-      "published": "Sun, 27 Dec 2026 11:05:04 GMT",
-      "suggestedTitleEn": "Behind the story: Blocking just one protein supercharges the immune system against cancer",
+      "title": "The Medical Discoveries That Defined 2026: What Is Proven And What Is Not",
+      "source": "Dallas Express",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1MxTjFQVXhoZGNuTm5WMElQWU5GSzc5RGVoTDctSnUtYnpPakNCdzhjbHpUTE5OOG1scjh3NDNJRm1xdE5NVEh1cUNOYTRvNFBDTFBXdjg1YlNyazZELWMwaXc1bVlEMVhOa2VGREFtRUFLMWp2eGtPd0tDQmhub3BVSU80XzBCUE1QbjhBd2hneHJzX2ZDaGtHbE4tNjBzeWJtU0xfYmpUQQ?oc=5",
+      "published": "Sun, 27 Dec 2026 15:03:27 GMT",
+      "suggestedTitleEn": "Behind the story: The Medical Discoveries That Defined 2026: What Is Proven And What Is Not",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +155,23 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
-      "published": "Sun, 27 Dec 2026 10:06:14 GMT",
-      "suggestedTitleEn": "Behind the story: Pope Leo XIV warns of AI risks in Christmas Day message",
+      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+      "source": "9News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkMzOUp3ZG1DNk4ycEpGTGdoTzBOUnNoeXNWX0RHeEIwMzctbmUyQ1JQNFZvc3ZGQnJWVXpzMF95WElHSnljaHBqaXBZaWhzWDBIVnJSU3EtSEZOSVlnaFRyd1ZJSGFrZmNXc0tSQWhqY3JKb0hqd0tIQ3Nrc1VzRzFfT2JfTmNqemZuS3JxU3lXWFZiRWxuZjU0R0hxWVJhbDBZcHJsQXlfTEpJRWVtaGZwODUwRGZTQUlhckxDSHVOX0V2cng0cHpuN3RKRTdx?oc=5",
+      "published": "Sun, 27 Dec 2026 19:45:00 GMT",
+      "suggestedTitleEn": "Behind the story: ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "economy",
+      "categoryAr": "الاقتصاد والأعمال",
+      "categoryEn": "Economy & business",
+      "region": "global",
+      "title": "Meet GAESA, the Cuban military's secretive business empire that controls up to 70% of the economy",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1VRcXBfUHloMDZnc1gybHoyQm94ZG0zRGRfbmNaRkJSa0JFNHpWcUVNMjZjS3FBendEcmpTYUpwVVRrOEx3UUUwelMyY19BWnBfeXotZWF4YXlucURNQmVEMGVkVFdPeDhyVTRUWm14TUcyUDdzSVpmWnpBMUNZWTJXdE93VlJ0LUMtMXc0ZDVMXy1PVm0xbnY4bU5XNkVueTI3UklZVkJKMmNoTk1YT05lcHdVdUsz?oc=5",
+      "published": "Sun, 27 Dec 2026 17:29:00 GMT",
+      "suggestedTitleEn": "Behind the story: Meet GAESA, the Cuban military's secretive business empire that controls up to 70% of the economy",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Climate-Resistant Crops Like Quinoa and Chickpeas Could Help as Climate Change Threatens Major Crops",
-      "source": "Discover Magazine",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1o0STgtTzJxUGo1VDE4Mm45Z1VTMFo1cVN4eUViaWtqdmpLakZGVWxsLUprNk1tS05GVExnZnNya2xEcWYxZnZTeHRmQm9GRm5GY1NaV013UFNfUVRwQnl2RDRTdnQ4TFl4NkpucEUwZGJOUnRRbnNOeHpoSUFyOXoxN1IyUW9YNDRxMmJEdFN2NmRRTDFrQ2hVWlVGU0dzWEVVSWE5R0VYclJJQTV3d29Sdm53MUhPS0lnYkVpVVBjbWN2T0c3aWR2RmFBS1gyMV83Rzdn?oc=5",
-      "published": "Sat, 26 Dec 2026 15:05:46 GMT",
-      "suggestedTitleEn": "Behind the story: Climate-Resistant Crops Like Quinoa and Chickpeas Could Help as Climate Change Threatens Major Crops",
+      "title": "Photo gallery: Felled trees, oceans at risk and invasive species mark climate tragedy in 2026",
+      "source": "East Bay Times",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WbFhNTjA4UEdxSFdSX0NLTkloNTBfSl9jWG5Ic0dyMkJTVUt6eDg2UjZlZWV0TlVtLVVfX0tqUXRlVC1xcHdZNXdPclZUaFF4bnhQWVlJdWNtdXNfVWdZdGxJUUxpVm5peHVCY1BPa2otQ1RIdXVWOG1B?oc=5",
+      "published": "Sun, 27 Dec 2026 15:10:52 GMT",
+      "suggestedTitleEn": "Behind the story: Photo gallery: Felled trees, oceans at risk and invasive species mark climate tragedy in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Study finds a surprising link between how you use your hands and feelings about Donald Trump",
+      "title": "New psychology research finds worrying often feels like \"the real me\" for people with internalizing symptoms",
       "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzdwOHJiWU1Bbld1MHprMHpLaGE4eDBEdmw1WERLNHFZVjFJcXVPU216ajlFMkx3TDNPV0tXdGF3cm5HWV8xLTFsWXpEUTY5c2M4Z1Bjc1JMaVItbzFxS3ZUcXB5c1JQTllmMFlzYnVWMS1pZG43YUVDbmFGTnk2WnBFcVNrTW9Rbi1ZUldGeXJsbXBTRXFDZWVUOC1ZZW5DWmhlRXFjZFBXcDBWYXkzZU5welhRWlVs?oc=5",
-      "published": "Sun, 27 Dec 2026 11:21:49 GMT",
-      "suggestedTitleEn": "Behind the story: Study finds a surprising link between how you use your hands and feelings about Donald Trump",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2NjNVZvSjRWc1lmTm5nMC1wQUlZUDJ2QnQxTjc0Rm0tY3NlMkozSXlfaDAtaVBydXI2dVVIWW51YU5fWDBYenY3azNuVFlqTUlHeHFqUENiX1VraVJXcjJqbEU4WVAzd1NvOE1mZldKaWpMR2I0RXl2akJjQzJQM05ZV0pOYlgxdkZxcDlxUEZ1cGt5cERPWWxaempTelFRSktVMGtuV1BLTG5wZEZ2SjdYQWJJQWIxNEZwd3RRNUlDUFQwOGNobEs0SQ?oc=5",
+      "published": "Sun, 27 Dec 2026 15:16:49 GMT",
+      "suggestedTitleEn": "Behind the story: New psychology research finds worrying often feels like \"the real me\" for people with internalizing symptoms",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "The 10 Best Thrillers in the History of Cinema, Ranked",
-      "source": "Collider",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSRzNBTUFzZXFfVUZOTlhuNmVkMGpUb2J3Zm9BMklBbHBrci1qMndMSDFjYWhRcnBvZWxsRHAwbFlNRjhNY3ZNOVZKOGVSVGNNbUVuag?oc=5",
-      "published": "Sat, 26 Dec 2026 12:47:12 GMT",
-      "suggestedTitleEn": "Behind the story: The 10 Best Thrillers in the History of Cinema, Ranked",
+      "title": "Top Ten True-Crime Books: A Reading Guide to America’s Most Notorious Murders",
+      "source": "USA Herald",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb090VTJncy00Ymg2aG4zd05xQ2dHYzNSVXkzYnRYZUlOTnFEM2hYOWEycnNOMVNGM3ZwekJxMjhWR2xmZXZxMDFqekVZZEgybG1IQjQtalpLT1lheUd4cV96eDlkTFVvRVdtMm5zTzBtMy1QWHh3VGREbmNvR2pTUGNJNGpiM05kcm1idDdxanhyNi1SNDNKeEFBOFdtZEU?oc=5",
+      "published": "Sun, 27 Dec 2026 20:54:24 GMT",
+      "suggestedTitleEn": "Behind the story: Top Ten True-Crime Books: A Reading Guide to America’s Most Notorious Murders",
       "suggestedTitleAr": ""
     },
     {
@@ -227,17 +227,18 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "James Webb spots a monster black hole from the dawn of time",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqSEozZ2RNMWw1WVU3RjhKcDl4azgzdXNqeFZ3SGZPT3JDeUlGSEljdURxZ1F1ZXZJelI5TW5aNlpWbkFJdlk4b003VEFBRERCSnJBOGRUZFkyQTc5MEhDT2Uzb2RmRXN4MkU5RmQxbw?oc=5",
-      "published": "Sat, 26 Dec 2026 10:09:25 GMT",
-      "suggestedTitleEn": "Behind the story: James Webb spots a monster black hole from the dawn of time",
+      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1k4b0pJaGJXZHltcDY5VUI5bTRNZ1ROQ1ZtY1QyNXlXOXFMelBJZnZtcE5SdVpzRWdkUjZmQWo5dENWZWRHTjl1UDc2WVZkZDhQcmE2VmQ5RkMyRm5PV2pJNnR1MjNvSTlMV2YwaGk2ZTVFLWJOcENPN0VuOUJJS3BUbw?oc=5",
+      "published": "Sun, 27 Dec 2026 16:30:24 GMT",
+      "suggestedTitleEn": "Behind the story: On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
       "suggestedTitleAr": ""
     }
   ],
   "errors": [
-    "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/history: HTTP Error 429: Too Many Requests",
-    "en/economy: HTTP Error 429: Too Many Requests"
+    "ar/science: HTTP Error 429: Too Many Requests",
+    "ar/society: HTTP Error 429: Too Many Requests",
+    "ar/space: HTTP Error 429: Too Many Requests",
+    "en/history: HTTP Error 429: Too Many Requests"
   ]
 }
