@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 10
+    "global": 9
   },
-  "updatedAt": "2026-12-27T05:45:29.376301+00:00",
+  "updatedAt": "2026-12-27T13:16:41.791504+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxQU2FwWkEzV0traE9JRFpJTTFlSWlOVnNOODhiN2Z1UU9jSHpiVENLTHNWcXo1dWFMdVRLcGs0WW9JWFE2d09SX2N3ajRnMWRyTUk5Rkc3RnFMZ0tMSWxYRlBUU0dUb2tGdUV4ZE5CSF9TLV9XMjRCYnlGend5MTF2Wl9TNmZnb0V5YnlxQ2M2R1pheHA4V3JtX0s2UVNzbkUtWGc2U2xVOFF4alhHUXNWOVlXUWo2SU40ay1SZVhJR3FVVEhmejJkNXRHY3lCT2NHbUVaWXYwNFVoQnVUQ09EcmxSSXJuTFhJX3lIV09vTjlKalZjUHRxSV9DUWx5NzlKTUpoc2J5OW94WTEtTlFWSnlabENfWmhVQmxVZ0VkMW5kcFdQQm9LYzNtUHVpeklPeFJ4OUJTa0VDamNhYUpDT3gxNGVDd3QtSFZMUUhKUEx0NXIyMGk1N3hVS0xJdlBUZ201RDlLajdDXzNORDBVY2djdjYxZEQySlRoeXc2Vkd5Vk9GYkpxUjlYVzl1U092TFpfdlJIbkp6aC1nRW1HSEtsVW9RNWx4bGlhRFBVdU1pdEM5VENHTm11N0J0bnlrTmxBcEpPY2l3NGpad2dFUUhGUU42djBRVkZhTnVZYXpjVFlrRXh0aS02d0FQSmdwYnJ3VTloVHQ4WEt1d0V6YzRNV01sekZKUVRLa3RNYlZZUFIxZnlrMzJaTk9tVU85ZHMtaThmN1FJNVBvYXNuUzZqcmlaSXY0Q3cxaHZzaXVJV3BkV0V5LXZzQdIB0ARBVV95cUxQQXN3YlNnbEc5UmY0STFqZi1aVjdXQVRIMnJpbGNac096ZFJ0TFkwTE9qR0VTYkVyQkU3azAxUHl5NDAzNkpTVUFmdGplMG5uNmxlc2h5aTBDZ25McU8yQ2l1LVlqeUZZdFhvTkdNbDQteVAtdENKY3NhUmpfOHVKdm9LY29hdVlvcVdpVWZjdHQ4Y1JZbVhEZ2JfUjlpRzJNV002UUd1bFZJMm5jVkRkdUJMYzR0T3lMcENmdkRCUURnU3dvdU92SzF1UjBVVmFPUVltME4xQ2Z6eFlSbjFGWDczM2FxNHRNYTh4aENRbzlqMkZqUDdIZ1Y1NVZIRlhlTGlkVDBOZnBmVWFJR2FyT2IzUjBIWUpRMXBRRDBvRGFYcU13WnVUdjBDbWgwYXkySVNXcllsSVhyNU40eXA5bWM4QnBtZ3BhUDlROU9fenQzd3VSeER2TTZSekRGQUtzNnhCR2UyVWVVVTNHLW1HT3NERVFjT08tM2w5OVBPYkwyQXhVSjdpRjN0c01OTVFzbzFBeVYxa2RIV3pCRFpnZ0RHSE01SGZwelUyaVNvYlIza3EyS245VlZ6UGxtWVhUSVJ6YVZ2eWRWaEpfa1pDUkFXdE41WkdlVU0yMlZKM1NGWXI1aV8yNXBqdE5XQTRMUzRrc01XMjNLOGRSZ01SSXpUSktOWkx1enpscmdwV2JheTZQMnZWSjBuYWhwS0FYMWQ5cnlydW9sdThPTnZWSWtoTXZxNEVSVFdFLXptcVVac3FrOWh2UHQxemFRcE5C?oc=5",
-      "published": "Sun, 20 Dec 2026 10:02:00 GMT",
+      "title": "كشف أثري استثنائي في مصر.. اكتشاف 3 توابيت لأحد أبناء رمسيس الثاني ووالدته",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPem1xS2JsV2J1cHBURmtMRzA5d1FZMVdsandKVVlQTnZTSGh0Ty1zREd0VHBUS2ZnMlI0cVVjV2dVX2R6LWFLaHRaaFJ1RmkwS2dGRXZmTk5hVHFNVWdxbEdWZ2Zna21TUlpYa3pkNzFDSE51WWN5Yl9xVjhYcDdHX25sMmtQcFk5dDNnMkx5UkF3REdjUjNoNEJaeE5lV2lueUhQRFRxOWhkVlFyNkp3UmZPU2pLTmI0S0NJM1ZuSEU4MWdSbzY4?oc=5",
+      "published": "Tue, 22 Dec 2026 08:49:31 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: كنوز فرعونية تخرج إلى النور.. اكتشاف أثري جديد يثير الاهتمام في سقارة"
+      "suggestedTitleAr": "خلف الخبر: كشف أثري استثنائي في مصر.. اكتشاف 3 توابيت لأحد أبناء رمسيس الثاني ووالدته"
     },
     {
       "category": "science",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNQW5DS195aU9KTXFaU3l5YlJ5ZThPeUJuSHR3d2NoUG95S3hoUmN2eUFLR2lBWmVYcXRTWHRyR19CMk4temZyM0FRYTU1RkZkNzVlNFNSOFQwZHFOVGlNc3B6R01GZHRwam9UcmZ1V2ZTZFhqOGxrX21LLXExclRIck9jR3lRMVlLbzdMNjlEXzVTZm9RXzRGdGhreVB4bmZzel84ekdtOW1xRzhfYlUzWVdhUUtlVUJlWGFFSmhXZDIyTlZvRE1BeEtOelBLYXBNYnN4ekRSVTVkWWpyUmFuNy1jMlp5b2hLTTV2WjVRNUNlelZxWWJnNVRKM1VKWFdrYjRKbGZsa0NNQkNvaE1rYS1YVFdpdlFkQkxjY0pnel9TT3M1RC1iUVN2VFZKbEJ0N1kzMmdrakVGS29XUGZaZVowYw?oc=5",
-      "published": "Sun, 20 Dec 2026 12:29:28 GMT",
+      "title": "لغز شتوي استمر ثلاثة عقود.. ماذا كشف تشريح دماغ امرأة هولندية؟",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44eGhNSnRhYW5RLWxuOUl3TWVJVUhqWjhyQ042cEN0NWVUdk9ON3FZdGU5a2o2SmZPbXRsUmJId3hiRWFsenp1YXJGcGVGREMxdE5tMNIBVEFVX3lxTE5Qb2JBMWNTMHVtRmdEclJHcmZmamF1YjcxbW1hc3N6MjE2Z3VRcExOQlpnQWxGNm1qOEVkUW1SaUdITXI3NkYwNkRDMnNTbWlFanFuNw?oc=5",
+      "published": "Sun, 27 Dec 2026 00:06:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: لغز اختفاء سفير تنزاني سابق.. أمنستي تتحرك لكشف مصيره ضمن حملة عالمية"
+      "suggestedTitleAr": "خلف الخبر: لغز شتوي استمر ثلاثة عقود.. ماذا كشف تشريح دماغ امرأة هولندية؟"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "title": "How Ukraine Is Fighting Russia Around the World",
       "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
-      "published": "Sun, 27 Dec 2026 00:02:46 GMT",
-      "suggestedTitleEn": "Behind the story: Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjY5YWl2UXNUWmc5Tzhkb19LM3k2QmF3TEc4ZmpYTWFBeVl3SWF4REZNRjk0OEJTTkp5T3hvdHV3MXNhVUlTUDNWbXA0enhwN1U1bFpYY3VMV1BjNFAyX2gwYU5uNFhRMGxkVDNJc2hqSWNHQzVsVGV0cTFSajBJVm5pcw?oc=5",
+      "published": "Sun, 27 Dec 2026 10:00:59 GMT",
+      "suggestedTitleEn": "Behind the story: How Ukraine Is Fighting Russia Around the World",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "An archaeologist on a San Francisco construction site uncovered a staircase under Van Ness Avenue. It led down to a basement sealed since the 1906 earthquake",
-      "source": "Futura, le média qui explore le monde",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMXg2M3BxSWxaaVpVSUg4RGVpUVNOM2h3Y2lHSFJZLXlNN2FMRFNid3BHWGRnUGV1eFhVbDIxQi1EWG9tYUZXVF8xYkNCekhmN0xZeHdJYWNpNzhUMVFINFFRU2NKdVBpbmpFRkRXQnAzcTFPMFhPZmd0NnlRM2k3d24tY1ZQb19DTmo1S2NrVUFoVnRtZ3cwQkxiOUE2UnVPaGdsWUE1SXI3Tk5FZF9RanhobzRmeE91dXlKYXMta09XY0ZXOG1nMDE1ODVvUFUyT1l3MFJCTnpCN3p5VzAwdFhTMHNZRlNxMWsweFRtZEdhMjdvUm0yVWc5Y29FQ2lWLTdRZTk2OHpuVEdBaDM2TWJLOHV6MGhSbk16QkgxSnVEcHotOXFNM3JPTQ?oc=5",
-      "published": "Sat, 26 Dec 2026 12:36:01 GMT",
-      "suggestedTitleEn": "Behind the story: An archaeologist on a San Francisco construction site uncovered a staircase under Van Ness Avenue. It led down to a basement sealed since the 1906 earthquake",
+      "title": "Archaeologists excavating a 17th-century English settlement in Newfoundland discovered 7 Indigenous wampu",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNa2xPXzIxV1g1MGNMMUY2SldhLU5hcXZFS1kyNU4tWlhyc1cxSFUyYlpwWUEtMnlwTWNWeEJjY0hVNHJYOG1LUVJMNDZuVm9CaVNIdVlJTXpjRGVHUWV1bDlZTGhKMHlncTlTLUNWQVp2VGtERjNHNkJ2NHpSak5FeU43VDRLVF9vNkZMdTBPMExzRU56OTJHU3hLOGJpVFFMTm9PTVBONmQtUHduWDJnanpaSzBhXzM2MHBVVjM5WG5RS19ic2Itdi1iUlhnRGItSHdRT2pOaGZ1Z0hodENCNXVvcEYyaTVZWDZQZ1lQQ0ZTb1lUeXhmSWhrLXhobVFHNHcxLVlhbVZyT215c0hpdU9wekpUbWxINmc0al84eEdObk1YdlpFQVBLMWk1cGtZV3lkUmM3dENzTUJhZGozb2F1bzN0RklTYVNZaUpGX2Z3VzE5cFNNT1lybm14SU56T0JHWXBTd0lVSjdqNFBGSXFYT0dBYXppWjJ4Q9IBggNBVV95cUxOSFJqV0ZzZXVWaUlIWU9nZTFfel96TEw4MDZlQ0o1TW4xdWlDUGRTSnJhZGNjczh3MWtndUx6RlRwWXMtc3IweFlpZUY1LVAxMzJsdnZNbnE3Z0ZnUFFRWjhsX0w1UVZJOThucVpSSDc0WWJRempRUU5MN2t1MWVtcS1BOU1nS1NKaXc0eWV2Q2JQRF9VY2ZRNlh1T2hLZDRKQno4MGp6YzRFU291RkhkUlVpQUNNdjJQSEVHSU9SWkstZXhrZGVhWmpiNXNMX3dpMjNyVTZNb0kxUzU1WEpTR0JHNVRFQVVsbG9Gd2x1R3NKWk9vSWhSTGNTRTlsZUNOTk9iejRaYS1Bc3dRZjFJSWZkWFZwVFF6Y3UyNXhQZDhDbVV5dFhJUGQzNGVwY0s4X3BzUXg5Q0tiS0dETTVmRE1IQjAzRXNhNVg0cHc1anJJRmFudjBSUVJXV1k3NGRWakx6R09BbWw4RjQzTXo4cU01azliUUJldjJIZXRnUXJfdw?oc=5",
+      "published": "Sun, 27 Dec 2026 10:30:00 GMT",
+      "suggestedTitleEn": "Behind the story: Archaeologists excavating a 17th-century English settlement in Newfoundland discovered 7 Indigenous wampu",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Autism’s many genetic causes may share a surprising biological connection",
+      "title": "Blocking just one protein supercharges the immune system against cancer",
       "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1Z1dSNzhkVTIzREJaUG00QlpIZ3pyS1FnY29jSGZHM1ZmT1JEU2lRVVR1YVBIWW00c3NOS1JaVDJkZFkzeTNud1R0S0tqamw4bndKclI4ZmJzOWlvS1M0T1JQTThmLVdMbXp6VDBoYw?oc=5",
-      "published": "Sun, 27 Dec 2026 00:47:06 GMT",
-      "suggestedTitleEn": "Behind the story: Autism’s many genetic causes may share a surprising biological connection",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZZzl1MFVaQlpYbC1lR0tjSkRMbkVTdXJ5TmdyZV9yRHFxMlpaczVJSzg5cmlUUnRGRG5YR215Ujg5dTFkbXhqR2ZkdERXenpnQWdkalpFUklZUFpuQkd4MjIwQ1VGYmJFUUFPUTFn?oc=5",
+      "published": "Sun, 27 Dec 2026 11:05:04 GMT",
+      "suggestedTitleEn": "Behind the story: Blocking just one protein supercharges the immune system against cancer",
       "suggestedTitleAr": ""
     },
     {
@@ -167,23 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "If AI is so good, why is no one using it? | Eduardo Porter",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
-      "published": "Sat, 26 Dec 2026 15:58:00 GMT",
-      "suggestedTitleEn": "Behind the story: If AI is so good, why is no one using it? | Eduardo Porter",
-      "suggestedTitleAr": ""
-    },
-    {
-      "category": "economy",
-      "categoryAr": "الاقتصاد والأعمال",
-      "categoryEn": "Economy & business",
-      "region": "global",
-      "title": "Patty Cannon joins Delaware Prosperity Partnership to lead economic development initiatives",
-      "source": "Delaware LIVE News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUwxRDJGZGRxcjJwMUZ1emxpMlU5SDlIWG1wbkdxNWxZZnp0bFhGM1V2dVFhRWpNX01RNExVVXZQMmVJQ29zUkhEYlM3Ump3X2dqQWhCRUhzZmpMSG9PbEZHa2g4aW9QV0drSThPTTNBcVJBdUJ6T0lXQUNxdXVKTzN3bmlJLVB1Y2N0V2d1NkZSMXptRjlkWUp4dW5HanFXOS1zV2JXQzBEQThTeDlTZWplQjhrVW54?oc=5",
-      "published": "Sat, 26 Dec 2026 17:49:32 GMT",
-      "suggestedTitleEn": "Behind the story: Patty Cannon joins Delaware Prosperity Partnership to lead economic development initiatives",
+      "title": "Pope Leo XIV warns of AI risks in Christmas Day message",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+      "published": "Sun, 27 Dec 2026 10:06:14 GMT",
+      "suggestedTitleEn": "Behind the story: Pope Leo XIV warns of AI risks in Christmas Day message",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +191,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "The Power of Gratitude",
-      "source": "Psychology Today",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeS1mVjNEbVFNMVhSSVJwbTJvYkhGSTMtbGFPdHJMS1RNZGdvbDBmT1RJdTh6azlOTUtGS3ZxVlpGR2dNcHhEVTZCY0FqRFRicVZKQldCYWp0eGszTXBwelFjcUo0eHIyanFTNkpvb016VllaWmFMUWNxMnBGN0NBaV9BWFhud3RoSUEw?oc=5",
-      "published": "Sat, 26 Dec 2026 23:19:40 GMT",
-      "suggestedTitleEn": "Behind the story: The Power of Gratitude",
+      "title": "Study finds a surprising link between how you use your hands and feelings about Donald Trump",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzdwOHJiWU1Bbld1MHprMHpLaGE4eDBEdmw1WERLNHFZVjFJcXVPU216ajlFMkx3TDNPV0tXdGF3cm5HWV8xLTFsWXpEUTY5c2M4Z1Bjc1JMaVItbzFxS3ZUcXB5c1JQTllmMFlzYnVWMS1pZG43YUVDbmFGTnk2WnBFcVNrTW9Rbi1ZUldGeXJsbXBTRXFDZWVUOC1ZZW5DWmhlRXFjZFBXcDBWYXkzZU5welhRWlVs?oc=5",
+      "published": "Sun, 27 Dec 2026 11:21:49 GMT",
+      "suggestedTitleEn": "Behind the story: Study finds a surprising link between how you use your hands and feelings about Donald Trump",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +215,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "5 Netflix Mystery Miniseries You Can Watch in One Sitting",
+      "title": "The 10 Best Thrillers in the History of Cinema, Ranked",
       "source": "Collider",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4NGoxU1dCazQyQ1NLbTMwUlhUakUydzBuak5YNkxzVnFkTFpDcF8tdDl6cHVKQXhyTFNBNlp5V1VwMi12dDB0bUpLcEhvN0N3Ym1hOTVFdHZ2QTZILTRLWFNOU0FtOXVnbWpMMHZ1ZHlxWnlU?oc=5",
-      "published": "Sat, 26 Dec 2026 18:04:12 GMT",
-      "suggestedTitleEn": "Behind the story: 5 Netflix Mystery Miniseries You Can Watch in One Sitting",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSRzNBTUFzZXFfVUZOTlhuNmVkMGpUb2J3Zm9BMklBbHBrci1qMndMSDFjYWhRcnBvZWxsRHAwbFlNRjhNY3ZNOVZKOGVSVGNNbUVuag?oc=5",
+      "published": "Sat, 26 Dec 2026 12:47:12 GMT",
+      "suggestedTitleEn": "Behind the story: The 10 Best Thrillers in the History of Cinema, Ranked",
       "suggestedTitleAr": ""
     },
     {
@@ -247,5 +235,9 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/world: HTTP Error 429: Too Many Requests",
+    "ar/history: HTTP Error 429: Too Many Requests",
+    "en/economy: HTTP Error 429: Too Many Requests"
+  ]
 }
