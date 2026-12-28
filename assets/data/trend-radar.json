@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-28T06:32:43.884511+00:00",
+  "updatedAt": "2026-12-28T22:28:10.632054+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\"",
+      "title": "هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQWjlMSEJaNm1wblJvVXl2Z0JzVzNWM25OZkt0T2JKcUlSWmpMZms2OUdKVDVkeS02dlJha1FBeW9hNjBrWHhxa3h2RF8wR2FhYlFTRVBzRmQxTUpQWDFkMkprcjloME14cWEyZFhTYVp4T0E4Z1lHekJ3RjZ3bjByRFJGVzluUm13YkxSMmFpbUswN3ZLVk9aTnc2WktvdEQtcUJwbmtmM1kwQ0EycG1CVm5zUEk0MzcyTjdadFN4V19FYTBPalZIV1FNckJIYTJXRlhZYVpuam96Tnc2R0FQdFFnRzByWWl4d0t3OGY1R2ZZblNiNWctbUU3MnlRb21UWk1RcHZ0czJ3M1hINHg3cW54RDNaei1iY2dTZmlCeUFXY3o5QTJLVkk1UmR6VW9MU09PRllhNlBJYVJjaHJOOFc4TS1IYWZTZ3VMNV9fODdGbTJIWks0VThSdFk?oc=5",
-      "published": "Mon, 21 Dec 2026 19:07:15 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQenJ0UlNvRGU3VDlkMzRYZjl6NUZ5UzM2aWtsWklmQkpGdGEtczVlQ2ZKTnNCY09qVEZxbmpWUk1oMnJvWjNrWHN4T0xudjJ6bEhfYTY5clhSMVB6X3AwTkpiYkpLMkYwZ2pkVldvbkxJTGg4NkZFeUVVY2JWaUtEdjF4a1R5UFFDY3lSWjZWSXhrN1NOX0g0R29jcFdmSmpod0RXTXlwUVBBTGVVcF9DaXJVRlFfRlZ0WmJ4b1QzQllFblJGZmdEcU5KQTE4UFVjWkpFZjFmRTFqcXQ2UHBqa29qWEVZQVJ3TUxuOTI4cjZIQkI3bjZpQTl0TGZ3Tmh1RjJqUkJXdmg5cGFUUnNkWjY1a0VCdmlMM0txY01CM1ZsRllXRG9XaE1MLV9DNXJ6ZXkzMzlLVUt1QQ?oc=5",
+      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: دليلك الذكي لتجنب الوقوع في أسر \"الغباء الاصطناعي\""
+      "suggestedTitleAr": "خلف الخبر: هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟"
     },
     {
       "category": "economy",
@@ -71,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "البيئة في فكر الأمير محمد بن سلمان (64)",
-      "source": "العربية",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOVlVyODJvdEFnaXRnVkkwMXp1NXZpZkdhaTdPYnVncWYwa0h3M1JJaHJYQU5aLTlOYnVjMnh0Tmg2QVBMMXE5d0I0Q3l5cGFfSGZsUWZYbUhKSWlSV21kSXR6c0c0QXhrZE5OV1R1RUZiNTRneG9MOWFrNTQ2S1BmanlrQXN2YlZXVnJvdEMtRmpvSFkyUVZxdWZjYll6TVdJWGNpOExiU010eVNJdS1aQXkySkRPTHdlNHhWbjFDc29UNlVhYnZvZFA5cUVVUVBpZWVCLUo4bDA3VkdiUnNjczBzN1JQZ0hSTHExZzNJWGlvS2FWTEJQWTBaODJubl95Vi1XY2syRFo5TGVxNXZOUG4weUdFNi15RkdSc2J6RzkwOGp0UFY4cVpURm56dmZESGJYLWd0ZGxYc2EyRmk1RTF1NE9CVXfSAcwCQVVfeXFMTS1Ma1NleTlxTU9DVzdha19mUE5GTnEzTkZ3NUNaUnFfVVd0OVk5V1NETGdHckowV0YzNzRLaHlTcU04SHVxTDN2V0dzRXRob0hZQklORXdWUkczMlVPN0JQeWZLWG8yM1lwY0ROSVZhVFlwcEFaSzFjNllaemVQejZrY29od0dJU0ExZTh0bGFNRHgtRHl6R1ZMOFV2d0h6R2J4RXpyZTNIcXBFYk92REJ5M2FmYTNLSmJ1VXcwOFFPZkR0bTJaWGRtTzFsYmV6RTdpUGF5dWlGQUgyR3JKVnZsLUN1SHMxVFU2b056eVZkckdCQmNJc21ySlUzRlU5dkhVc0xVclRzamxaSDdCN3FKeUdEMWNQNXgzbm9UMjFZd2NFcV9GaXEzU1V1bzdPMEdWX2ZvUC1LQ2NNaVY1czRid1lxNjFVVWRuanI?oc=5",
-      "published": "Mon, 21 Dec 2026 07:55:00 GMT",
+      "title": "بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NMU82eWltbUFyV1FTRXR4a1dRSDJ0TGlWeThPQ090VDZrQ05EdjZ5OEJJRzRCVFFHNXlxQmNIWmh2OFc4V1E?oc=5",
+      "published": "Sat, 26 Dec 2026 10:30:33 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: البيئة في فكر الأمير محمد بن سلمان (64)"
+      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته"
     },
     {
       "category": "society",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5HbU5KMU1BVG12WXE3ZFVldVZqN09VVy1SN05oNVphMm12dWI0QzZqNzRnMENrRVNNdDNzdkQ2dVJwSm1HQW54bWFNUUdubWYtb21Ma3EwbXhSTS1ZZERLbnVSN2RDMHR4OVF0NXQybG1zY1lwcmxmOWYtNXE2UmJLeHRnYkUyZXAwRlZXaG1nejI4eTY4LWJEcmViTFM3NWl2dTRsS1dNQTBZcHhuNjJWXzhFTm45SUcwUDVfWlJfNGht?oc=5",
-      "published": "Sun, 27 Dec 2026 19:29:30 GMT",
-      "suggestedTitleEn": "Behind the story: Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
+      "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+      "published": "Mon, 28 Dec 2026 21:29:40 GMT",
+      "suggestedTitleEn": "Behind the story: Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Who Fed the Ancient City?",
-      "source": "Popular Archaeology",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSFRvbjRuMW9WNU1FX0pHenVScmNtdzBveC04ZEhpUVpGbGlsSUI0X0lZV3FWeHpIT1hnZ2I2a1BYZ1JPcHZvWUlKemJSbDFWWTQ4QVRENFpUS18ydGpadUFubTU4ZjVhYXhjOEgzY2FkaGs?oc=5",
-      "published": "Sun, 27 Dec 2026 19:47:28 GMT",
-      "suggestedTitleEn": "Behind the story: Who Fed the Ancient City?",
+      "title": "The Biggest Gold Find in China’s Modern History Is Hiding a Deep Geological Secret",
+      "source": "Popular Mechanics",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qN3BHckNQYnJhNUxZcXJvQ1JKci0tZDVTVExzUUUtTS1KSVNWV1pNbHBGazZxT2dCTXhKMEduVEVIRTI3d1hQM0dRVW5fUkpkR1VtWUVkMmhwMnYycUhCNnVncjNmUE94NERnZVo2cks2Z21CVmJrZ1d3?oc=5",
+      "published": "Mon, 28 Dec 2026 14:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: The Biggest Gold Find in China’s Modern History Is Hiding a Deep Geological Secret",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "The Medical Discoveries That Defined 2026: What Is Proven And What Is Not",
-      "source": "Dallas Express",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc1MxTjFQVXhoZGNuTm5WMElQWU5GSzc5RGVoTDctSnUtYnpPakNCdzhjbHpUTE5OOG1scjh3NDNJRm1xdE5NVEh1cUNOYTRvNFBDTFBXdjg1YlNyazZELWMwaXc1bVlEMVhOa2VGREFtRUFLMWp2eGtPd0tDQmhub3BVSU80XzBCUE1QbjhBd2hneHJzX2ZDaGtHbE4tNjBzeWJtU0xfYmpUQQ?oc=5",
-      "published": "Sun, 27 Dec 2026 15:03:27 GMT",
-      "suggestedTitleEn": "Behind the story: The Medical Discoveries That Defined 2026: What Is Proven And What Is Not",
+      "title": "2026 in Review: Research, People and Ideas Making an Impact",
+      "source": "CU Anschutz newsroom",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DMkdBMlp4WnMxTTNCSjdHbTU5ZWRRbVRwdV9aWjFBcy1vcVdid0tHMXlybGttSmtiYlN6ay03NmlMNHdPTVFQS2FWVVhWT3lJODlwekV5MkNfaXU2enpXdlB30gFyQVVfeXFMTV9NazRIdXIwbzB1dGhVVWpXbUllbHRzRVBCTkdMTVp3SEFVbFZrd3RBY1dkNU1vaGstMWdrREJHOUc4N3dWX3NjTFltemQwUU0tT1czRjJIRXRGN0t1QkdqN2ZfcmNzOVR2YUVFQ192ZTBR?oc=5",
+      "published": "Mon, 28 Dec 2026 12:24:51 GMT",
+      "suggestedTitleEn": "Behind the story: 2026 in Review: Research, People and Ideas Making an Impact",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
-      "source": "11Alive.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVpfNi1PWUZJZlU3Snc4UDB3cV9TZjRXV1dSLS1rMXJ0QUd6VWRuQVFyRHNJdnRfcGdtTXNzSkZFNFFRbmdJTTF4LV9zdkdaN0RONWdLenV5R256TjVES3RBMVVvZ0xlZnRMQ2F0cThPajNwSjM3UmJNUS1SYzk3ZHlHdHQwWjlGVllNeUhQNzVzYkF1TmJaVDluc2dsbUdjTV9Dc2FGcW9LblFIMmlhcWczU1lLdEV2anNDLWVySGxGQk9wQ2F5dlpmRjFQRkl0RWw4?oc=5",
-      "published": "Sun, 27 Dec 2026 19:45:00 GMT",
-      "suggestedTitleEn": "Behind the story: ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
+      "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+      "source": "Electronic Frontier Foundation",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWRiaF9PbnhTQ1pxMk9BX0E2d2t6aWRYNWxOWEx6U0tYeDJzbUVTei1TRFkzRmxxVGUwazYxQlU0MEV6bU9XV3NBeE1Zc25HMkUwMHc4WGFOZXNTYzFNTVdDNk9QeUl4UlRjWlptbTg0NndEN3JoYUhCRVlrcWFMOXl6SzRTN2g1ZEpFekExQWVYRHFYWkhlNHJwZnFFMDFfSjNPaTk2cnc1eVYza0ZjOHVB?oc=5",
+      "published": "Mon, 28 Dec 2026 17:31:10 GMT",
+      "suggestedTitleEn": "Behind the story: Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
       "suggestedTitleAr": ""
     },
     {
@@ -182,7 +182,7 @@
       "title": "See How Trump’s Policies Are Remaking Global Business Ties",
       "source": "WSJ",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNrMFRiR2FZcFlFMVhuQnVJbDdxOEhaTG45VGZsR0Rid2p4N3EydG5hQjN4cm40OUNOVC14RE9HVmdVMXBDTG8yeWplR3Q4ZjFCT19UdWtrOW5Mb2xRNkFILU1lc1pTMWVMSzhLX2tvbjhVRk5sa1dtd1ctOHFkTjhWcl9kMktsQnNsanN2Zmd5STNKM3pOZElJdDRCWmF5aXc?oc=5",
-      "published": "Mon, 28 Dec 2026 05:01:48 GMT",
+      "published": "Mon, 28 Dec 2026 15:48:13 GMT",
       "suggestedTitleEn": "Behind the story: See How Trump’s Policies Are Remaking Global Business Ties",
       "suggestedTitleAr": ""
     },
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Photo gallery: Felled trees, oceans at risk and invasive species mark climate tragedy in 2026",
-      "source": "East Bay Times",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WbFhNTjA4UEdxSFdSX0NLTkloNTBfSl9jWG5Ic0dyMkJTVUt6eDg2UjZlZWV0TlVtLVVfX0tqUXRlVC1xcHdZNXdPclZUaFF4bnhQWVlJdWNtdXNfVWdZdGxJUUxpVm5peHVCY1BPa2otQ1RIdXVWOG1B?oc=5",
-      "published": "Sun, 27 Dec 2026 15:10:52 GMT",
-      "suggestedTitleEn": "Behind the story: Photo gallery: Felled trees, oceans at risk and invasive species mark climate tragedy in 2026",
+      "title": "BOOK: “Rooted in the North” Describes Minnesotans’ Places in Nature and Environmental Policy",
+      "source": "Minnesota Women's Press",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0txZTZ0NUlPdFRaWmJsTXN4a0lMdFdKMFlnUkZoR1NUSmFhREVuMDBCOU94YWRMdk9EdEU5TjZqTU1mRXNZZlpyQUUwZGhROTFDWWpfSHZoc2REYVF0aW92SVVhR3pRcElpTElFLVB1aFV2Rm9ITnB4RThheWY4VzB4OW9uZzVEUlN6RnNiYXhBTTNDX243N0YtVmJiVkxoRG10aHYxYnBKNnJvUTk1NnF0M0syV0M0?oc=5",
+      "published": "Mon, 28 Dec 2026 19:24:42 GMT",
+      "suggestedTitleEn": "Behind the story: BOOK: “Rooted in the North” Describes Minnesotans’ Places in Nature and Environmental Policy",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "New psychology research finds worrying often feels like \"the real me\" for people with internalizing symptoms",
+      "title": "Narcissism predicts scorekeeping most strongly in our closest relationships, new psychology research finds",
       "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2NjNVZvSjRWc1lmTm5nMC1wQUlZUDJ2QnQxTjc0Rm0tY3NlMkozSXlfaDAtaVBydXI2dVVIWW51YU5fWDBYenY3azNuVFlqTUlHeHFqUENiX1VraVJXcjJqbEU4WVAzd1NvOE1mZldKaWpMR2I0RXl2akJjQzJQM05ZV0pOYlgxdkZxcDlxUEZ1cGt5cERPWWxaempTelFRSktVMGtuV1BLTG5wZEZ2SjdYQWJJQWIxNEZwd3RRNUlDUFQwOGNobEs0SQ?oc=5",
-      "published": "Sun, 27 Dec 2026 15:16:49 GMT",
-      "suggestedTitleEn": "Behind the story: New psychology research finds worrying often feels like \"the real me\" for people with internalizing symptoms",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPenZvMi1MWmpTeXlZWEVZazA5YUhKbmh5RzNkY3RZbi1YRVlzX3pBSTQ0YklVYkVma1UwbkhLSnZwaExJT2NuNHBnZFdCSTVhb2FBc3ZxMTRHUF80d3k2OFltekMyTlJMT2Zwa3BCSW8zM21lR3JJNTBNVjNfMzZ5QVZ2RHEzRDVCcnpRUnJVMTU?oc=5",
+      "published": "Mon, 28 Dec 2026 21:17:20 GMT",
+      "suggestedTitleEn": "Behind the story: Narcissism predicts scorekeeping most strongly in our closest relationships, new psychology research finds",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "My Favorite Movies of 2026",
-      "source": "The Gospel Coalition",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QTUxYaU9LM0wxcmg5Tm5mOV9EdTVkNDdBeVQtdGQ3bDFXWEtReDdnWG01dzhZQkJNNUhsRHUxRWpidEhHNklEMEhOTmV2aHRobS04WTY1VUpnZTRSRFEwM0hPb2sxaWpZV21iLV9iem90UQ?oc=5",
-      "published": "Mon, 28 Dec 2026 05:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: My Favorite Movies of 2026",
+      "title": "The 2026 Bogus-Not Bogus List",
+      "source": "Nothing Bogus",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyMl9uVHEwcUR2VzV3X3c2TXhRTkFJVklSZWpLR3djaGRyZ1pvWDVSMXJVVml3eHpVaHdXRHJmQ1ZOOFdOR0tkR2I3RU9xRnB6UnZIaG1Lbm9WRW5pQ3pKNWwtR0dPY2RQY2ZnN1lBOUdPNjA?oc=5",
+      "published": "Mon, 28 Dec 2026 20:37:23 GMT",
+      "suggestedTitleEn": "Behind the story: The 2026 Bogus-Not Bogus List",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
       "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1k4b0pJaGJXZHltcDY5VUI5bTRNZ1ROQ1ZtY1QyNXlXOXFMelBJZnZtcE5SdVpzRWdkUjZmQWo5dENWZWRHTjl1UDc2WVZkZDhQcmE2VmQ5RkMyRm5PV2pJNnR1MjNvSTlMV2YwaGk2ZTVFLWJOcENPN0VuOUJJS3BUbw?oc=5",
-      "published": "Sun, 27 Dec 2026 16:30:24 GMT",
-      "suggestedTitleEn": "Behind the story: On this day in space! Dec. 27, 1984: Scientists discovery infamous Mars meteorite Allan Hills 84001 in Antarctica",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQODFsRFdXNTZ3MTlfZVYydld6Z25WZUpmbUdDZWgxRDdnclpYMzlNMnlrTXhNWjFOdThsTEdXMlQyX0RPU1AtZnRDelRKVms3LXNUcFVFTHBDeEN3amZpbkpxblRlYXV3RzM3YUJDQ0ZHbjdqOFR5bGYxZHhkZGtVM3RMTGJ3cDVRcFpnRGMzdklRaWstWnRMeGtObGlTb2I1MHpoOVhUNFJtMW5ueWhxZEpfazgtOU40N1ZYTGNwTmw?oc=5",
+      "published": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: 2026: The year of the James Webb Space Telescope's Little Red Dots",
       "suggestedTitleAr": ""
     }
   ],
