@@ -1,9 +1,9 @@
 {
   "counts": {
     "arab": 10,
-    "global": 9
+    "global": 10
   },
-  "updatedAt": "2026-12-27T22:15:58.942626+00:00",
+  "updatedAt": "2026-12-28T06:32:43.884511+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -71,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1NMU82eWltbUFyV1FTRXR4a1dRSDJ0TGlWeThPQ090VDZrQ05EdjZ5OEJJRzRCVFFHNXlxQmNIWmh2OFc4V1E?oc=5",
-      "published": "Sat, 26 Dec 2026 10:30:33 GMT",
+      "title": "البيئة في فكر الأمير محمد بن سلمان (64)",
+      "source": "العربية",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOVlVyODJvdEFnaXRnVkkwMXp1NXZpZkdhaTdPYnVncWYwa0h3M1JJaHJYQU5aLTlOYnVjMnh0Tmg2QVBMMXE5d0I0Q3l5cGFfSGZsUWZYbUhKSWlSV21kSXR6c0c0QXhrZE5OV1R1RUZiNTRneG9MOWFrNTQ2S1BmanlrQXN2YlZXVnJvdEMtRmpvSFkyUVZxdWZjYll6TVdJWGNpOExiU010eVNJdS1aQXkySkRPTHdlNHhWbjFDc29UNlVhYnZvZFA5cUVVUVBpZWVCLUo4bDA3VkdiUnNjczBzN1JQZ0hSTHExZzNJWGlvS2FWTEJQWTBaODJubl95Vi1XY2syRFo5TGVxNXZOUG4weUdFNi15RkdSc2J6RzkwOGp0UFY4cVpURm56dmZESGJYLWd0ZGxYc2EyRmk1RTF1NE9CVXfSAcwCQVVfeXFMTS1Ma1NleTlxTU9DVzdha19mUE5GTnEzTkZ3NUNaUnFfVVd0OVk5V1NETGdHckowV0YzNzRLaHlTcU04SHVxTDN2V0dzRXRob0hZQklORXdWUkczMlVPN0JQeWZLWG8yM1lwY0ROSVZhVFlwcEFaSzFjNllaemVQejZrY29od0dJU0ExZTh0bGFNRHgtRHl6R1ZMOFV2d0h6R2J4RXpyZTNIcXBFYk92REJ5M2FmYTNLSmJ1VXcwOFFPZkR0bTJaWGRtTzFsYmV6RTdpUGF5dWlGQUgyR3JKVnZsLUN1SHMxVFU2b056eVZkckdCQmNJc21ySlUzRlU5dkhVc0xVclRzamxaSDdCN3FKeUdEMWNQNXgzbm9UMjFZd2NFcV9GaXEzU1V1bzdPMEdWX2ZvUC1LQ2NNaVY1czRid1lxNjFVVWRuanI?oc=5",
+      "published": "Mon, 21 Dec 2026 07:55:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: بيئي / \"البيئة\" تطلق هوية \"عام الماء 2027\" تحت شعار \"لنا فيه حياة\" لتعزيز الوعي بقيمة الماء وأهميته"
+      "suggestedTitleAr": "خلف الخبر: البيئة في فكر الأمير محمد بن سلمان (64)"
     },
     {
       "category": "society",
@@ -131,11 +131,23 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+      "title": "Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
       "source": "PBS",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTk5HbU5KMU1BVG12WXE3ZFVldVZqN09VVy1SN05oNVphMm12dWI0QzZqNzRnMENrRVNNdDNzdkQ2dVJwSm1HQW54bWFNUUdubWYtb21Ma3EwbXhSTS1ZZERLbnVSN2RDMHR4OVF0NXQybG1zY1lwcmxmOWYtNXE2UmJLeHRnYkUyZXAwRlZXaG1nejI4eTY4LWJEcmViTFM3NWl2dTRsS1dNQTBZcHhuNjJWXzhFTm45SUcwUDVfWlJfNGht?oc=5",
       "published": "Sun, 27 Dec 2026 19:29:30 GMT",
-      "suggestedTitleEn": "Behind the story: Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+      "suggestedTitleEn": "Behind the story: Israel's Eisenkot vows a 'firm hand' after violent protests, and other Middle East news",
+      "suggestedTitleAr": ""
+    },
+    {
+      "category": "history",
+      "categoryAr": "التاريخ والآثار",
+      "categoryEn": "History & archaeology",
+      "region": "global",
+      "title": "Who Fed the Ancient City?",
+      "source": "Popular Archaeology",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zSFRvbjRuMW9WNU1FX0pHenVScmNtdzBveC04ZEhpUVpGbGlsSUI0X0lZV3FWeHpIT1hnZ2I2a1BYZ1JPcHZvWUlKemJSbDFWWTQ4QVRENFpUS18ydGpadUFubTU4ZjVhYXhjOEgzY2FkaGs?oc=5",
+      "published": "Sun, 27 Dec 2026 19:47:28 GMT",
+      "suggestedTitleEn": "Behind the story: Who Fed the Ancient City?",
       "suggestedTitleAr": ""
     },
     {
@@ -156,8 +168,8 @@
       "categoryEn": "Technology & AI",
       "region": "global",
       "title": "‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
-      "source": "9News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkMzOUp3ZG1DNk4ycEpGTGdoTzBOUnNoeXNWX0RHeEIwMzctbmUyQ1JQNFZvc3ZGQnJWVXpzMF95WElHSnljaHBqaXBZaWhzWDBIVnJSU3EtSEZOSVlnaFRyd1ZJSGFrZmNXc0tSQWhqY3JKb0hqd0tIQ3Nrc1VzRzFfT2JfTmNqemZuS3JxU3lXWFZiRWxuZjU0R0hxWVJhbDBZcHJsQXlfTEpJRWVtaGZwODUwRGZTQUlhckxDSHVOX0V2cng0cHpuN3RKRTdx?oc=5",
+      "source": "11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPOVpfNi1PWUZJZlU3Snc4UDB3cV9TZjRXV1dSLS1rMXJ0QUd6VWRuQVFyRHNJdnRfcGdtTXNzSkZFNFFRbmdJTTF4LV9zdkdaN0RONWdLenV5R256TjVES3RBMVVvZ0xlZnRMQ2F0cThPajNwSjM3UmJNUS1SYzk3ZHlHdHQwWjlGVllNeUhQNzVzYkF1TmJaVDluc2dsbUdjTV9Dc2FGcW9LblFIMmlhcWczU1lLdEV2anNDLWVySGxGQk9wQ2F5dlpmRjFQRkl0RWw4?oc=5",
       "published": "Sun, 27 Dec 2026 19:45:00 GMT",
       "suggestedTitleEn": "Behind the story: ‘Godfather of AI’ Geoffrey Hinton warns of AI risks, urges regulation as technology advances",
       "suggestedTitleAr": ""
@@ -167,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Meet GAESA, the Cuban military's secretive business empire that controls up to 70% of the economy",
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1VRcXBfUHloMDZnc1gybHoyQm94ZG0zRGRfbmNaRkJSa0JFNHpWcUVNMjZjS3FBendEcmpTYUpwVVRrOEx3UUUwelMyY19BWnBfeXotZWF4YXlucURNQmVEMGVkVFdPeDhyVTRUWm14TUcyUDdzSVpmWnpBMUNZWTJXdE93VlJ0LUMtMXc0ZDVMXy1PVm0xbnY4bU5XNkVueTI3UklZVkJKMmNoTk1YT05lcHdVdUsz?oc=5",
-      "published": "Sun, 27 Dec 2026 17:29:00 GMT",
-      "suggestedTitleEn": "Behind the story: Meet GAESA, the Cuban military's secretive business empire that controls up to 70% of the economy",
+      "title": "See How Trump’s Policies Are Remaking Global Business Ties",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmNrMFRiR2FZcFlFMVhuQnVJbDdxOEhaTG45VGZsR0Rid2p4N3EydG5hQjN4cm40OUNOVC14RE9HVmdVMXBDTG8yeWplR3Q4ZjFCT19UdWtrOW5Mb2xRNkFILU1lc1pTMWVMSzhLX2tvbjhVRk5sa1dtd1ctOHFkTjhWcl9kMktsQnNsanN2Zmd5STNKM3pOZElJdDRCWmF5aXc?oc=5",
+      "published": "Mon, 28 Dec 2026 05:01:48 GMT",
+      "suggestedTitleEn": "Behind the story: See How Trump’s Policies Are Remaking Global Business Ties",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "A documentary double feature as natural as salt and pepper",
-      "source": "Sacramento News & Review",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2RhYVVXX2N4TWZKeW5qUTkyMW9EcV9PWXZ1NFZHSlZ0NXEySGxzajduRnd5VF8tOWI4TUhfWnFicXFIMU1tV1d5R28tQjlPVlZUR3Atc3pWY2ZUdXdYNEZJTHBZbGw0Y2hGa0s3b1hZODJoOS1IVnd3eHotUTBxR1BZSTV1UXNTN3VRbjhRSW9HUUNjLWNpZ2R2MldVTFhySmhseTBnLVhQaGtvdUFFS0Ztdw?oc=5",
-      "published": "Sat, 26 Dec 2026 23:41:26 GMT",
-      "suggestedTitleEn": "Behind the story: A documentary double feature as natural as salt and pepper",
+      "title": "My Favorite Movies of 2026",
+      "source": "The Gospel Coalition",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QTUxYaU9LM0wxcmg5Tm5mOV9EdTVkNDdBeVQtdGQ3bDFXWEtReDdnWG01dzhZQkJNNUhsRHUxRWpidEhHNklEMEhOTmV2aHRobS04WTY1VUpnZTRSRFEwM0hPb2sxaWpZV21iLV9iem90UQ?oc=5",
+      "published": "Mon, 28 Dec 2026 05:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: My Favorite Movies of 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Top Ten True-Crime Books: A Reading Guide to America’s Most Notorious Murders",
-      "source": "USA Herald",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb090VTJncy00Ymg2aG4zd05xQ2dHYzNSVXkzYnRYZUlOTnFEM2hYOWEycnNOMVNGM3ZwekJxMjhWR2xmZXZxMDFqekVZZEgybG1IQjQtalpLT1lheUd4cV96eDlkTFVvRVdtMm5zTzBtMy1QWHh3VGREbmNvR2pTUGNJNGpiM05kcm1idDdxanhyNi1SNDNKeEFBOFdtZEU?oc=5",
-      "published": "Sun, 27 Dec 2026 20:54:24 GMT",
-      "suggestedTitleEn": "Behind the story: Top Ten True-Crime Books: A Reading Guide to America’s Most Notorious Murders",
+      "title": "Historical Society of Marshall County Debuts ‘True Crime’ series in 2027",
+      "source": "Times Republican",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd3hNRXpPTTQ0cWt4UF9lUS1UbmZjamNzSHppdWUxZHpodFk4ZTdwRWg5dDAyeVFXUXA1ZlhnY0FZNUFpMV9ieFVERE4xWHZ0RFU1eDZoYUs1UnZTa0FNWmZsdjJENmpfNnlHVW9NdHdfX3ZIVkxETjctZG1DTXA1b2dWVjBOUl9STlkzLUpkamVJWEZxVjExbFZVeUhKTE15QTFOcGpEdE5uUERLcVNzd3FPZW5XQktvR2hYM3dVcVNMMjZzT0ZZ?oc=5",
+      "published": "Mon, 28 Dec 2026 00:28:41 GMT",
+      "suggestedTitleEn": "Behind the story: Historical Society of Marshall County Debuts ‘True Crime’ series in 2027",
       "suggestedTitleAr": ""
     },
     {
@@ -235,10 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/science: HTTP Error 429: Too Many Requests",
-    "ar/society: HTTP Error 429: Too Many Requests",
-    "ar/space: HTTP Error 429: Too Many Requests",
-    "en/history: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
