@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-31T06:21:28.258314+00:00",
+  "updatedAt": "2026-12-31T19:51:03.088742+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض",
-      "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmM0NUhWaENWVThETUtRbS11aGZqUnlBTU1sYmlGMFVwbmRwZ0IzYTlndWZpOHRVRDMtUDFLSmZOMWdkVExyLTNfUDdhd3JRX09vXzdYNDlmZnlaSVpUZ09lMFJvV2ZFYlFQdUFSWTA1bWx0ckUwX2xSN1V1QzNFUHlrbDB0V3lybXhUQXJPVlI5a2dXMnlHc0NsSkQ?oc=5",
-      "published": "Sat, 26 Dec 2026 14:53:18 GMT",
+      "title": "الخليج بعد حرب 2026: حين تتحوّل الجغرافيا من نعمة إلى نقمة",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHYldNeWZoTUV2a3VKejlmNmxZa093WE9ab204X3lnR2JUekdlWlFrZnd4b3B6YjJaZG5vV1JFWHE3S19Tb3FEdU1Wa2ZvdFd0UXNuQ1JPLS1sTVMzd3fSAWNBVV95cUxOY1hpcEtPLU5IRUI3bS1FMjVCajJ2Mjlla1V0ZDMxSGVUd1dPeFpfUkZ5R1R3THNIczUtQy1IempNbGR4aGFkejhONUZoUEp3NmlPMVNQNjlIY0Fxa0dXR1VxMjA?oc=5",
+      "published": "Sat, 26 Dec 2026 08:53:04 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض"
+      "suggestedTitleAr": "خلف الخبر: الخليج بعد حرب 2026: حين تتحوّل الجغرافيا من نعمة إلى نقمة"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "آثار احتراق ومبان متضررة.. الأقمار الصناعية ترصد امتداد القتال بالحدود السودانية الإثيوبية",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOcnJHeEY2VEJRXzBoODhSWDJqLU9JbzBXLWg4dFdSbzBEVUc0Y2ROdTRreTR3WTJ6Nnp1b0MySlNuRVk4N3d3VVRhUUlTZHVLdWQ5bk9TSUJFRE9zY3loN2UyOGplcUJDUHNrQ3BUNUhYVEI5RG9XR2pabkpyUWhiLUs2LXh1Q1JZZlFkek9xblVDdmdQMjRJVzRILUpaVVljTmdDeDBFZ3dtMUFySHlQYmctcWhUSTg1TzhZYkJfbzBpMEdDLWt0Wmh1cHJqbU81VkFrOENkSEVqckZpa2hYdWc0Y1hPbTM5eUROaThmSzVlYTlZTld0dEhnTXJLUl8yQUFJemtVclZ4SzhFYUJFWlFxN3ZVVFVrTU5fZExYZldhS1ZUODQwdTVEb0J1V0JLcUpjM1FhTEI0QQ?oc=5",
-      "published": "Wed, 30 Dec 2026 14:41:44 GMT",
+      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
+      "source": "الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
+      "published": "Thu, 31 Dec 2026 13:06:48 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: آثار احتراق ومبان متضررة.. الأقمار الصناعية ترصد امتداد القتال بالحدود السودانية الإثيوبية"
+      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
     },
     {
       "category": "science",
@@ -47,24 +47,24 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "الذكاء الاصطناعي يكتب ثم يزوّر سجل كتابته لكي لا ينكشف",
+      "title": "تركوا الذكاء الاصطناعي يدير 8 مدن افتراضية.. فماذا حدث؟",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSXlFTzBmam5GN203QVpzNklsb1hKRDZXZFpRZ25aRVZDQ2VJelpuTklnR2JnN25jcmFuUzVHZWFuVDM3dmxHTmNoWHVDdXFSdm9nRC0zQks1aWttQW9qZEVTOUM3RGY2Wm0zSlNQcTVxRDBrX29xb2dVV2ZaZC1BRUNFcDczSFBWQU9CbWsyRjRpR2F0NXBXMEdwZDJISkM4VV9DRnZXdFNwSU92elNOX1lxX0hSRG8zalUyV1hPR01WcGI5aFd6bnduVXpJeUkwSjVxTm5ZVEdvakJ1cnpsOFlYeklOVjNsRWZGbk45U0owai1EWC15NXdPMkhqZm96QzNoai1TX3JreEl5SU03T0NYWjF0dE10Rlh5SDNNZndXMEp2MHl1T2NZNElIZDJ4R3BTaTNlUlNEdGs?oc=5",
-      "published": "Tue, 29 Dec 2026 13:58:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOaE5KY00wdFN4RWZ0YjdYZEExT0gxSmw5d19KUWFfejZib2xPV0o1clNHVlQ4Zy1Zc2g3aGJxSG0yejBMV2FIZ29aczJXRF9kWWhpZmVoRlZLYzRKdUJXS1l1b0REXzZnMFd6NTUxREhDeWdGX1N6bU9GUDB3bERjbktJOHlqTmpLTEJkMHVCXzBJWm8xa2VjZFRBTHBYU3Z6Q0dTblpNSXBMMWJIc2g0N2Nrd2NiVERRQ1RmeG9TYkxjeThmMFJILTJNREVLejBRRURhSjdPTkNBUnI4ZmNwUS1QVW5kMXNONkhhajY5VEZvZENtcklsa29IMWNEcUhhSXpubE1MaUdHTC0tVFlMRTh3RnNILTR4TEFnZVl1bTF6Y1BMMVdEM2tGZG50Y1Vxa2pKVQ?oc=5",
+      "published": "Tue, 29 Dec 2026 12:59:35 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يكتب ثم يزوّر سجل كتابته لكي لا ينكشف"
+      "suggestedTitleAr": "خلف الخبر: تركوا الذكاء الاصطناعي يدير 8 مدن افتراضية.. فماذا حدث؟"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "اقتصاد كوبا بعد الضربة الأمريكية.. صدمة عابرة أم أزمة أشد عمقا؟",
+      "title": "الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcDR3ZzFRSzAzM1FQSG95SmRsVUdOdnQ3SUhDR2lvZVU1bU8tNFRWMDdJSVo2OFpodU5VWWUwM2c5QlVHQ09RRjFGQWV6cVJGb3pTYzdzcjBfWkdQazFYRldSUmpJSXVGeGhuOGdTR2NNQjlwOU1qdGVvLVlrLWpfdFhNS1FYZnY2aVRMR2hsMkJIbGF6V0NCUXA2YUdhd1dTOWVTWlVDaS1uUmIxOGtlSU9pQzB0bllCU1JHa3p4WVdMR1NnSUNHZzUzZzRmWkVoRDBCQWFnR24xclhxM2hoQUx4SldLUGljNi1LTXJHbG9qVUZGZWx5T0ZMSFZhdXRUdWdJUXg1dEJIVUhXN0dhNnlpcjh3WFhNdzEzcWZ6V3pmSzRQR0JzTDliOV9ERlJ3WWJ3X29vZmczRnJyZGZzWDQ4TlN4bURoZXdIa2tVSk5pQVV5alYtQ1hTOTN4XzVHR2c?oc=5",
-      "published": "Mon, 28 Dec 2026 19:24:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUNYUGtKVkc2bnNicWE3UGMzcmhRVkNuQXMzendvQnFzQVVHOGVjUm1oY3dZTHU0WE1pWlNpWGYyRXIwaHA0U0dVWTdjcDZyZ2U0djVNSkRnVmlWSXFLSDNybUxSMVROcmwyT2xtTktXOUI3cE1kUzlvVnZabG5ZalVfZXBBdU9sNEFkQl9oUnVJakJESC00UG1aa3BWMVp4eU1WaktlMWJHdXJLaHRNNzhkYjA3ZlIxTWxIZUlhM2Q1enpFYzNyVzRBbXZMLXNVdmRWaWVVU1dOQkNNVkdMTWJSVGNQbVVEdTdQanF2WXF3LXVpR0hKVmducXRHd3poeS1YRDJwdzBBTXpTVzBkSk9CNTZCLU9ENXE0aURhcEU1R0dRUTNDY09BZXQ?oc=5",
+      "published": "Thu, 31 Dec 2026 16:19:17 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: اقتصاد كوبا بعد الضربة الأمريكية.. صدمة عابرة أم أزمة أشد عمقا؟"
+      "suggestedTitleAr": "خلف الخبر: الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات"
     },
     {
       "category": "environment",
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "النقاط الحمراء الصغيرة.. لغز كوني تصدر اكتشافات جيمس ويب في 2026",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNLVBCVEtYd0otdllkVHpKejBBS2paOUhic3lJdjJka3V2NUpBOXFSZ09xeUlXek9aMWlKcWpyaEFLZkpUT251MVBGbUN6akxpWi1ERnFPaGpqdE9kTU00TDVTT0hWR0ZGUzlWUEIzUGx2dVF1MHF4RDVzT3NlVHdZWTc3TkNTTWZ2X3NyX2ppUklNXzh1ZkMzcUxUNkl2VXQ4NjEwcDJvQTYwV2VzUlAxbnhKVmtIcERuQkhuMnZUb0FiQV8yS3dDRnhEZU5nTTQ3V0JOMDRSVWc2TjN4N2NvVEdvUFlfNmV6a3ctY0FBOUtLazlpZnpVQ2dfT0ZrZkJrc3p2R2c0b1diamlEYXl1Wmx1ZTduNFFydXl4T3RHeUtITHFETHZRdEw4QVJsT0VOQkJERUsxc250Z1o0Q0NjdDhIc1lZSTd0LUVxamZzWjVXVGpzekg0?oc=5",
-      "published": "Wed, 30 Dec 2026 12:35:18 GMT",
+      "title": "عام / أمانة مجلس التعاون تعلن بدء تحقيق مكافحة الإغراق ضد واردات دول المجلس من منتج نجيلة \"عشب اصطناعي\" ذات منشأ المصدرة من الصين وفيتنام",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zUHVBaUV3RXd6RTJYU3dyUmFPTzhUSlJneFQ5NWc5Q2ktWkRfM3czNTJyQl9lLWtYM3VVaklRN2QwU0c5b0E?oc=5",
+      "published": "Tue, 29 Dec 2026 11:55:26 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: النقاط الحمراء الصغيرة.. لغز كوني تصدر اكتشافات جيمس ويب في 2026"
+      "suggestedTitleAr": "خلف الخبر: عام / أمانة مجلس التعاون تعلن بدء تحقيق مكافحة الإغراق ضد واردات دول المجلس من منتج نجيلة \"عشب اصطناعي\" ذات منشأ المصدرة من الصين وفيتنام"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWMwTU5OZkktWG1rZFZyakdpbFRBSmhKSU9HV1NSNjdqeXI1aGgzTUhXQnQwdnRDMmxrejV6b19KMVBIajBUYWktR2txbndEUTBRRnlJR3lxQ1o1U3FteDh3MTFVaG1sajdlNi1ISldKdUxydmlfdlNmYnBDOXp4NFNMWnNXTXY3SUdGQUdjWGVGZk0zc3FfRVMzVFV3WFR2SEhIVzhPbjJiclQ3c1dqai1TWXJaVTg?oc=5",
-      "published": "Wed, 30 Dec 2026 23:50:45 GMT",
-      "suggestedTitleEn": "Behind the story: Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0lvOW1Ldk13ZHRXMnFkSURDQkdFMjI3WDNvbjNfVDZBRHNmd3l0T1dYTzk5Z2pFRDcyVHpwSjdReUFGUHJKSkljNFltWFY0cElPdVhtcjVvQ2J1ZUhqVjFCUVJoQWFfZkRqYXM4cUJYUHplc2JvQ0poc3ctTGFXUTVCNFhWMHJFVnBreFNVQ0h6TWZWeDBuVkJFbDBOS19HWEkyTEM3amRKQUNiS1ZZckZMSXJCYnNISlVqU0FOTHE?oc=5",
+      "published": "Thu, 31 Dec 2026 13:19:42 GMT",
+      "suggestedTitleEn": "Behind the story: World rings in 2027 after a year of new wars, political upheaval and AI threats",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "Housing vs. history: Advocates challenge plans for Endview Plantation in Newport News",
-      "source": "13newsnow.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX0tjV2N1SEpPZW15ckhweGpxdmE5MkFxd0QtelRiUXY0SEZ1TV93WWVWbzZSbHk4ZjdkS3d2N29sTk1nWTJPOG0telBRbndKYmVSOE1CZlZDaFE0UXM2WHNrUk9ka3FWaFQybjU5X05jYllpQWtlR0c2RHJEYkc5eUFtMG0zeUR1cEFtMTY4cW5BWkZYbzVuaTdxYWNOUzYwOThiR3hsTk9OcGplV05aMGVaMnRTSndqWElrd0JEM1VVYWktMVNwVmJ3MXlwY0pUSDFLNEd5NVpSdW9LY3ZYbDJTX3lsSmhkaG5BX1JGVW85UUFDZnBuVXNEU2stT2NL?oc=5",
-      "published": "Wed, 30 Dec 2026 23:40:00 GMT",
-      "suggestedTitleEn": "Behind the story: Housing vs. history: Advocates challenge plans for Endview Plantation in Newport News",
+      "title": "West Bank excavation unearths ancient history – and reignites debate over control",
+      "source": "Jewish Telegraphic Agency",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXA1MHFEYWp0ZGQ3SEZxVk9EOHFEd2pvVWFQd3VqR0gwcHF5ZWV3SkJtdWdPdnhyTW44OTJ4OWZoZXJEQU1vcjJvOFVkSGl0cVVVZk1sdDJGVGptRWNoc0g2MEVJRG9ySkJ0ODZqWDBhZjVnOVIzSGE0WXliYVRnZWpvR3ZZZmJsd1o0LUtCWEg3bnFEQUxwLVFhN3dFbjB5dnkzdk9mSzdlQzM3N2ZtZWpKZ3JpZW45?oc=5",
+      "published": "Thu, 31 Dec 2026 10:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: West Bank excavation unearths ancient history – and reignites debate over control",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Richard Riley Retires After 41 Years of Advancing Science and Medical Education at the Miller School",
-      "source": "University of Miami",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNVJjWmJDTEUyT3ZwMlVQU3ZXX2VzcUdIR0xLd1lWNnFHVW9scVBOVkxBSkFQQjMySXJOaFlFUm1pRTVFWHU3aldYTjF2Wm9GQ05zQkNwR0hiNjlOaE45Sm5DVGMza3pHYUYtNllteDkwcmpl?oc=5",
-      "published": "Wed, 30 Dec 2026 19:35:26 GMT",
-      "suggestedTitleEn": "Behind the story: Richard Riley Retires After 41 Years of Advancing Science and Medical Education at the Miller School",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zLXNPaUdGMS1MMS1vNGtHVkZKUVk0bkd4dGlmQU5iQm1pN0dZT2F2OVVFTWIweEdqZVVGbjRncGI0QTRfQUZoZnFhZlVoY3lTTHMyd3dBNXNBbFljTEd2S2h4WlRVVVdDeUNOQkUyQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 10:28:23 GMT",
+      "suggestedTitleEn": "Behind the story: Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
       "suggestedTitleAr": ""
     },
     {
@@ -182,7 +182,7 @@
       "title": "Minnesota business applications grow despite tough economy",
       "source": "kaaltv.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2t3TmVueTZTTExxSlhCR0VGNmNwYlY3dHRqbTQ0ZURtcVViUklWM05KeVJKNjByVzVLNVU5akFPLWZZSThEMkRpczJudFNLTTMwR0E4S2ZtcUxrWnhiNHRDeEdRbmwzSFM2bFVhTXE2dlFDTU5QQ2psT0E0alZuS1pnajQtN0ZxUTNPOUdKdVpVekMxMWxueFdNU0ZhM2c?oc=5",
-      "published": "Thu, 31 Dec 2026 02:00:13 GMT",
+      "published": "Thu, 31 Dec 2026 12:00:13 GMT",
       "suggestedTitleEn": "Behind the story: Minnesota business applications grow despite tough economy",
       "suggestedTitleAr": ""
     },
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
-      "source": "WTTW News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDVqU0lkVjFlT1hRSDVtVEdrb0pXd1RLREdLM2dzdGk3NkJtbEhMbVpVd3J1SHNTTHNVVjMxdThfM24ydGoyZl8xWThKZnc1elB5ZW1XakE2SnZJYUxEV29nMzcyS3dWeEdKRDJWQ3duOHlxZ3NnMldrQm03S2lUaXVNSUhxVHZ1SklwZWNzdVpqS0toYW8tYlJ3OUhwaktlb0NqSQ?oc=5",
-      "published": "Thu, 31 Dec 2026 02:07:00 GMT",
-      "suggestedTitleEn": "Behind the story: AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
+      "title": "$4.17B environmental bill clears Legislature. What's in it for Cape Cod?",
+      "source": "Cape Cod Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUxoR1ozRk83cDlhNFlxX2FKVWszbUlXSXRnaXVralJ4c0FEeGxxQUdXYm0zV2VrSDRsbVVkY0FCTVUxcVJOemQxbGxXLWNGR05MSDlCVEJQYXVsazhib0RHSVVkNElRZzVON3p3WkYwS1g2OGUwVmJtSjY1QnpiZlZ5YnNCX21ZWVBmRDVleFQ0T01vVUx0S19yWUZaZUhPZVNISGsybmNxMS13RXhuT2NPMnpCUQ?oc=5",
+      "published": "Thu, 31 Dec 2026 11:05:00 GMT",
+      "suggestedTitleEn": "Behind the story: $4.17B environmental bill clears Legislature. What's in it for Cape Cod?",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Evolutionary psychologists are not to blame for incel ideology, but they can do more, scientists argue",
-      "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX041MUhHRkhTTGJtdEpxTkYtdVdGVzk2d2I0THlhdzQ1RWJyU2tkQmh1eWU0aEdrcHZxTTdrc0I5bXpxVjhLeEhQbkdzVC1zdXpRaFI1Y1FoZkdsMWtVdUs5WnZFck1tdE9YaTkwdnZBOVZvdk5mcGFOTEN4RlJQNXo2NEdhMkdueFAtcEl3QzhuZHhmelVtZW9vX0NERnlwZ2dWNE5lUTVHYmZjTV82TEZuQ2UyOXQ1UjJJRFV1ckU?oc=5",
-      "published": "Wed, 30 Dec 2026 15:17:20 GMT",
-      "suggestedTitleEn": "Behind the story: Evolutionary psychologists are not to blame for incel ideology, but they can do more, scientists argue",
+      "title": "Study reveals a lack of scientific consensus on cultural factors associated with suicide",
+      "source": "EurekAlert!",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5NDUwTmxhTnh3QjVhc3pwQkg0VHRIRVhldGRrZllkcjU5eTNhU2c5MjdrdGI5MndLOUpmVUFKQmI5ektyS0Y2UF9fNlRFM0V4T0tKZ3Q3N0lPblZC?oc=5",
+      "published": "Thu, 31 Dec 2026 15:31:45 GMT",
+      "suggestedTitleEn": "Behind the story: Study reveals a lack of scientific consensus on cultural factors associated with suicide",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "District Attorney Larry Krasner highlights violent crime hits historic low in Philadelphia for 2026",
-      "source": "PHL17.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkpXOVotaFMxeFNaaUlNUVVMV203LUNvbWw3Ti15NjA2OU42MEVFd0JhemJJVmN1UGV3eEQ1Nkd1ZnFEVjFLTkhReHRkNVJHZzNFOGZPcFVMbnU2TmcySnJBdFR4TUNQNG9pT3ZuaW5KWTc5X1BnZldHTVlQdmdJUGlFYWp3dVlCRU1fZlVGS1ZsdEJTUGZoYkM3QmpXYXJwdnNWVkpxSm11N2VvNE5rTW1jUmxReXdwTFhXUEZDNjJFNXBwSTh5VQ?oc=5",
-      "published": "Wed, 30 Dec 2026 21:05:17 GMT",
-      "suggestedTitleEn": "Behind the story: District Attorney Larry Krasner highlights violent crime hits historic low in Philadelphia for 2026",
+      "title": "Our best true crime and history stories of 2026",
+      "source": "InForum",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUzJRQVFYdUlyd0M1Nkh5Q2JoT2tQMWdhTTE1dlhPVDV2aTZMVGRRV05zazFVVDZlSFpPTldZZEpqYzFOdDBDSWV4cU1hWm9NY2pVbnlkZWNnb3FoNzhodXFYMTR0bG5KZFA5NzU4N3ByVHREOEpZVngtU2ctMTRTbk5QcUhUd0RtUzdGQndOQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 19:31:39 GMT",
+      "suggestedTitleEn": "Behind the story: Our best true crime and history stories of 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -239,13 +239,16 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "The top 10 astronomical discoveries of 2026",
-      "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYlBZNk9OTjVra2wyN19KMlhiMXhGeVJablNraWFrQzhtS09vSVpORWkxQ3hJZXdDMUk5RWtHaWpmU3RVZTZiYUxuS082ZWVxUGh1S3hfcXVGMWVuVm5SWEZWTmJlUWlRYmxqZFl0d0lqUERNOVQ1S3U1eGxUMXVPdg?oc=5",
-      "published": "Tue, 29 Dec 2026 11:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: The top 10 astronomical discoveries of 2026",
+      "title": "Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato",
+      "source": "BBC Sky at Night Magazine",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CUGtuejJXNUdxT0dsUF9EaFJ2NG5MQl94NzdpdDJVeVZ0SUZSY2V3UUJpTGZSR1Bld1AzUUkyelFDQ1Y5d1YwUTBqWFo2NlhSTVotLTYwUGpqZGxsMEFpWWNBb1VyeWhKTHdfQXZEWlhmV3NSSGRtNA?oc=5",
+      "published": "Thu, 31 Dec 2026 11:01:00 GMT",
+      "suggestedTitleEn": "Behind the story: Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato",
       "suggestedTitleAr": ""
     }
   ],
-  "errors": []
+  "errors": [
+    "ar/world: HTTP Error 429: Too Many Requests",
+    "ar/mystery: HTTP Error 429: Too Many Requests"
+  ]
 }
