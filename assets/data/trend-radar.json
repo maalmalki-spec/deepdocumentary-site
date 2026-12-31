@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-30T19:31:41.270741+00:00",
+  "updatedAt": "2026-12-31T06:21:28.258314+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "ثقافي / ملتقى \"وهج القراءة\" يناقش كتاب \"بحوث في آثار منطقة الجوف\"",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1QME9yeVpXaDFRcm1PQVFqQUY3TDFGeGhBSUV6MVhrZmNPZ0k1STdidUNLQmd5WFN3SHExcHJtNVdiNEZyUWc?oc=5",
-      "published": "Wed, 23 Dec 2026 21:39:34 GMT",
+      "title": "آثار احتراق ومبان متضررة.. الأقمار الصناعية ترصد امتداد القتال بالحدود السودانية الإثيوبية",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOcnJHeEY2VEJRXzBoODhSWDJqLU9JbzBXLWg4dFdSbzBEVUc0Y2ROdTRreTR3WTJ6Nnp1b0MySlNuRVk4N3d3VVRhUUlTZHVLdWQ5bk9TSUJFRE9zY3loN2UyOGplcUJDUHNrQ3BUNUhYVEI5RG9XR2pabkpyUWhiLUs2LXh1Q1JZZlFkek9xblVDdmdQMjRJVzRILUpaVVljTmdDeDBFZ3dtMUFySHlQYmctcWhUSTg1TzhZYkJfbzBpMEdDLWt0Wmh1cHJqbU81VkFrOENkSEVqckZpa2hYdWc0Y1hPbTM5eUROaThmSzVlYTlZTld0dEhnTXJLUl8yQUFJemtVclZ4SzhFYUJFWlFxN3ZVVFVrTU5fZExYZldhS1ZUODQwdTVEb0J1V0JLcUpjM1FhTEI0QQ?oc=5",
+      "published": "Wed, 30 Dec 2026 14:41:44 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: ثقافي / ملتقى \"وهج القراءة\" يناقش كتاب \"بحوث في آثار منطقة الجوف\""
+      "suggestedTitleAr": "خلف الخبر: آثار احتراق ومبان متضررة.. الأقمار الصناعية ترصد امتداد القتال بالحدود السودانية الإثيوبية"
     },
     {
       "category": "science",
@@ -47,12 +47,12 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟",
+      "title": "الذكاء الاصطناعي يكتب ثم يزوّر سجل كتابته لكي لا ينكشف",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQenJ0UlNvRGU3VDlkMzRYZjl6NUZ5UzM2aWtsWklmQkpGdGEtczVlQ2ZKTnNCY09qVEZxbmpWUk1oMnJvWjNrWHN4T0xudjJ6bEhfYTY5clhSMVB6X3AwTkpiYkpLMkYwZ2pkVldvbkxJTGg4NkZFeUVVY2JWaUtEdjF4a1R5UFFDY3lSWjZWSXhrN1NOX0g0R29jcFdmSmpod0RXTXlwUVBBTGVVcF9DaXJVRlFfRlZ0WmJ4b1QzQllFblJGZmdEcU5KQTE4UFVjWkpFZjFmRTFqcXQ2UHBqa29qWEVZQVJ3TUxuOTI4cjZIQkI3bjZpQTl0TGZ3Tmh1RjJqUkJXdmg5cGFUUnNkWjY1a0VCdmlMM0txY01CM1ZsRllXRG9XaE1MLV9DNXJ6ZXkzMzlLVUt1QQ?oc=5",
-      "published": "Sun, 27 Dec 2026 05:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSXlFTzBmam5GN203QVpzNklsb1hKRDZXZFpRZ25aRVZDQ2VJelpuTklnR2JnN25jcmFuUzVHZWFuVDM3dmxHTmNoWHVDdXFSdm9nRC0zQks1aWttQW9qZEVTOUM3RGY2Wm0zSlNQcTVxRDBrX29xb2dVV2ZaZC1BRUNFcDczSFBWQU9CbWsyRjRpR2F0NXBXMEdwZDJISkM4VV9DRnZXdFNwSU92elNOX1lxX0hSRG8zalUyV1hPR01WcGI5aFd6bnduVXpJeUkwSjVxTm5ZVEdvakJ1cnpsOFlYeklOVjNsRWZGbk45U0owai1EWC15NXdPMkhqZm96QzNoai1TX3JreEl5SU03T0NYWjF0dE10Rlh5SDNNZndXMEp2MHl1T2NZNElIZDJ4R3BTaTNlUlNEdGs?oc=5",
+      "published": "Tue, 29 Dec 2026 13:58:25 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: هل يضعف الذكاء الاصطناعي التفكير النقدي لدى الأجيال الناشئة؟"
+      "suggestedTitleAr": "خلف الخبر: الذكاء الاصطناعي يكتب ثم يزوّر سجل كتابته لكي لا ينكشف"
     },
     {
       "category": "economy",
@@ -71,12 +71,12 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "arab",
-      "title": "وزير البيئة يكرم علم",
-      "source": "صحيفة الوطن",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWmE3MWV4UkFZS1ZqYmZFSmd0WmhlQUtHcV9JZnBVXzNTejZ5REdaX3JRZk5NdWhacTNCMVdaTFNEUWl0MFdjMzZiR2hmQUl5blZKNUFsekl4cnIxeGJ2ckVLSHFRRExLZ2NjX19VZ2t1ejRwSVZRZEJ3VnZTcHpkTW11RktQMXg2R2tkaXBQbUNaSjk5ekVfYWxhaUR2RmgwQ2lyaHNXTXhRUW01U2twMEE4MTdqLXNNSEJDZkhjUlNBM0l1YjhRMWYwTFpSd0tpaXcyRG9kNA?oc=5",
-      "published": "Wed, 30 Dec 2026 16:25:03 GMT",
+      "title": "علوم وتقنيات / صندوق البيئة يحقق مستوى التكامل في قياس التحول الرقمي لعام 2026م",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13a1lqd0drc2ZhT3M1ZXVKcnp1UVFLQ3lzazY4blA1MnM2N09RSFRVdWVic2dLVi1FMzljdzJfM2lES2lPTFE?oc=5",
+      "published": "Wed, 30 Dec 2026 15:23:41 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزير البيئة يكرم علم"
+      "suggestedTitleAr": "خلف الخبر: علوم وتقنيات / صندوق البيئة يحقق مستوى التكامل في قياس التحول الرقمي لعام 2026م"
     },
     {
       "category": "society",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iTmh6M2w1eXFhR1ZjRHhfS0JmaUhWNWt5MGhuTmlvd3o2N3MtY0VFT2xJVjA5Y0UwMkVYLXE4cEVYdFE1RDJZRk8zWUxWTU1CODVoNUFlUXRuMGs?oc=5",
-      "published": "Wed, 30 Dec 2026 17:46:28 GMT",
-      "suggestedTitleEn": "Behind the story: Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWMwTU5OZkktWG1rZFZyakdpbFRBSmhKSU9HV1NSNjdqeXI1aGgzTUhXQnQwdnRDMmxrejV6b19KMVBIajBUYWktR2txbndEUTBRRnlJR3lxQ1o1U3FteDh3MTFVaG1sajdlNi1ISldKdUxydmlfdlNmYnBDOXp4NFNMWnNXTXY3SUdGQUdjWGVGZk0zc3FfRVMzVFV3WFR2SEhIVzhPbjJiclQ3c1dqai1TWXJaVTg?oc=5",
+      "published": "Wed, 30 Dec 2026 23:50:45 GMT",
+      "suggestedTitleEn": "Behind the story: Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "China’s top 5 archaeology finds of 2026: from Terracotta armour to AI",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSE5ET1NrR21vMzFLTXdIU08yaEVxUG45RjY0WW40WHVsSE9NeTdZakhoeVNWSXh6N3hiVWhoaEo5UGkyQV9ZU1RKS00xWkh2eHVjY2JCT0RDTnNrVEU2VTZIanNaYVBXa1pHT0otTEhyNk5abTJkeWxXd01KQlpEclBaWFZJdDFOMGMtVW5fdkxsVGsxc0ZJYnFMZjlJaHg5elR4bjE0Y21SS19ENXJUdnJnVTAwN2laZTlUd3VOcFFzcXhBU3lWQ2RTWm1YNkx2dHZUWGVOUThnQlhWY1hlOXRkSdIB4wFBVV95cUxPRlhxTjNpcWZvMlUzc29uV0xFOG42UTc4Q0JIbXlGQjY5ZFAzcVRwSWVGNUJQM3I0UkJkUFdkUmdMWkFzS1JmOTgwaUlUam15bVM5eVl4am84ZUsxMjgzQk4yd3hpNlBCZ25vcUlWYzlNNXN3SDFjckJnVWQwQmp5dmlrcm9DY0duUEZ5NHpSVS1NdlJPN0N2R0pTQko2RDJGckpuWlYya1NwaURPV0J5SkFMYjFVTl9BejVPTThYc3B4Z1EwdXFhOG1RVEJ2Y1dJMDhKRlpkZXJUU0hXY3o0RHFEdw?oc=5",
-      "published": "Wed, 30 Dec 2026 10:03:41 GMT",
-      "suggestedTitleEn": "Behind the story: China’s top 5 archaeology finds of 2026: from Terracotta armour to AI",
+      "title": "Housing vs. history: Advocates challenge plans for Endview Plantation in Newport News",
+      "source": "13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOX0tjV2N1SEpPZW15ckhweGpxdmE5MkFxd0QtelRiUXY0SEZ1TV93WWVWbzZSbHk4ZjdkS3d2N29sTk1nWTJPOG0telBRbndKYmVSOE1CZlZDaFE0UXM2WHNrUk9ka3FWaFQybjU5X05jYllpQWtlR0c2RHJEYkc5eUFtMG0zeUR1cEFtMTY4cW5BWkZYbzVuaTdxYWNOUzYwOThiR3hsTk9OcGplV05aMGVaMnRTSndqWElrd0JEM1VVYWktMVNwVmJ3MXlwY0pUSDFLNEd5NVpSdW9LY3ZYbDJTX3lsSmhkaG5BX1JGVW85UUFDZnBuVXNEU2stT2NL?oc=5",
+      "published": "Wed, 30 Dec 2026 23:40:00 GMT",
+      "suggestedTitleEn": "Behind the story: Housing vs. history: Advocates challenge plans for Endview Plantation in Newport News",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
-      "source": "Smithsonian Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmZHcGliaEZuMFRqNG5NQkZRUUloalp4TVBweEp0b3IwNmlpdFFXZHB6Tk5KdXFvcDNBU3ZpNW5OcnI2NXY1RFIwc1Jidjd6YW1Kb29QaHNVVVN4S290dFBaQ2owM3JiYjNjM1NiTGZGQ0hrd3FRVzRXaW4tT2pnb0VRYmlNMkFEWU1lV0tIQXc1UDd6NDhPU1lkd2tfSkhJV3ZiaTdJYjhjUnJVS3B3cWVQSUJiRWkxTDRXdFpnRXc?oc=5",
-      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Six Scientific Discoveries From 2026 That Could Lead to New Inventions",
+      "title": "Richard Riley Retires After 41 Years of Advancing Science and Medical Education at the Miller School",
+      "source": "University of Miami",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNVJjWmJDTEUyT3ZwMlVQU3ZXX2VzcUdIR0xLd1lWNnFHVW9scVBOVkxBSkFQQjMySXJOaFlFUm1pRTVFWHU3aldYTjF2Wm9GQ05zQkNwR0hiNjlOaE45Sm5DVGMza3pHYUYtNllteDkwcmpl?oc=5",
+      "published": "Wed, 30 Dec 2026 19:35:26 GMT",
+      "suggestedTitleEn": "Behind the story: Richard Riley Retires After 41 Years of Advancing Science and Medical Education at the Miller School",
       "suggestedTitleAr": ""
     },
     {
@@ -170,7 +170,7 @@
       "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 22:24:29 GMT",
+      "published": "Tue, 29 Dec 2026 20:42:51 GMT",
       "suggestedTitleEn": "Behind the story: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
       "suggestedTitleAr": ""
     },
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "4 Key Bets Creator Economy Investors Piled $7 Billion Into",
-      "source": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHh0Z2ZWaGZ2UHJ0eU93UlZpN3hweW9CUnRCMVJBc20yaG9WaWV5dTBFRVVZbmVBQ043YWt0Q01meHRPV3E1SXAwNjlKY0ZoVHByNHhKSFNLTmxWcHo5TTBjZFAtd3pJakRMR29DVU9udExQc3VqM3FOTWo4WWI4UUlFRG8xUHNmMm5mS3BLNkZiQ3M1anVnLVlLbmZfdw?oc=5",
-      "published": "Wed, 30 Dec 2026 13:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: 4 Key Bets Creator Economy Investors Piled $7 Billion Into",
+      "title": "Minnesota business applications grow despite tough economy",
+      "source": "kaaltv.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2t3TmVueTZTTExxSlhCR0VGNmNwYlY3dHRqbTQ0ZURtcVViUklWM05KeVJKNjByVzVLNVU5akFPLWZZSThEMkRpczJudFNLTTMwR0E4S2ZtcUxrWnhiNHRDeEdRbmwzSFM2bFVhTXE2dlFDTU5QQ2psT0E0alZuS1pnajQtN0ZxUTNPOUdKdVpVekMxMWxueFdNU0ZhM2c?oc=5",
+      "published": "Thu, 31 Dec 2026 02:00:13 GMT",
+      "suggestedTitleEn": "Behind the story: Minnesota business applications grow despite tough economy",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Canada Plans 10,000-Kg Plastics Reporting Threshold",
-      "source": "ESG News",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hRGZtMGJtMTBOVHpWLWhzcDlSckJXQzNhQ1ZYYkVKSUhnRzZLZ0pDbXA3SXplUHdrNlNMeFJ1bmg3R3A3c0Ztck5Uams5SDNUUTBEUzdDR2p4YmRRdjNFaTNRWXhhTWozMjNlT2Rna3N2bmNtNUY2ekNaTQ?oc=5",
-      "published": "Wed, 30 Dec 2026 15:49:58 GMT",
-      "suggestedTitleEn": "Behind the story: Canada Plans 10,000-Kg Plastics Reporting Threshold",
+      "title": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
+      "source": "WTTW News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDVqU0lkVjFlT1hRSDVtVEdrb0pXd1RLREdLM2dzdGk3NkJtbEhMbVpVd3J1SHNTTHNVVjMxdThfM24ydGoyZl8xWThKZnc1elB5ZW1XakE2SnZJYUxEV29nMzcyS3dWeEdKRDJWQ3duOHlxZ3NnMldrQm03S2lUaXVNSUhxVHZ1SklwZWNzdVpqS0toYW8tYlJ3OUhwaktlb0NqSQ?oc=5",
+      "published": "Thu, 31 Dec 2026 02:07:00 GMT",
+      "suggestedTitleEn": "Behind the story: AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "'Once Upon a Time in Harlem' was worth the half-century wait",
+      "title": "Top 10 weekend arts picks in San Diego: Art to check out at 2 a.m., a 'Saw' parody, New Year's Day concerts and more",
       "source": "KPBS",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWFKN290eDczTnU5d1FERFF0alB0alBqWTR4bUdzaTFCLWdoNXdWTjczMjJEYkxydjRheUVhck5FU3VzTlZlaFJrdks1QWpEb29rV0doNnNwcFFpTW5vbkcwRkpHejB4cjJBZVVGLTQxc1pGb1p5ZnNna3N2Y19kd1ZaTU9NQXdXN0JkUVBsNlIxazhYSWNjdWJnbHdJSVptS0RZVjFQLUREMTBnd1Ayc3BCMTkxTld5b09FQXBDNA?oc=5",
-      "published": "Wed, 30 Dec 2026 02:26:00 GMT",
-      "suggestedTitleEn": "Behind the story: 'Once Upon a Time in Harlem' was worth the half-century wait",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcjhPaUJXZjJ2WkpHWnFvcjFTZ2x4d08xMER3OVFvbTlMRlItaWpLemN5QXNZWmo0RGhOQTNRSHJPckVtYk5GNGVhcHctUTlveWdoUWxldGYzMmkxMThtYVNyZE80QmdRZDVITmFhaWg1ZE0ydzhPV3cwRXhvMDA4amFPNGxUVUlCZjVrenJXR0tBRlFINElFYnIzajV5S0RfTW9TalZ0N1RCd0trck1SUlcyLUwyZW9teHFZZTJqV0pCSURWU0hVdDllS04wcEVQdngxWmlDclhuVlBIY2ZGZ1NPVkFDVkNxemVsOXo4UVI?oc=5",
+      "published": "Thu, 31 Dec 2026 00:45:00 GMT",
+      "suggestedTitleEn": "Behind the story: Top 10 weekend arts picks in San Diego: Art to check out at 2 a.m., a 'Saw' parody, New Year's Day concerts and more",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Unexpected finding | Nearly 1,000-year-old straw reveals when a Buddhist library with more than 60,000 hidden documents was sealed in China",
-      "source": "El Cronista",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOS1ZiMkprT2dTbVpQTjBBb3pydUszSWkyVWlYS3llZExYWjlhN1h5cTJrX0tpYUhZVVBkTjR0c1dWbjdqdldBa0VwTnJLb1pZcXo3SklMS25GdkhDZTExRi1CRWZPcENjZk9JeS1SajRNZnRWX1FDMC1rdk9QZnV4TjcxcUw2QVhscXFnYTE4OWkzSG5yUGRPVFFuSHhtTXVVZHNwNGd2TVVlOWQ5YUs4UVhPTGlwcWtxWlFXdlJBZ0tWUHliR1B1YUVEUlhaUl9RdWliOEdQQmN4TFFvSlpsdGRxR2s4aDBmNm1QR0FYcnBUeEdDU2gtbGhnLS1WdGc?oc=5",
-      "published": "Wed, 30 Dec 2026 12:03:44 GMT",
-      "suggestedTitleEn": "Behind the story: Unexpected finding | Nearly 1,000-year-old straw reveals when a Buddhist library with more than 60,000 hidden documents was sealed in China",
+      "title": "District Attorney Larry Krasner highlights violent crime hits historic low in Philadelphia for 2026",
+      "source": "PHL17.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkpXOVotaFMxeFNaaUlNUVVMV203LUNvbWw3Ti15NjA2OU42MEVFd0JhemJJVmN1UGV3eEQ1Nkd1ZnFEVjFLTkhReHRkNVJHZzNFOGZPcFVMbnU2TmcySnJBdFR4TUNQNG9pT3ZuaW5KWTc5X1BnZldHTVlQdmdJUGlFYWp3dVlCRU1fZlVGS1ZsdEJTUGZoYkM3QmpXYXJwdnNWVkpxSm11N2VvNE5rTW1jUmxReXdwTFhXUEZDNjJFNXBwSTh5VQ?oc=5",
+      "published": "Wed, 30 Dec 2026 21:05:17 GMT",
+      "suggestedTitleEn": "Behind the story: District Attorney Larry Krasner highlights violent crime hits historic low in Philadelphia for 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -247,9 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/economy: HTTP Error 429: Too Many Requests",
-    "ar/society: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
