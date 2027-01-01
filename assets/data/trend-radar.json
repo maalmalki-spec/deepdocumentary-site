@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2026-12-31T19:51:03.088742+00:00",
+  "updatedAt": "2027-01-01T06:54:34.590670+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,24 +11,24 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "الخليج بعد حرب 2026: حين تتحوّل الجغرافيا من نعمة إلى نقمة",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHYldNeWZoTUV2a3VKejlmNmxZa093WE9ab204X3lnR2JUekdlWlFrZnd4b3B6YjJaZG5vV1JFWHE3S19Tb3FEdU1Wa2ZvdFd0UXNuQ1JPLS1sTVMzd3fSAWNBVV95cUxOY1hpcEtPLU5IRUI3bS1FMjVCajJ2Mjlla1V0ZDMxSGVUd1dPeFpfUkZ5R1R3THNIczUtQy1IempNbGR4aGFkejhONUZoUEp3NmlPMVNQNjlIY0Fxa0dXR1VxMjA?oc=5",
-      "published": "Sat, 26 Dec 2026 08:53:04 GMT",
+      "title": "السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض",
+      "source": "CNN Arabic",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmM0NUhWaENWVThETUtRbS11aGZqUnlBTU1sYmlGMFVwbmRwZ0IzYTlndWZpOHRVRDMtUDFLSmZOMWdkVExyLTNfUDdhd3JRX09vXzdYNDlmZnlaSVpUZ09lMFJvV2ZFYlFQdUFSWTA1bWx0ckUwX2xSN1V1QzNFUHlrbDB0V3lybXhUQXJPVlI5a2dXMnlHc0NsSkQ?oc=5",
+      "published": "Sat, 26 Dec 2026 14:53:18 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الخليج بعد حرب 2026: حين تتحوّل الجغرافيا من نعمة إلى نقمة"
+      "suggestedTitleAr": "خلف الخبر: السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض"
     },
     {
       "category": "history",
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين",
-      "source": "الشرق الأوسط",
-      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPcjFSVzBuUWU3QkYzSDgyMkhXR1BlZ2cxNkg2Q0N5dndwU3dlWmdPMkpJdVZSdDc3djhnWHJucGEyd0p2S1ZEU3ZFQzR3bzU0ZllZUXRxZWNNY2htdlI4cVNuUU9QWFlWcWhKalJBSzcxZWYzMFRzUklQWWtrRS1hcmlEWUJtTzVtMWVoOV9TeWwwZHVIWmJ3REtVQXFjVWRpeWRob2g2eFhsMjhWRDdfU1pSWlIydkprQW5ZNEJDVEwxSWl3WENib0ZwSFZGX0RERlkxZEhzV1VzSEpsY09xMFdfUUtqd0hXMXJqNlNsWUp0ZE4wbnY0aDFKMVBPTjhSS2M4SVlwOE0tSWFybjg3WmNjYjRnVkNLY01qQnl6YUp2VWZKTWd2LUtCTDNUZmFxazJ5U09vTF9ST1JycGNNQWpDaWZfMzlxYVJ5RzczZU9BNFNweGNaMGFZTWRIcEliSlEtNHJLZlRBQVA4YlBrWUxBZ3NiNGdpWkRqNWZLdm5SWUxGc0Y3OW5XZllCa2NlU0xyWTYtTERoeDZZWDQ3dk9zTXdudlJIenVHV2JwelFRYnIzR0FBNEtyb0ZHVXhaUDVsdHdMYmlDTHNzLWc0elhhMnNuV2ExV3k1MQ?oc=5",
-      "published": "Thu, 31 Dec 2026 13:06:48 GMT",
+      "title": "\"اندبندنت عربية\" توثق آثار قصف حوثي أصاب 42 مدنيا في تعز",
+      "source": "اندبندنت عربية",
+      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOVzFhNDRadk9QOUJNSi1uZ0FRYl9ZWHF3bjMyWUgtcnpwenV2ZnVWd3B1cFdjdlczZE1Dc1ZpY25UUkt3czBrQUMyekNqb05iTW9rWmtOTGZCY3RhMVY4ZTVuNjIwVkV2RUtWT2Zhdmg1T01ZZkF0aGpraWdvb3BURmFiWmlBX1FNcnFxTUFFQnlEN28ySGtyVzkxSlhlVko1N2d1UmpkU0xPekFNb2JJYW0tTkFCOE81ZmVUbmdTVGs5cFV4R29PVVRxZHI0MDNPQlZkUWxRbGVNdk5sWjdiWVNvOUxDcl9KVHJtN3hSdzNZNG1xTW02aEN5OUFFTWxCOElNa3ZJY3Y2Rl9aN004UVRGeFFxQjBxd09vck4yVzJyMDhZWERzZmRrYkFJdUpnX3pubkxGcDlWcHU4NXEwaFpJV0V5bmx3Wjk0OC1KTmRVTUdwWm9wcFB6dTNRODE5UkJCaDBCMThuS2RSMG9yQTlyX2FCU1lLemlrOG94SzRRRW16VFA4YXNDR3hQeW83eVlLX1pyaHB3R3poWHM0RV95X0tndDZnR3dkUWgyOThTdTZINEVDdERMdzlaU2FYR01mamdnOEJ0eG5xTGtNZTJDaVN5SzB2TFZWRVI3QkxkbEdsVE1SaEV1TXl5TDFoM2h3Q05OR2t3UXZodTRQMjBNY281TFpwNWhLU0pRakhRRUt4Y01QanR4anU?oc=5",
+      "published": "Wed, 30 Dec 2026 16:32:18 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: نهب آثار اليمن يتسارع في مناطق سيطرة الحوثيين"
+      "suggestedTitleAr": "خلف الخبر: \"اندبندنت عربية\" توثق آثار قصف حوثي أصاب 42 مدنيا في تعز"
     },
     {
       "category": "science",
@@ -85,7 +85,7 @@
       "region": "arab",
       "title": "السودان يصنف إثيوبيا دولةً معتديةً ويطالب المجتمع الدولي بمواجهة العدوان",
       "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNUloRmoweTZoUWpYUXpwOEx3Z1czNE1fRkYyelRVdVhxSVZiT1VvaXptaU9BM08xb1J5TEx1WXlnQ2RZU0ptUkRGRFNXMXkxVnJoSExR0gFUQVVfeXFMT21pdjF3T01jamNUM2N6Q25jMUhHQlA3NnFTSE5kbV9lSWtlZWltM2l5bGJRSVdGZGZGUVJadkRmQmVPcXdQNXVqbXJQa1M4YjZUaWFt?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNUloRmoweTZoUWpYUXpwOEx3Z1czNE1fRkYyelRVdVhxSVZiT1VvaXptaU9BM08xb1J5TEx1WXlnQ2RZU0ptUkRGRFNXMXkxVnJoSExR?oc=5",
       "published": "Sun, 27 Dec 2026 16:20:00 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: السودان يصنف إثيوبيا دولةً معتديةً ويطالب المجتمع الدولي بمواجهة العدوان"
@@ -97,7 +97,7 @@
       "region": "arab",
       "title": "محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون",
       "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02VGlHeDFSYnBRc3M3NlJIUUcyQTA1aTA3NHlxU2R6c3BxMnFqd1p1Ym5Fd0R3bVlHaU9LVEluTEVLR201TWw4ZkQ0ZkRUMFV2c29hTFlB0gFUQVVfeXFMTVhNMzVuVl9WTmhIN1VtWUk4ZTFpODB6WVIxSFRNdHQ2OXZkYXV1cmQ5SkFQUU1FeVNYbFJsSHN6clNVTHZQMTlZTGNDS18zdnl0b2xv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02VGlHeDFSYnBRc3M3NlJIUUcyQTA1aTA3NHlxU2R6c3BxMnFqd1p1Ym5Fd0R3bVlHaU9LVEluTEVLR201TWw4ZkQ0ZkRUMFV2c29hTFlB?oc=5",
       "published": "Tue, 29 Dec 2026 16:25:00 GMT",
       "suggestedTitleEn": "",
       "suggestedTitleAr": "خلف الخبر: محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون"
@@ -107,12 +107,12 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "arab",
-      "title": "عام / أمانة مجلس التعاون تعلن بدء تحقيق مكافحة الإغراق ضد واردات دول المجلس من منتج نجيلة \"عشب اصطناعي\" ذات منشأ المصدرة من الصين وفيتنام",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zUHVBaUV3RXd6RTJYU3dyUmFPTzhUSlJneFQ5NWc5Q2ktWkRfM3czNTJyQl9lLWtYM3VVaklRN2QwU0c5b0E?oc=5",
-      "published": "Tue, 29 Dec 2026 11:55:26 GMT",
+      "title": "النقاط الحمراء الصغيرة.. لغز كوني تصدر اكتشافات جيمس ويب في 2026",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNLVBCVEtYd0otdllkVHpKejBBS2paOUhic3lJdjJka3V2NUpBOXFSZ09xeUlXek9aMWlKcWpyaEFLZkpUT251MVBGbUN6akxpWi1ERnFPaGpqdE9kTU00TDVTT0hWR0ZGUzlWUEIzUGx2dVF1MHF4RDVzT3NlVHdZWTc3TkNTTWZ2X3NyX2ppUklNXzh1ZkMzcUxUNkl2VXQ4NjEwcDJvQTYwV2VzUlAxbnhKVmtIcERuQkhuMnZUb0FiQV8yS3dDRnhEZU5nTTQ3V0JOMDRSVWc2TjN4N2NvVEdvUFlfNmV6a3ctY0FBOUtLazlpZnpVQ2dfT0ZrZkJrc3p2R2c0b1diamlEYXl1Wmx1ZTduNFFydXl4T3RHeUtITHFETHZRdEw4QVJsT0VOQkJERUsxc250Z1o0Q0NjdDhIc1lZSTd0LUVxamZzWjVXVGpzekg0?oc=5",
+      "published": "Wed, 30 Dec 2026 12:35:18 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: عام / أمانة مجلس التعاون تعلن بدء تحقيق مكافحة الإغراق ضد واردات دول المجلس من منتج نجيلة \"عشب اصطناعي\" ذات منشأ المصدرة من الصين وفيتنام"
+      "suggestedTitleAr": "خلف الخبر: النقاط الحمراء الصغيرة.. لغز كوني تصدر اكتشافات جيمس ويب في 2026"
     },
     {
       "category": "space",
@@ -131,11 +131,11 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "World rings in 2027 after a year of new wars, political upheaval and AI threats",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0lvOW1Ldk13ZHRXMnFkSURDQkdFMjI3WDNvbjNfVDZBRHNmd3l0T1dYTzk5Z2pFRDcyVHpwSjdReUFGUHJKSkljNFltWFY0cElPdVhtcjVvQ2J1ZUhqVjFCUVJoQWFfZkRqYXM4cUJYUHplc2JvQ0poc3ctTGFXUTVCNFhWMHJFVnBreFNVQ0h6TWZWeDBuVkJFbDBOS19HWEkyTEM3amRKQUNiS1ZZckZMSXJCYnNISlVqU0FOTHE?oc=5",
-      "published": "Thu, 31 Dec 2026 13:19:42 GMT",
-      "suggestedTitleEn": "Behind the story: World rings in 2027 after a year of new wars, political upheaval and AI threats",
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "published": "Fri, 01 Jan 2027 02:59:49 GMT",
+      "suggestedTitleEn": "Behind the story: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zLXNPaUdGMS1MMS1vNGtHVkZKUVk0bkd4dGlmQU5iQm1pN0dZT2F2OVVFTWIweEdqZVVGbjRncGI0QTRfQUZoZnFhZlVoY3lTTHMyd3dBNXNBbFljTEd2S2h4WlRVVVdDeUNOQkUyQQ?oc=5",
-      "published": "Thu, 31 Dec 2026 10:28:23 GMT",
-      "suggestedTitleEn": "Behind the story: Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "title": "Milestones and Achievements of 2026",
+      "source": "www.utsouthwestern.edu",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2pRaW41MVVWUFRuc2tPLWNJZGg1ZFhnUTI4dkZ2LWZiWXlKYkhINVpydXFTRU85R1ZHQnRwc05MWV9KS1RfZkJYT1ZrN3JDM2dqcVlsMEgxb3Z1X0lfZEI3UjNwWjItQm1iZWRBU21EOFFYeUJZeGJqQUZkemczNWFKRlFGNHB5OENpb1k4Z1Z4NExQamhLWjB1WkNCTEw5bEFmUWlLQ0JOT3B2UnpHQVl4ZU9QaVVsYVNFLW4wbUZMNmRZbHZXYVRHSWRpZ2xxNFRISm1Sd0xqV2c?oc=5",
+      "published": "Fri, 01 Jan 2027 02:00:56 GMT",
+      "suggestedTitleEn": "Behind the story: Milestones and Achievements of 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
-      "published": "Tue, 29 Dec 2026 20:42:51 GMT",
-      "suggestedTitleEn": "Behind the story: At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "title": "AI/SI and Employee Privacy: Navigating California’s Automated Decision-Making Technology Regulations and Beyond",
+      "source": "Snell & Wilmer",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZm00dV9qX1ppZ0JKWTFOT01jWjl3VHhxc29vNGxncEcxc01Ma05TamhoZDhOM1lGY0hpZUxtMF93cElCdjNHbEhqS3RIUDZ0dEV6UFYybVVib2EtWVByZTNlMHNBdzdscXk2ZHBnVXQ0Vkg5LVV6dXM5VUZhWXJjSmFxOUVCM1ZSYnh3aTVlY3ZWUW5Dd3poZ3JhTC1UYnpfcU41VkpPM0tDNFdTVGhhVm03VEo3MkQ3SElWNkN4UlB4eXM1S1dRbmhTalJMZGV3aHgyY09QQ3o0S2Va?oc=5",
+      "published": "Thu, 31 Dec 2026 23:35:14 GMT",
+      "suggestedTitleEn": "Behind the story: AI/SI and Employee Privacy: Navigating California’s Automated Decision-Making Technology Regulations and Beyond",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Minnesota business applications grow despite tough economy",
-      "source": "kaaltv.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ2t3TmVueTZTTExxSlhCR0VGNmNwYlY3dHRqbTQ0ZURtcVViUklWM05KeVJKNjByVzVLNVU5akFPLWZZSThEMkRpczJudFNLTTMwR0E4S2ZtcUxrWnhiNHRDeEdRbmwzSFM2bFVhTXE2dlFDTU5QQ2psT0E0alZuS1pnajQtN0ZxUTNPOUdKdVpVekMxMWxueFdNU0ZhM2c?oc=5",
-      "published": "Thu, 31 Dec 2026 12:00:13 GMT",
-      "suggestedTitleEn": "Behind the story: Minnesota business applications grow despite tough economy",
+      "title": "Seattle is building the next economy",
+      "source": "The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEdjeGY4OWpUN3g5U2xULVplYTdwSnJ2WlY0N05sNVQ5QV9LTFZJWHhpMXRfZEd5NHh1XzVyWTRFXy1jdVhoZE1BX21sUU1GcEdhMVVFTzJEQ09STDRkazFOQ3BYeFRKZHVNZkdCMmdwMjZSc2VXUWhRMFQtbjlod2dwWi10aUZUVEN4LTI1VnhKOGFqbDA0bkwtR3RCNWwyN0RRZA?oc=5",
+      "published": "Fri, 01 Jan 2027 05:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Seattle is building the next economy",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Top 10 weekend arts picks in San Diego: Art to check out at 2 a.m., a 'Saw' parody, New Year's Day concerts and more",
-      "source": "KPBS",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPcjhPaUJXZjJ2WkpHWnFvcjFTZ2x4d08xMER3OVFvbTlMRlItaWpLemN5QXNZWmo0RGhOQTNRSHJPckVtYk5GNGVhcHctUTlveWdoUWxldGYzMmkxMThtYVNyZE80QmdRZDVITmFhaWg1ZE0ydzhPV3cwRXhvMDA4amFPNGxUVUlCZjVrenJXR0tBRlFINElFYnIzajV5S0RfTW9TalZ0N1RCd0trck1SUlcyLUwyZW9teHFZZTJqV0pCSURWU0hVdDllS04wcEVQdngxWmlDclhuVlBIY2ZGZ1NPVkFDVkNxemVsOXo4UVI?oc=5",
-      "published": "Thu, 31 Dec 2026 00:45:00 GMT",
-      "suggestedTitleEn": "Behind the story: Top 10 weekend arts picks in San Diego: Art to check out at 2 a.m., a 'Saw' parody, New Year's Day concerts and more",
+      "title": "An OK end: ‘Dune: Part Three’ is a visually stunning spectac...",
+      "source": "Sacramento News & Review",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ1NHSEt5WTZ2d2wtRHBEZDlQMnVOdnFnNjVMY3Jhb1U1RmJXOG5pWjF1eHhUb00tRmMxWklXMjdkYXphUnJQZUxLUEY2VTFNS0lZYXNNODQ3WVJYYWRFRkJyRzF1QmFjV3NvTjkwc2dOcHVZU2toQ1pSa2RLd2QwSjRqWWI0NXdaRnlTc1FpV1h0UFF2NDZLOVZfZUp3QXZTRk9LOXFtRDV4ekNrQkJmd2V3QjNKcjlWZmJNcTE1UkJmaU9zVXFaUXNmRnE?oc=5",
+      "published": "Thu, 31 Dec 2026 22:15:00 GMT",
+      "suggestedTitleEn": "Behind the story: An OK end: ‘Dune: Part Three’ is a visually stunning spectac...",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Our best true crime and history stories of 2026",
-      "source": "InForum",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUzJRQVFYdUlyd0M1Nkh5Q2JoT2tQMWdhTTE1dlhPVDV2aTZMVGRRV05zazFVVDZlSFpPTldZZEpqYzFOdDBDSWV4cU1hWm9NY2pVbnlkZWNnb3FoNzhodXFYMTR0bG5KZFA5NzU4N3ByVHREOEpZVngtU2ctMTRTbk5QcUhUd0RtUzdGQndOQQ?oc=5",
-      "published": "Thu, 31 Dec 2026 19:31:39 GMT",
-      "suggestedTitleEn": "Behind the story: Our best true crime and history stories of 2026",
+      "title": "5 serial killers born on New Year’s Day",
+      "source": "Crime+Investigation UK",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczYzTXVnb3g3aDFVZnRwR0I1MWV2c2dvdlI4RUF0SDJkcTg4dEh1SUlCbG5QcEItVU51YjlGZGZkX2NXeWxtd1UtMHd4amctU2s1MDZJeXp6RzctYkpCVm5vMlBHcWxBM0NxbFk1ODF4QjZpZFhuT1JwSjhYMzQ5M0otRndzRFFjTndwWA?oc=5",
+      "published": "Fri, 01 Jan 2027 05:13:12 GMT",
+      "suggestedTitleEn": "Behind the story: 5 serial killers born on New Year’s Day",
       "suggestedTitleAr": ""
     },
     {
@@ -247,8 +247,5 @@
       "suggestedTitleAr": ""
     }
   ],
-  "errors": [
-    "ar/world: HTTP Error 429: Too Many Requests",
-    "ar/mystery: HTTP Error 429: Too Many Requests"
-  ]
+  "errors": []
 }
