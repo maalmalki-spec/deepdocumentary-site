@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2027-01-01T06:54:34.590670+00:00",
+  "updatedAt": "2027-01-01T19:52:10.555943+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -23,12 +23,12 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "arab",
-      "title": "\"اندبندنت عربية\" توثق آثار قصف حوثي أصاب 42 مدنيا في تعز",
-      "source": "اندبندنت عربية",
-      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOVzFhNDRadk9QOUJNSi1uZ0FRYl9ZWHF3bjMyWUgtcnpwenV2ZnVWd3B1cFdjdlczZE1Dc1ZpY25UUkt3czBrQUMyekNqb05iTW9rWmtOTGZCY3RhMVY4ZTVuNjIwVkV2RUtWT2Zhdmg1T01ZZkF0aGpraWdvb3BURmFiWmlBX1FNcnFxTUFFQnlEN28ySGtyVzkxSlhlVko1N2d1UmpkU0xPekFNb2JJYW0tTkFCOE81ZmVUbmdTVGs5cFV4R29PVVRxZHI0MDNPQlZkUWxRbGVNdk5sWjdiWVNvOUxDcl9KVHJtN3hSdzNZNG1xTW02aEN5OUFFTWxCOElNa3ZJY3Y2Rl9aN004UVRGeFFxQjBxd09vck4yVzJyMDhZWERzZmRrYkFJdUpnX3pubkxGcDlWcHU4NXEwaFpJV0V5bmx3Wjk0OC1KTmRVTUdwWm9wcFB6dTNRODE5UkJCaDBCMThuS2RSMG9yQTlyX2FCU1lLemlrOG94SzRRRW16VFA4YXNDR3hQeW83eVlLX1pyaHB3R3poWHM0RV95X0tndDZnR3dkUWgyOThTdTZINEVDdERMdzlaU2FYR01mamdnOEJ0eG5xTGtNZTJDaVN5SzB2TFZWRVI3QkxkbEdsVE1SaEV1TXl5TDFoM2h3Q05OR2t3UXZodTRQMjBNY281TFpwNWhLU0pRakhRRUt4Y01QanR4anU?oc=5",
-      "published": "Wed, 30 Dec 2026 16:32:18 GMT",
+      "title": "ما حقيقة الحيوان الذي أثار رعب الأهالي بمصر.. تمساح أم زاحف آخر؟",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13ZGRoVGdabG1aTjB2akNtOEVuazBZeHNUanE5WUJ4VXdYLUdtY2NibjJqeEJhRWZJdEJOYUp3Vkt6czdQTnB4VVkyZmNDWFV1ZlhaUg?oc=5",
+      "published": "Fri, 01 Jan 2027 13:27:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: \"اندبندنت عربية\" توثق آثار قصف حوثي أصاب 42 مدنيا في تعز"
+      "suggestedTitleAr": "خلف الخبر: ما حقيقة الحيوان الذي أثار رعب الأهالي بمصر.. تمساح أم زاحف آخر؟"
     },
     {
       "category": "science",
@@ -47,24 +47,24 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "arab",
-      "title": "تركوا الذكاء الاصطناعي يدير 8 مدن افتراضية.. فماذا حدث؟",
+      "title": "كيف سيغير الذكاء الاصطناعي حياتنا في 2027؟.. 6 توقعات ترسم ملامح العام الجديد",
       "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOaE5KY00wdFN4RWZ0YjdYZEExT0gxSmw5d19KUWFfejZib2xPV0o1clNHVlQ4Zy1Zc2g3aGJxSG0yejBMV2FIZ29aczJXRF9kWWhpZmVoRlZLYzRKdUJXS1l1b0REXzZnMFd6NTUxREhDeWdGX1N6bU9GUDB3bERjbktJOHlqTmpLTEJkMHVCXzBJWm8xa2VjZFRBTHBYU3Z6Q0dTblpNSXBMMWJIc2g0N2Nrd2NiVERRQ1RmeG9TYkxjeThmMFJILTJNREVLejBRRURhSjdPTkNBUnI4ZmNwUS1QVW5kMXNONkhhajY5VEZvZENtcklsa29IMWNEcUhhSXpubE1MaUdHTC0tVFlMRTh3RnNILTR4TEFnZVl1bTF6Y1BMMVdEM2tGZG50Y1Vxa2pKVQ?oc=5",
-      "published": "Tue, 29 Dec 2026 12:59:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxONXdtRTdtUm1XZUtad3FxcGdfTVBtaUt0ZUFLMUpGNlRmZDJtbUpSYS11US1BdjRzRTVHTWtfZlNEdUl4RkZnS2FrT1g0ZVVOT25XbWJFWUFfSHVxSnFMM3VNWVJ4a1lrR0xMY0FEYnF1TW80SGRoVldnRkh0c0x6aXdzdEtOaVVsT1RUOVpHODFodFlhMjdBTDNGc2NBaWFIRGlaWThlU3hJS1NXemhmOGEtRHdDZjZMVmx6ZUhJMndWczV5eHJEYjVZeHR0MG9tOWpCZUpGbnNBOUZYUXY4R3ZaN3l2RnRLVmJrczNKckQwR2dqZ3NRcmM5WVV5M0RlWnZYMkMyVEZTbzczRThhOGpLMjN2dVN1SzdtQ29QbmM2UW00UU5uMUhkWXBOVWRwcjNfb0QxcUswNTkzeWR5WXIwckFkMWxJcC04eGVZZTVPOUE?oc=5",
+      "published": "Thu, 31 Dec 2026 13:38:18 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: تركوا الذكاء الاصطناعي يدير 8 مدن افتراضية.. فماذا حدث؟"
+      "suggestedTitleAr": "خلف الخبر: كيف سيغير الذكاء الاصطناعي حياتنا في 2027؟.. 6 توقعات ترسم ملامح العام الجديد"
     },
     {
       "category": "economy",
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات",
-      "source": "الجزيرة نت",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUNYUGtKVkc2bnNicWE3UGMzcmhRVkNuQXMzendvQnFzQVVHOGVjUm1oY3dZTHU0WE1pWlNpWGYyRXIwaHA0U0dVWTdjcDZyZ2U0djVNSkRnVmlWSXFLSDNybUxSMVROcmwyT2xtTktXOUI3cE1kUzlvVnZabG5ZalVfZXBBdU9sNEFkQl9oUnVJakJESC00UG1aa3BWMVp4eU1WaktlMWJHdXJLaHRNNzhkYjA3ZlIxTWxIZUlhM2Q1enpFYzNyVzRBbXZMLXNVdmRWaWVVU1dOQkNNVkdMTWJSVGNQbVVEdTdQanF2WXF3LXVpR0hKVmducXRHd3poeS1YRDJwdzBBTXpTVzBkSk9CNTZCLU9ENXE0aURhcEU1R0dRUTNDY09BZXQ?oc=5",
-      "published": "Thu, 31 Dec 2026 16:19:17 GMT",
+      "title": "خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81dWRiSGljSUEwTGd0SVl4a0tCWXV3RnNUUmlRaFdIcHR4bThLSXoydU5IdzI4ZW5NLXFSdGhkTmZaa25IWHFoU192ZVNiY2VDTXVWN1Q4eFpMb05VSlHSAWNBVV95cUxPMFc5UWJjMGVhTzZ4NFF2WUFHNTdNd3FQT29XNzBjU3V3aERVQncxVFRnaXBSY202YjNhRTkySmhSdmdSdzloYWJ2eHZHei1UdEc2aGc5Z01jMjY2cEZSLVFoUXM?oc=5",
+      "published": "Sat, 26 Dec 2026 09:37:59 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات"
+      "suggestedTitleAr": "خلف الخبر: خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان"
     },
     {
       "category": "environment",
@@ -119,12 +119,12 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "مهمة إنقاذ عاجلة في الفضاء.. رائدا فضاء يخرجان لإصلاح عطل خطير بالمحطة الدولية",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QMkFsc1REaGp5cWR0N3J3V3FrWVptYTJIZjdxSDZXTlRiRks4SE9RU0VUZXkxcTN0NFpndXBnZmJSN2swY1V5bG9XODc3bloyc0E2ZNIBVEFVX3lxTE1aTURTaFNQSW0wSmhlR3JUU2dTYmtIY2VTV2xQTDFHN0V2ZXBYWGpuY0FLMWFTRFZXMzBzYk1tbjVDMEJqdl9rVFJMelVyVUVJSWQ1bw?oc=5",
-      "published": "Fri, 25 Dec 2026 09:06:00 GMT",
+      "title": "عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TcXdjbXlMNGdqMnV5ODhGVTZiZDl6TmNjMVBvVUI1SXJqRnMtYVZXclZrQURCeV8zMzdreGJhRkxlOGtPRW1VczZn?oc=5",
+      "published": "Fri, 01 Jan 2027 19:27:06 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: مهمة إنقاذ عاجلة في الفضاء.. رائدا فضاء يخرجان لإصلاح عطل خطير بالمحطة الدولية"
+      "suggestedTitleAr": "خلف الخبر: عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027"
     },
     {
       "category": "world",
@@ -134,7 +134,7 @@
       "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "published": "Fri, 01 Jan 2027 02:59:49 GMT",
+      "published": "Fri, 01 Jan 2027 18:43:59 GMT",
       "suggestedTitleEn": "Behind the story: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "suggestedTitleAr": ""
     },
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "West Bank excavation unearths ancient history – and reignites debate over control",
-      "source": "Jewish Telegraphic Agency",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVXA1MHFEYWp0ZGQ3SEZxVk9EOHFEd2pvVWFQd3VqR0gwcHF5ZWV3SkJtdWdPdnhyTW44OTJ4OWZoZXJEQU1vcjJvOFVkSGl0cVVVZk1sdDJGVGptRWNoc0g2MEVJRG9ySkJ0ODZqWDBhZjVnOVIzSGE0WXliYVRnZWpvR3ZZZmJsd1o0LUtCWEg3bnFEQUxwLVFhN3dFbjB5dnkzdk9mSzdlQzM3N2ZtZWpKZ3JpZW45?oc=5",
-      "published": "Thu, 31 Dec 2026 10:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: West Bank excavation unearths ancient history – and reignites debate over control",
+      "title": "4,700-year-old shipwreck found in and by Türkiye tops list of scientific discoveries in 2026",
+      "source": "TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yMTNpcWJqWTg3M1hJUy1kcXZGN0hOZUh6NGNjQkNDZUFrM3ZxN0pHVEZJNmJWWVhIRTBLazRJbnpSekpTRnJmVzlEQWdBR3U5Qk5NeG9SV18?oc=5",
+      "published": "Fri, 01 Jan 2027 14:25:59 GMT",
+      "suggestedTitleEn": "Behind the story: 4,700-year-old shipwreck found in and by Türkiye tops list of scientific discoveries in 2026",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "AI/SI and Employee Privacy: Navigating California’s Automated Decision-Making Technology Regulations and Beyond",
-      "source": "Snell & Wilmer",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZm00dV9qX1ppZ0JKWTFOT01jWjl3VHhxc29vNGxncEcxc01Ma05TamhoZDhOM1lGY0hpZUxtMF93cElCdjNHbEhqS3RIUDZ0dEV6UFYybVVib2EtWVByZTNlMHNBdzdscXk2ZHBnVXQ0Vkg5LVV6dXM5VUZhWXJjSmFxOUVCM1ZSYnh3aTVlY3ZWUW5Dd3poZ3JhTC1UYnpfcU41VkpPM0tDNFdTVGhhVm03VEo3MkQ3SElWNkN4UlB4eXM1S1dRbmhTalJMZGV3aHgyY09QQ3o0S2Va?oc=5",
-      "published": "Thu, 31 Dec 2026 23:35:14 GMT",
-      "suggestedTitleEn": "Behind the story: AI/SI and Employee Privacy: Navigating California’s Automated Decision-Making Technology Regulations and Beyond",
+      "title": "Analysis | The most useful things to do with AI without giving in to the slop and doom",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
+      "published": "Fri, 01 Jan 2027 18:00:00 GMT",
+      "suggestedTitleEn": "Behind the story: Analysis | The most useful things to do with AI without giving in to the slop and doom",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Seattle is building the next economy",
-      "source": "The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEdjeGY4OWpUN3g5U2xULVplYTdwSnJ2WlY0N05sNVQ5QV9LTFZJWHhpMXRfZEd5NHh1XzVyWTRFXy1jdVhoZE1BX21sUU1GcEdhMVVFTzJEQ09STDRkazFOQ3BYeFRKZHVNZkdCMmdwMjZSc2VXUWhRMFQtbjlod2dwWi10aUZUVEN4LTI1VnhKOGFqbDA0bkwtR3RCNWwyN0RRZA?oc=5",
-      "published": "Fri, 01 Jan 2027 05:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Seattle is building the next economy",
+      "title": "Seven Business and Economic Trends to Watch in Pasadena in 2027",
+      "source": "Pasadena Now",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlU5anBka3Z3a3ZaaEtjSDJqQXh1WkNpN1FRclBzVkdvUEo2SWV4bkJ3QmhvX0pZSy1KZ3Y3YkpfRnhrajFad1lkdWNEaXJYazNiT3loZVY3SzNvQjV0WDhZQk5GdXdGRGwtZ1VNbTY4c2doUVl4UWNlS1hoZzAzVDJqZG5abk4yWjhBR1QtRkVtNDN4aWJEVnladDVMVWlPLUlZ?oc=5",
+      "published": "Fri, 01 Jan 2027 09:00:35 GMT",
+      "suggestedTitleEn": "Behind the story: Seven Business and Economic Trends to Watch in Pasadena in 2027",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "$4.17B environmental bill clears Legislature. What's in it for Cape Cod?",
-      "source": "Cape Cod Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUxoR1ozRk83cDlhNFlxX2FKVWszbUlXSXRnaXVralJ4c0FEeGxxQUdXYm0zV2VrSDRsbVVkY0FCTVUxcVJOemQxbGxXLWNGR05MSDlCVEJQYXVsazhib0RHSVVkNElRZzVON3p3WkYwS1g2OGUwVmJtSjY1QnpiZlZ5YnNCX21ZWVBmRDVleFQ0T01vVUx0S19yWUZaZUhPZVNISGsybmNxMS13RXhuT2NPMnpCUQ?oc=5",
-      "published": "Thu, 31 Dec 2026 11:05:00 GMT",
-      "suggestedTitleEn": "Behind the story: $4.17B environmental bill clears Legislature. What's in it for Cape Cod?",
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
+      "published": "Fri, 01 Jan 2027 17:49:00 GMT",
+      "suggestedTitleEn": "Behind the story: Could we fix the climate crisis by 2050? This is what it would take",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Study reveals a lack of scientific consensus on cultural factors associated with suicide",
-      "source": "EurekAlert!",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5NDUwTmxhTnh3QjVhc3pwQkg0VHRIRVhldGRrZllkcjU5eTNhU2c5MjdrdGI5MndLOUpmVUFKQmI5ektyS0Y2UF9fNlRFM0V4T0tKZ3Q3N0lPblZC?oc=5",
-      "published": "Thu, 31 Dec 2026 15:31:45 GMT",
-      "suggestedTitleEn": "Behind the story: Study reveals a lack of scientific consensus on cultural factors associated with suicide",
+      "title": "Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
+      "source": "PsyPost",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFRMTndDa3RJSm9mR2pnVUFYTDh0a1RJbHBUY1lldmFKd1RKTXJaNE5rRmxvMzk5Y1hPX3padHZTazNraUlfUmpVSEJpMG5EbFpYb3VtUzRzTWF1NmQ5VldxNlMwYmdIVURGUzZtTzNWMjRhZTlJNnpYSlNYb0hwSHNrSFhWQzVtc1NkYVg3Y1ZWancwOEdwY1puSlBJcG5pVC1vSXJfT3drLWN1aHdOYVRn?oc=5",
+      "published": "Fri, 01 Jan 2027 13:17:23 GMT",
+      "suggestedTitleEn": "Behind the story: Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "An OK end: ‘Dune: Part Three’ is a visually stunning spectac...",
-      "source": "Sacramento News & Review",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZ1NHSEt5WTZ2d2wtRHBEZDlQMnVOdnFnNjVMY3Jhb1U1RmJXOG5pWjF1eHhUb00tRmMxWklXMjdkYXphUnJQZUxLUEY2VTFNS0lZYXNNODQ3WVJYYWRFRkJyRzF1QmFjV3NvTjkwc2dOcHVZU2toQ1pSa2RLd2QwSjRqWWI0NXdaRnlTc1FpV1h0UFF2NDZLOVZfZUp3QXZTRk9LOXFtRDV4ekNrQkJmd2V3QjNKcjlWZmJNcTE1UkJmaU9zVXFaUXNmRnE?oc=5",
-      "published": "Thu, 31 Dec 2026 22:15:00 GMT",
-      "suggestedTitleEn": "Behind the story: An OK end: ‘Dune: Part Three’ is a visually stunning spectac...",
+      "title": "Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
+      "source": "Bay Area Reporter",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcGU2a2trRE5RTkxqTTNIb0gzMHlwa3hDTy1rVjBGS1FmWHdMa05PVnFGUWNyb1dVbVBTam5JSzE4LXpqeTBVUmlfeDNLMU4zOUtxSFBkeEoxRVZucUMwV2UyZFF2WDJ2UnhVVHpSYTZSMFRWWmVVcEtJWmg4TXVSWmtZcmY5RmlnbGtUZWpaWmQwWVk3eG4yb1Zma19tT1FQTGVweWJ6XzNCT2pzZzdRZVBzMHhtQUVRMmtiWU9qU0gxdmVrS2FQLS1ZaUdHb1BRNVFDNHFXS2RmaVJkdXdOaFpiUkNFZkZKU3JnaXBwaEpUNC1oMEd3YkRhOFVFekJKamNCejQ5SjRmMlpxMk9QVGJld0hIc0xwdWtDVVl0RkRRVUIwRHBCNkVoUk90T0pFalFN?oc=5",
+      "published": "Fri, 01 Jan 2027 17:04:26 GMT",
+      "suggestedTitleEn": "Behind the story: Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "5 serial killers born on New Year’s Day",
-      "source": "Crime+Investigation UK",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQczYzTXVnb3g3aDFVZnRwR0I1MWV2c2dvdlI4RUF0SDJkcTg4dEh1SUlCbG5QcEItVU51YjlGZGZkX2NXeWxtd1UtMHd4amctU2s1MDZJeXp6RzctYkpCVm5vMlBHcWxBM0NxbFk1ODF4QjZpZFhuT1JwSjhYMzQ5M0otRndzRFFjTndwWA?oc=5",
-      "published": "Fri, 01 Jan 2027 05:13:12 GMT",
-      "suggestedTitleEn": "Behind the story: 5 serial killers born on New Year’s Day",
+      "title": "Franklin expedition wreck dives paused: What it means for the mystery | History",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUE8tVl8yXzA3MUdZem1wcWdPQUgtUE1hdG1nX3BCTVRhM0tGRk1GTC1zQmN3bXI5QWNxOVdud1d1MU9CbXNBUDFFd0VJWUFmMVNXc3laR2d6TnQ3OEpWREt6UGRZRUxIRlZldmYtMW81bUN4UDB0YjhzUk9wem9FU2t4bkpHOGxTNGZGcWZieDdFM3AzOWJZaXI4Rl9leHpUdHFLWUtPUmR4d2s4V2lzRjNHZkhUcUQyUkJkWm13?oc=5",
+      "published": "Fri, 01 Jan 2027 16:16:32 GMT",
+      "suggestedTitleEn": "Behind the story: Franklin expedition wreck dives paused: What it means for the mystery | History",
       "suggestedTitleAr": ""
     },
     {
@@ -239,11 +239,11 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "global",
-      "title": "Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato",
-      "source": "BBC Sky at Night Magazine",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CUGtuejJXNUdxT0dsUF9EaFJ2NG5MQl94NzdpdDJVeVZ0SUZSY2V3UUJpTGZSR1Bld1AzUUkyelFDQ1Y5d1YwUTBqWFo2NlhSTVotLTYwUGpqZGxsMEFpWWNBb1VyeWhKTHdfQXZEWlhmV3NSSGRtNA?oc=5",
-      "published": "Thu, 31 Dec 2026 11:01:00 GMT",
-      "suggestedTitleEn": "Behind the story: Biggest space stories of 2026 – from Artemis II to Voyager, strange signals, black holes and... a potato",
+      "title": "On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcS1DSUstME5abVY0bmhlNXFyVDJaVG1xeHJUNFFvV0lDR3pJZW9JRlZBeU1LOWo5U1lMbzMwUzE2YU44ZjVsYnEySXk1Qks1bjI3ZUFfeTRoQXc4QXphQ3BQazRTdWVZaVMtc3RLOWJTS0hQeGd4eVdSd2lNZ1FkTg?oc=5",
+      "published": "Fri, 01 Jan 2027 16:33:36 GMT",
+      "suggestedTitleEn": "Behind the story: On this day in space! Jan. 1, 1801: Sicilian astronomer Giuseppe Piazzi discovers dwarf planet Ceres, the largest asteroid in the asteroid belt",
       "suggestedTitleAr": ""
     }
   ],
