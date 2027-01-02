@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2027-01-01T19:52:10.555943+00:00",
+  "updatedAt": "2027-01-02T06:14:23.590615+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -11,12 +11,12 @@
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "arab",
-      "title": "السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض",
+      "title": "السعودية.. الأمن يُعلن ضبط مواطنين ومقيمين سودانيين ويكشف عن مخالفتهم",
       "source": "CNN Arabic",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZmM0NUhWaENWVThETUtRbS11aGZqUnlBTU1sYmlGMFVwbmRwZ0IzYTlndWZpOHRVRDMtUDFLSmZOMWdkVExyLTNfUDdhd3JRX09vXzdYNDlmZnlaSVpUZ09lMFJvV2ZFYlFQdUFSWTA1bWx0ckUwX2xSN1V1QzNFUHlrbDB0V3lybXhUQXJPVlI5a2dXMnlHc0NsSkQ?oc=5",
-      "published": "Sat, 26 Dec 2026 14:53:18 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUplZDl2UUI5UHU3My16STFNMVB5OWV2Z0NkM2luU0JnMUtwaUZaQ0RLNFpZYUhGWWk0SkNOd2NFMmNFZHVMby1LdUFiOFA5LUJLSDdOWkxReXY5aUdPc2t0SFdkMm9tUHdWZ1RjNi01RWRCNVJyYWptbFNqLUxEYmE5ZDJsaE4tOWR3cS00MVF2NC1FQVpoWFVpQV96al9Lal9ZdXhWc29yQUZoYmVZ?oc=5",
+      "published": "Thu, 31 Dec 2026 12:26:05 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: السعودية تكشف عدد قتلى وإصابات سقوط شظايا صاروخ حوثي في الرياض"
+      "suggestedTitleAr": "خلف الخبر: السعودية.. الأمن يُعلن ضبط مواطنين ومقيمين سودانيين ويكشف عن مخالفتهم"
     },
     {
       "category": "history",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون",
+      "title": "وزير الثقافة ينعى الصويان: فقدنا أحد أبرز رواد الدراسات الأنثروبولوجية",
       "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02VGlHeDFSYnBRc3M3NlJIUUcyQTA1aTA3NHlxU2R6c3BxMnFqd1p1Ym5Fd0R3bVlHaU9LVEluTEVLR201TWw4ZkQ0ZkRUMFV2c29hTFlB?oc=5",
-      "published": "Tue, 29 Dec 2026 16:25:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSnJrYlBIUkdmVS1ORlgyZndaVGd0QU5XXzhVV1ltQjR0Q2NfOVRWcGVZd2lvWXBQTVQxN3Nmb3k1N1hPal9LUVl6eld2eXJJU1hMbmVWVHpkeFE?oc=5",
+      "published": "Thu, 31 Dec 2026 14:19:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون"
+      "suggestedTitleAr": "خلف الخبر: وزير الثقافة ينعى الصويان: فقدنا أحد أبرز رواد الدراسات الأنثروبولوجية"
     },
     {
       "category": "mystery",
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027",
-      "source": "وكالة الأنباء السعودية",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TcXdjbXlMNGdqMnV5ODhGVTZiZDl6TmNjMVBvVUI1SXJqRnMtYVZXclZrQURCeV8zMzdreGJhRkxlOGtPRW1VczZn?oc=5",
-      "published": "Fri, 01 Jan 2027 19:27:06 GMT",
+      "title": "وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027",
+      "source": "عكاظ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mZ0YxWlNfSmc3aXV4amc0eFY0Z2Zvem9NNDExSjFwNUdqcm9yeDNZQ2NOT3RSb3otcjVQdHdXYU1wTnVuNU5ZMlR0V0pDbFZCVjRBSUxicDRrZnpMQlZv?oc=5",
+      "published": "Fri, 01 Jan 2027 19:31:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027"
+      "suggestedTitleAr": "خلف الخبر: وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "published": "Fri, 01 Jan 2027 18:43:59 GMT",
-      "suggestedTitleEn": "Behind the story: Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "title": "Live updates: U.S., Israel launch new strikes against Iran",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
+      "published": "Sat, 02 Jan 2027 00:00:21 GMT",
+      "suggestedTitleEn": "Behind the story: Live updates: U.S., Israel launch new strikes against Iran",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "Milestones and Achievements of 2026",
-      "source": "www.utsouthwestern.edu",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxON2pRaW41MVVWUFRuc2tPLWNJZGg1ZFhnUTI4dkZ2LWZiWXlKYkhINVpydXFTRU85R1ZHQnRwc05MWV9KS1RfZkJYT1ZrN3JDM2dqcVlsMEgxb3Z1X0lfZEI3UjNwWjItQm1iZWRBU21EOFFYeUJZeGJqQUZkemczNWFKRlFGNHB5OENpb1k4Z1Z4NExQamhLWjB1WkNCTEw5bEFmUWlLQ0JOT3B2UnpHQVl4ZU9QaVVsYVNFLW4wbUZMNmRZbHZXYVRHSWRpZ2xxNFRISm1Sd0xqV2c?oc=5",
-      "published": "Fri, 01 Jan 2027 02:00:56 GMT",
-      "suggestedTitleEn": "Behind the story: Milestones and Achievements of 2026",
+      "title": "A natural molecule could help you lose weight without losing the joy of eating",
+      "source": "Science Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82QnQwcTAzRW1RallwZndKWWktZFR1YzZ2enhPVFBWeEtBNGhLR2xiU0R3MkRsajlTc0lkNDhYaG45ekVwdmttQ0Q3QkVweWJWM2FNRnFZa192TFAwYzM5ZG9haGhXV2JERDVzMXBTMA?oc=5",
+      "published": "Sat, 02 Jan 2027 01:03:17 GMT",
+      "suggestedTitleEn": "Behind the story: A natural molecule could help you lose weight without losing the joy of eating",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Analysis | The most useful things to do with AI without giving in to the slop and doom",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJqTk1IdnVyVEZHeE1GbEN1NFA5cVhVaFg3OHdaT0U3WU5YanhnaHBMU1VaQTlMSnhKUW5iczZ2VGtYTVVhM3lWeXNnRmhiel9lNVBOVW5ta1Z2SDdFVjFXd0xNWnV1blY5cEo4NUxoeVFrUHhXVWduSl9fMWQzU3VESFBIU1cxbmgzRmEya0VyTE9SdTk5VnVPekcxaVRncmVSWDN3SnB0Zw?oc=5",
-      "published": "Fri, 01 Jan 2027 18:00:00 GMT",
-      "suggestedTitleEn": "Behind the story: Analysis | The most useful things to do with AI without giving in to the slop and doom",
+      "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution",
+      "source": "Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5",
+      "published": "Fri, 01 Jan 2027 23:05:54 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial intelligence based on light – will German scientists be able to bring about a technological revolution",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Seven Business and Economic Trends to Watch in Pasadena in 2027",
-      "source": "Pasadena Now",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWlU5anBka3Z3a3ZaaEtjSDJqQXh1WkNpN1FRclBzVkdvUEo2SWV4bkJ3QmhvX0pZSy1KZ3Y3YkpfRnhrajFad1lkdWNEaXJYazNiT3loZVY3SzNvQjV0WDhZQk5GdXdGRGwtZ1VNbTY4c2doUVl4UWNlS1hoZzAzVDJqZG5abk4yWjhBR1QtRkVtNDN4aWJEVnladDVMVWlPLUlZ?oc=5",
-      "published": "Fri, 01 Jan 2027 09:00:35 GMT",
-      "suggestedTitleEn": "Behind the story: Seven Business and Economic Trends to Watch in Pasadena in 2027",
+      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
+      "published": "Sat, 02 Jan 2027 05:27:44 GMT",
+      "suggestedTitleEn": "Behind the story: Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
       "suggestedTitleAr": ""
     },
     {
@@ -194,7 +194,7 @@
       "title": "Could we fix the climate crisis by 2050? This is what it would take",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
-      "published": "Fri, 01 Jan 2027 17:49:00 GMT",
+      "published": "Sat, 02 Jan 2027 02:31:00 GMT",
       "suggestedTitleEn": "Behind the story: Could we fix the climate crisis by 2050? This is what it would take",
       "suggestedTitleAr": ""
     },
@@ -217,8 +217,8 @@
       "region": "global",
       "title": "Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
       "source": "Bay Area Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcGU2a2trRE5RTkxqTTNIb0gzMHlwa3hDTy1rVjBGS1FmWHdMa05PVnFGUWNyb1dVbVBTam5JSzE4LXpqeTBVUmlfeDNLMU4zOUtxSFBkeEoxRVZucUMwV2UyZFF2WDJ2UnhVVHpSYTZSMFRWWmVVcEtJWmg4TXVSWmtZcmY5RmlnbGtUZWpaWmQwWVk3eG4yb1Zma19tT1FQTGVweWJ6XzNCT2pzZzdRZVBzMHhtQUVRMmtiWU9qU0gxdmVrS2FQLS1ZaUdHb1BRNVFDNHFXS2RmaVJkdXdOaFpiUkNFZkZKU3JnaXBwaEpUNC1oMEd3YkRhOFVFekJKamNCejQ5SjRmMlpxMk9QVGJld0hIc0xwdWtDVVl0RkRRVUIwRHBCNkVoUk90T0pFalFN?oc=5",
-      "published": "Fri, 01 Jan 2027 17:04:26 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xUGJQa2t1dnhfYWd1d0hrYmNuWTdxQjZjbVZuMUNaVktteHVyeWpJNThsS2YwMEUxc0JPMXhZVWpiR19jME83Um9rS3Y1MXBobThQTnU4N0hyV0RIZWFjNFVhMHBkdw?oc=5",
+      "published": "Fri, 01 Jan 2027 17:04:38 GMT",
       "suggestedTitleEn": "Behind the story: Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
       "suggestedTitleAr": ""
     },
