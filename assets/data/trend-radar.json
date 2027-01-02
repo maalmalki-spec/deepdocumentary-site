@@ -3,7 +3,7 @@
     "arab": 10,
     "global": 10
   },
-  "updatedAt": "2027-01-02T06:14:23.590615+00:00",
+  "updatedAt": "2027-01-02T13:48:30.048174+00:00",
   "method": "Google News RSS editorial discovery; one Arabic-region and one international headline per category when available. Not search-volume rankings. Titles are unverified suggestions; verify original sources before publishing.",
   "items": [
     {
@@ -59,12 +59,12 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "arab",
-      "title": "خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81dWRiSGljSUEwTGd0SVl4a0tCWXV3RnNUUmlRaFdIcHR4bThLSXoydU5IdzI4ZW5NLXFSdGhkTmZaa25IWHFoU192ZVNiY2VDTXVWN1Q4eFpMb05VSlHSAWNBVV95cUxPMFc5UWJjMGVhTzZ4NFF2WUFHNTdNd3FQT29XNzBjU3V3aERVQncxVFRnaXBSY202YjNhRTkySmhSdmdSdzloYWJ2eHZHei1UdEc2aGc5Z01jMjY2cEZSLVFoUXM?oc=5",
-      "published": "Sat, 26 Dec 2026 09:37:59 GMT",
+      "title": "الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات",
+      "source": "الجزيرة نت",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUNYUGtKVkc2bnNicWE3UGMzcmhRVkNuQXMzendvQnFzQVVHOGVjUm1oY3dZTHU0WE1pWlNpWGYyRXIwaHA0U0dVWTdjcDZyZ2U0djVNSkRnVmlWSXFLSDNybUxSMVROcmwyT2xtTktXOUI3cE1kUzlvVnZabG5ZalVfZXBBdU9sNEFkQl9oUnVJakJESC00UG1aa3BWMVp4eU1WaktlMWJHdXJLaHRNNzhkYjA3ZlIxTWxIZUlhM2Q1enpFYzNyVzRBbXZMLXNVdmRWaWVVU1dOQkNNVkdMTWJSVGNQbVVEdTdQanF2WXF3LXVpR0hKVmducXRHd3poeS1YRDJwdzBBTXpTVzBkSk9CNTZCLU9ENXE0aURhcEU1R0dRUTNDY09BZXQ?oc=5",
+      "published": "Thu, 31 Dec 2026 16:19:17 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: خمسة مخاطر قد تهز الاقتصاد العالمي في 2027 - مقال في الغارديان"
+      "suggestedTitleAr": "خلف الخبر: الصين تتوقع نمو اقتصادها 4.6% في 2026 بدعم الصادرات"
     },
     {
       "category": "environment",
@@ -95,12 +95,12 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "arab",
-      "title": "وزير الثقافة ينعى الصويان: فقدنا أحد أبرز رواد الدراسات الأنثروبولوجية",
+      "title": "محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون",
       "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GSnJrYlBIUkdmVS1ORlgyZndaVGd0QU5XXzhVV1ltQjR0Q2NfOVRWcGVZd2lvWXBQTVQxN3Nmb3k1N1hPal9LUVl6eld2eXJJU1hMbmVWVHpkeFE?oc=5",
-      "published": "Thu, 31 Dec 2026 14:19:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02VGlHeDFSYnBRc3M3NlJIUUcyQTA1aTA3NHlxU2R6c3BxMnFqd1p1Ym5Fd0R3bVlHaU9LVEluTEVLR201TWw4ZkQ0ZkRUMFV2c29hTFlB?oc=5",
+      "published": "Tue, 29 Dec 2026 16:25:00 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وزير الثقافة ينعى الصويان: فقدنا أحد أبرز رواد الدراسات الأنثروبولوجية"
+      "suggestedTitleAr": "خلف الخبر: محمد عبده يكشف: حسن سلامة.. المؤسس الحقيقي لجمعية الثقافة والفنون"
     },
     {
       "category": "mystery",
@@ -119,23 +119,23 @@
       "categoryAr": "الفضاء",
       "categoryEn": "Space",
       "region": "arab",
-      "title": "وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027",
-      "source": "عكاظ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mZ0YxWlNfSmc3aXV4amc0eFY0Z2Zvem9NNDExSjFwNUdqcm9yeDNZQ2NOT3RSb3otcjVQdHdXYU1wTnVuNU5ZMlR0V0pDbFZCVjRBSUxicDRrZnpMQlZv?oc=5",
-      "published": "Fri, 01 Jan 2027 19:31:00 GMT",
+      "title": "عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027",
+      "source": "وكالة الأنباء السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MNXcyTHRqM1c1cnBjdWYxRUl6QVNXdFllVHRrZHNFVVhVWGFwdXZzWGpiSVZBWTdLamt4RGdfTDlvOVhLYWc?oc=5",
+      "published": "Sat, 02 Jan 2027 02:09:07 GMT",
       "suggestedTitleEn": "",
-      "suggestedTitleAr": "خلف الخبر: وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027"
+      "suggestedTitleAr": "خلف الخبر: عام / وكالة الفضاء السعودية تطلق دليل البرامج التدريبية لأكاديمية الفضاء لعام 2027"
     },
     {
       "category": "world",
       "categoryAr": "العالم",
       "categoryEn": "World",
       "region": "global",
-      "title": "Live updates: U.S., Israel launch new strikes against Iran",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5",
-      "published": "Sat, 02 Jan 2027 00:00:21 GMT",
-      "suggestedTitleEn": "Behind the story: Live updates: U.S., Israel launch new strikes against Iran",
+      "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wQVFpSXpfTW43WmFuMXJhRVdzOEZ3YngyZ2ROMjVhYzcyN3ltYTI3Q1Y3S1VEakR1aS1LaXFMRjk1WUw5aVBWZnNYV2pyYVR6UldGX0VTVUk3cWQ4YWFVd2Ixakt1TmFkY2UyenR0NlJ1RUs0ZVVV?oc=5",
+      "published": "Sat, 02 Jan 2027 12:38:57 GMT",
+      "suggestedTitleEn": "Behind the story: Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
       "suggestedTitleAr": ""
     },
     {
@@ -143,11 +143,11 @@
       "categoryAr": "التاريخ والآثار",
       "categoryEn": "History & archaeology",
       "region": "global",
-      "title": "4,700-year-old shipwreck found in and by Türkiye tops list of scientific discoveries in 2026",
-      "source": "TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yMTNpcWJqWTg3M1hJUy1kcXZGN0hOZUh6NGNjQkNDZUFrM3ZxN0pHVEZJNmJWWVhIRTBLazRJbnpSekpTRnJmVzlEQWdBR3U5Qk5NeG9SV18?oc=5",
-      "published": "Fri, 01 Jan 2027 14:25:59 GMT",
-      "suggestedTitleEn": "Behind the story: 4,700-year-old shipwreck found in and by Türkiye tops list of scientific discoveries in 2026",
+      "title": "Extraordinary rotating stone doors that could only be closed from the inside, and 16 underground pits: archaeologists excavate one of Armenia’s ancient caves for the first time — what were they for?",
+      "source": "La Brújula Verde",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxObEpWbExVVmhXM3dPX2JMa1djQTE2eUFmdGdaTnJNdkxncHJqUTNvYWw2bDN3THNPNG1ZY2F5NVNPS1VRdDRGQ3JSTjhfRS1TeE5HWC11cnJ1aS10eEhWNjFtbW12OTV4TExRcURNOUhCLTNiaF9Pa2s5bGRuMUFDQTRWTThwUXFGd3JGRUxMRUxidnBmTHR5LUFSVU13SHJHLVdnQ2NhNGpvbUhkNTUzZm1fVV9zQzdFZThNTXFDSkRZSWNmdi1IQU1hU3dLcU9HNWdmempWS3ppQUF4NHBfR3pfM25xTmx3bDVySFd4TFVPMnlhdUdyNmtmazE4S2RzTDZmUldFV0xfN3hLTHp4NnFDVFNvaF9MSjZ1d2hTLVU2c0dWOV9tdVBRYWtFZEVmNlRuSk1jQzJSVUVac0VGdnZGUDlEWm0tVDFiQzQyYndsRjRrOEE?oc=5",
+      "published": "Sat, 02 Jan 2027 11:58:21 GMT",
+      "suggestedTitleEn": "Behind the story: Extraordinary rotating stone doors that could only be closed from the inside, and 16 underground pits: archaeologists excavate one of Armenia’s ancient caves for the first time — what were they for?",
       "suggestedTitleAr": ""
     },
     {
@@ -155,11 +155,11 @@
       "categoryAr": "العلوم والصحة",
       "categoryEn": "Science & health",
       "region": "global",
-      "title": "A natural molecule could help you lose weight without losing the joy of eating",
-      "source": "Science Daily",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE82QnQwcTAzRW1RallwZndKWWktZFR1YzZ2enhPVFBWeEtBNGhLR2xiU0R3MkRsajlTc0lkNDhYaG45ekVwdmttQ0Q3QkVweWJWM2FNRnFZa192TFAwYzM5ZG9haGhXV2JERDVzMXBTMA?oc=5",
-      "published": "Sat, 02 Jan 2027 01:03:17 GMT",
-      "suggestedTitleEn": "Behind the story: A natural molecule could help you lose weight without losing the joy of eating",
+      "title": "Giuseppe Curigliano Takes Office as ESMO President, Putting AI and Young Oncologists at the Heart of His Vision",
+      "source": "Oncodaily",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nUzI5YXd0WGctTEgyUmkwVkVQSUhOSmVUMjhiWlNCclNuWnQ2U0JqV2w2NGRZV25NYlZ1WF9VejdqX1c2aWVNekNlR1NFb0RtZllZQkU4ek11eXBjeXd2RTVyRVFLSE1SRl80YjFCSGlrUDQ?oc=5",
+      "published": "Sat, 02 Jan 2027 11:36:56 GMT",
+      "suggestedTitleEn": "Behind the story: Giuseppe Curigliano Takes Office as ESMO President, Putting AI and Young Oncologists at the Heart of His Vision",
       "suggestedTitleAr": ""
     },
     {
@@ -167,11 +167,11 @@
       "categoryAr": "التقنية والذكاء الاصطناعي",
       "categoryEn": "Technology & AI",
       "region": "global",
-      "title": "Artificial intelligence based on light – will German scientists be able to bring about a technological revolution",
-      "source": "Українські Національні Новини (УНН)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemVFNk9WRmhfaGp3YW1IRGJySDdpckJDeWxFSnlCOUtzQnhQQmV5X01xOUxLU0d4S1AxYlJGajNyU3pxQ2ZYeGMtUWdZOTRjbmVfOWlQV3RSTER2SUh2VlFSdnhyd1o4ZzhnWFpuUko3bUFRYkVtWXZTSHB1OUJtRURPcVBqNVVhR0x0d3lYOFk5cTZVMHFFWlJPX3dLVV9vYUVHZUdoTFlvZkQzOHZLWDIzUUNZSUtXdzRWLVhDRUhSc2VoT1htR05EaTN4V0HSAc4BQVVfeXFMUHN4Nm5Kdi1iWXJuaDdqc2FWNml3V0RxeWEycnBqajBQZG5Pd3MydUl5ZHMxcTBkc1lfOU5kRHlIa01hMEg3Mk1jZHVucUVBSmpuU1dHOHY0eDYyajBRR1cyZHpubDh6WmltWlRGQ2o3RzJ6Yzd3UGNZZHdRVnFscTNpRFpfay1iN20yY3RabTVkOFdoYk4zcjJ3MXRTVGwxX09aa1lPU0lVSnd0N2poS3VWbHZIeHdqS2tqWnMtRUpmZDZlR0oyTnVNOTd5Wnc?oc=5",
-      "published": "Fri, 01 Jan 2027 23:05:54 GMT",
-      "suggestedTitleEn": "Behind the story: Artificial intelligence based on light – will German scientists be able to bring about a technological revolution",
+      "title": "Artificial Intelligence and the New Limits of Growth",
+      "source": "Hungarian Conservative",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9RbVJYdV9RUkRDWEdnZXpnR1I0TEN4VXlnX1VNa3IwcVQ2d3hLY0V1RlpUeGNOYVVSS0ZsM2Z2M0FSZmJOSGQwdW5ZVkJTTVREbkNXeVhyOTFBUmpzYlNfQVNKczB2NFIzNUFmY2pOOFExQ3F3VHB5bmhaSWlPYTF0NW44Y2otTWZ3?oc=5",
+      "published": "Sat, 02 Jan 2027 10:28:54 GMT",
+      "suggestedTitleEn": "Behind the story: Artificial Intelligence and the New Limits of Growth",
       "suggestedTitleAr": ""
     },
     {
@@ -179,11 +179,11 @@
       "categoryAr": "الاقتصاد والأعمال",
       "categoryEn": "Economy & business",
       "region": "global",
-      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNTloM2xkbF91MUVlSVNteld5dFNTVzExMWx4TzNYUTFSdm5NYVdSUHR1NTNiS1FPQnJITE5LNXk4NzZMbk1xb2NTSV9CTFF3RmN0Nk1LeDZrUWpfVzhLWVB0eVBxcXRlUDd5clM2OWVaNUZhcmNNSkZuUmJGcm1NQ2hUNUFtSzZFQ1hIcENwcS0tOGtPVnNKeUo0Q01vUTNsQlNYUEZiNzlVME0?oc=5",
-      "published": "Sat, 02 Jan 2027 05:27:44 GMT",
-      "suggestedTitleEn": "Behind the story: Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOblZHcXQ0LTJzVlYyNzdGSjNlcnFFVno4YXZOY0F1QnN3R1dNeWN4Q1RQYW8yUWpFdnNfLUlSVk9RUHhtajlHanN4SlFxQXZldUhNWjdFbmRfYnBXeEotSDhEZWx3M0E2OWl1Z3BETVlBZ0Qwc3U3NlZoN3YyaUl4ZDVXVDFrZ1ZUWDBGLU5PUm1Ic2M?oc=5",
+      "published": "Sat, 02 Jan 2027 12:01:00 GMT",
+      "suggestedTitleEn": "Behind the story: Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
       "suggestedTitleAr": ""
     },
     {
@@ -191,11 +191,11 @@
       "categoryAr": "الطبيعة والبيئة",
       "categoryEn": "Nature & environment",
       "region": "global",
-      "title": "Could we fix the climate crisis by 2050? This is what it would take",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
-      "published": "Sat, 02 Jan 2027 02:31:00 GMT",
-      "suggestedTitleEn": "Behind the story: Could we fix the climate crisis by 2050? This is what it would take",
+      "title": "The hidden environmental cost of AI data centers",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
+      "published": "Sat, 02 Jan 2027 06:54:23 GMT",
+      "suggestedTitleEn": "Behind the story: The hidden environmental cost of AI data centers",
       "suggestedTitleAr": ""
     },
     {
@@ -203,11 +203,11 @@
       "categoryAr": "الإنسان والمجتمع",
       "categoryEn": "Society",
       "region": "global",
-      "title": "Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
-      "source": "PsyPost",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFRMTndDa3RJSm9mR2pnVUFYTDh0a1RJbHBUY1lldmFKd1RKTXJaNE5rRmxvMzk5Y1hPX3padHZTazNraUlfUmpVSEJpMG5EbFpYb3VtUzRzTWF1NmQ5VldxNlMwYmdIVURGUzZtTzNWMjRhZTlJNnpYSlNYb0hwSHNrSFhWQzVtc1NkYVg3Y1ZWancwOEdwY1puSlBJcG5pVC1vSXJfT3drLWN1aHdOYVRn?oc=5",
-      "published": "Fri, 01 Jan 2027 13:17:23 GMT",
-      "suggestedTitleEn": "Behind the story: Parents’ happiness is linked to how their culture handles uncertainty, new study suggests",
+      "title": "The Support Networks of People Without Children",
+      "source": "Psychology Today",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNlNoZVpocWlndVpSVGdOc1ZnNUo1a0h6TWVlUGk4RHJPeWo2bkpmQjdreXBSdk9nUldkRUFySzJoLVhHRDRscTdGVF9RTURQOERsczNVNG84bkhoYzFKTFNQNWRweVlVYmtkY0dFZGdZaG40REZmaTNWM3VGMG1lcHlTU04tczUyeHZhc3ljUUEzQjdQcHBQLVRmTHVqdXBDQ3U4NEtpSjlUN0lCdmFDcmd4VnhKa2pqYVE?oc=5",
+      "published": "Sat, 02 Jan 2027 12:55:39 GMT",
+      "suggestedTitleEn": "Behind the story: The Support Networks of People Without Children",
       "suggestedTitleAr": ""
     },
     {
@@ -215,11 +215,11 @@
       "categoryAr": "الثقافة والفنون",
       "categoryEn": "Culture & arts",
       "region": "global",
-      "title": "Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
-      "source": "Bay Area Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xUGJQa2t1dnhfYWd1d0hrYmNuWTdxQjZjbVZuMUNaVktteHVyeWpJNThsS2YwMEUxc0JPMXhZVWpiR19jME83Um9rS3Y1MXBobThQTnU4N0hyV0RIZWFjNFVhMHBkdw?oc=5",
-      "published": "Fri, 01 Jan 2027 17:04:38 GMT",
-      "suggestedTitleEn": "Behind the story: Sweet ‘New Wave’ Dreams – Documentary series charts the rise, fall and reprise of New Wave music",
+      "title": "2026: A Personal Year in Review",
+      "source": "Texas Public Radio | TPR",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aX0ZsQS1IOXJ6MGlNTUdqXzRVTFVMcHppU1U3WVhJRFBmdmpCanV1QmRXQXJCWXdZMzBFRTU0NUJpelhPWHFRLW5iY0FMckhsd1dtVGE4eC1uZkdIbVJ6THIxU2h0S1c4ZW5sdGNEOTFKeDc4bmlGTzNPdE12Sms?oc=5",
+      "published": "Thu, 31 Dec 2026 20:32:36 GMT",
+      "suggestedTitleEn": "Behind the story: 2026: A Personal Year in Review",
       "suggestedTitleAr": ""
     },
     {
@@ -227,11 +227,11 @@
       "categoryAr": "الغموض والتحقيقات",
       "categoryEn": "Mystery & investigations",
       "region": "global",
-      "title": "Franklin expedition wreck dives paused: What it means for the mystery | History",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUE8tVl8yXzA3MUdZem1wcWdPQUgtUE1hdG1nX3BCTVRhM0tGRk1GTC1zQmN3bXI5QWNxOVdud1d1MU9CbXNBUDFFd0VJWUFmMVNXc3laR2d6TnQ3OEpWREt6UGRZRUxIRlZldmYtMW81bUN4UDB0YjhzUk9wem9FU2t4bkpHOGxTNGZGcWZieDdFM3AzOWJZaXI4Rl9leHpUdHFLWUtPUmR4d2s4V2lzRjNHZkhUcUQyUkJkWm13?oc=5",
-      "published": "Fri, 01 Jan 2027 16:16:32 GMT",
-      "suggestedTitleEn": "Behind the story: Franklin expedition wreck dives paused: What it means for the mystery | History",
+      "title": "Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
+      "source": "Comic Book Resources",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrUy0tYm9xX2plUkU4VjhjZGxTSWRzb1V6QWxEaURDUnNKbDNnOGtGRnh3Sko5bkhnaEZub2QtOVlBNGZEQS1VemRxMlQwdFZzSkw1S2pnblFEZ1ZOdjBBRmtyVk5BNEVMdzBfS09zTldZVFVSQ3NwMGZR?oc=5",
+      "published": "Sat, 02 Jan 2027 13:42:49 GMT",
+      "suggestedTitleEn": "Behind the story: Alan Ritchson's Best Reacher Line Is the Smartest Quote in Crime TV History (& It's in the First Episode)",
       "suggestedTitleAr": ""
     },
     {
